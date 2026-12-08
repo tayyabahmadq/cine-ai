@@ -4,29 +4,39 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cine AI — Movie Intelligence Dashboard</title>
-  <meta name="description" content="Cine AI: a transparent movie recommender with 600+ IMDb-backed titles, cosine similarity, latent taste vectors, rating distributions and a full discovery dashboard.">
+  <meta name="description" content="Cine AI is a transparent movie recommender with 678 IMDb-backed titles, cosine similarity, latent taste vectors, rating distributions, and a full discovery dashboard.">
   <meta name="keywords" content="Cine AI, movie recommender, IMDb, collaborative filtering, cosine similarity, matrix factorization, Cloudflare Pages">
   <meta name="theme-color" content="#03080d">
+  <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="format-detection" content="telephone=no">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cine AI">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Cine AI — Movie Intelligence Dashboard">
   <meta property="og:description" content="Discover films with visible maths: cosine similarity, latent taste vectors and rating distributions.">
   <meta property="og:url" content="https://cine-ai.pages.dev/">
   <meta property="og:image" content="https://cine-ai.pages.dev/assets/og-image.svg">
+  <meta property="og:image:alt" content="Cine AI movie intelligence dashboard preview">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cine AI — Movie Intelligence Dashboard">
+  <meta name="twitter:description" content="Transparent movie discovery with 678 IMDb-backed titles and explainable recommendations.">
+  <meta name="twitter:image" content="https://cine-ai.pages.dev/assets/og-image.svg">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="canonical" href="https://cine-ai.pages.dev/">
+  <link rel="preload" href="data/movies.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
-    {"@type":"WebSite","name":"Cine AI","url":"https://cine-ai.pages.dev/","description":"Transparent movie discovery with IMDb-backed metadata and explainable recommendations."},
-    {"@type":"SoftwareApplication","name":"Cine AI","applicationCategory":"EntertainmentApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+    {"@type":"WebSite","name":"Cine AI","url":"https://cine-ai.pages.dev/","description":"Transparent movie discovery with IMDb-backed metadata and explainable recommendations.","inLanguage":"en"},
+    {"@type":"WebApplication","name":"Cine AI","url":"https://cine-ai.pages.dev/","applicationCategory":"EntertainmentApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Explainable recommendations","Cosine similarity","Latent taste vectors","Rating distributions","Local My List"]}
   ]}
   </script>
   <script src="app.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#content">Skip to content</a>
+<canvas id="ambient" class="ambient" aria-hidden="true"></canvas>
 <div class="app-shell">
 
   <!-- ============================================================ SIDEBAR -->
@@ -41,25 +51,25 @@
     <nav class="side-nav" aria-label="Primary">
       <div class="nav-group">
         <div class="nav-label">Workspace</div>
-        <button class="nav-item active" data-view="overview"><span class="ic">◧</span> Overview</button>
-        <button class="nav-item" data-view="discover"><span class="ic">⌕</span> Discover</button>
-        <button class="nav-item" data-view="library"><span class="ic">▦</span> Library</button>
-        <button class="nav-item" data-view="genres"><span class="ic">◈</span> Genres</button>
+        <button type="button" class="nav-item active" data-view="overview" aria-current="page"><span class="ic" aria-hidden="true">◧</span> Overview</button>
+        <button type="button" class="nav-item" data-view="discover"><span class="ic" aria-hidden="true">⌕</span> Discover</button>
+        <button type="button" class="nav-item" data-view="library"><span class="ic" aria-hidden="true">▦</span> Library</button>
+        <button type="button" class="nav-item" data-view="genres"><span class="ic" aria-hidden="true">◈</span> Genres</button>
       </div>
       <div class="nav-group">
         <div class="nav-label">Personal</div>
-        <button class="nav-item" data-view="mood"><span class="ic">◐</span> Mood Board</button>
-        <button class="nav-item" data-view="mylist"><span class="ic">✦</span> My List <span class="nav-badge" id="navLiked">0</span></button>
-        <button class="nav-item" data-view="together"><span class="ic">⇄</span> Watch Together</button>
+        <button type="button" class="nav-item" data-view="mood"><span class="ic" aria-hidden="true">◐</span> Mood Board</button>
+        <button type="button" class="nav-item" data-view="mylist"><span class="ic" aria-hidden="true">✦</span> My List <span class="nav-badge" id="navLiked" aria-label="Saved titles count">0</span></button>
+        <button type="button" class="nav-item" data-view="together"><span class="ic" aria-hidden="true">⇄</span> Watch Together</button>
       </div>
       <div class="nav-group">
         <div class="nav-label">Intelligence</div>
-        <button class="nav-item" data-view="analytics"><span class="ic">∿</span> Analytics</button>
-        <button class="nav-item" data-view="curator"><span class="ic">◇</span> Curator</button>
+        <button type="button" class="nav-item" data-view="analytics"><span class="ic" aria-hidden="true">∿</span> Analytics</button>
+        <button type="button" class="nav-item" data-view="curator"><span class="ic" aria-hidden="true">◇</span> Curator</button>
       </div>
       <div class="nav-group">
         <div class="nav-label">System</div>
-        <button class="nav-item" data-view="about"><span class="ic">ⓘ</span> About &amp; Deploy</button>
+        <button type="button" class="nav-item" data-view="about"><span class="ic" aria-hidden="true">ⓘ</span> About &amp; Deploy</button>
       </div>
     </nav>
 
@@ -74,22 +84,23 @@
   <!-- ============================================================ MAIN -->
   <div class="main-area">
     <header class="topbar">
-      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
       <div class="crumbs"><span>Cine AI</span><i>/</i><b id="crumb">Overview</b></div>
-      <form class="top-search" id="topSearchForm">
-        <span class="top-search-ic">⌕</span>
-        <input id="topSearch" type="search" autocomplete="off" role="combobox" aria-expanded="false"
-               aria-controls="typeahead" placeholder="Search any title…  (press / )">
-        <kbd>/</kbd>
-        <div class="typeahead" id="typeahead" role="listbox" hidden></div>
+      <form class="top-search" id="topSearchForm" role="search" aria-label="Search titles">
+        <span class="top-search-ic" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="topSearch">Search titles</label>
+        <input id="topSearch" type="search" name="q" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false"
+               aria-controls="typeahead" aria-autocomplete="list" aria-haspopup="listbox" placeholder="Search any title…  (press / )">
+        <kbd aria-hidden="true">/</kbd>
+        <div class="typeahead" id="typeahead" role="listbox" aria-label="Search suggestions" hidden></div>
       </form>
       <div class="top-actions">
-        <span class="top-pill"><i class="dot"></i> 100% STATIC</span>
-        <button class="icon-button" id="clearLocal" title="Clear local session data" aria-label="Clear local session data">↺</button>
+        <span class="top-pill"><i class="dot" aria-hidden="true"></i> 100% STATIC</span>
+        <button class="icon-button" id="clearLocal" type="button" title="Clear local session data" aria-label="Clear local session data">↺</button>
       </div>
     </header>
 
-    <main class="content" id="content">
+    <main class="content" id="content" tabindex="-1">
 
       <!-- ---------------------------------------------------- OVERVIEW -->
       <section class="view" data-view="overview">
@@ -99,7 +110,7 @@
             <h1>Good evening. <span>Let's find something worth watching.</span></h1>
             <p>One index of IMDb-backed films and series, ranked by story similarity, latent taste and real audience ratings — with every number visible.</p>
           </div>
-          <button class="btn btn-primary" id="overviewExplore">Explore the library <span>→</span></button>
+          <button class="btn btn-primary" id="overviewExplore" type="button">Explore the library <span aria-hidden="true">→</span></button>
         </div>
 
         <div class="feature" id="feature">
@@ -135,16 +146,17 @@
         </div>
         <div class="query-card">
           <div class="query-input">
-            <span class="query-ic">⌕</span>
-            <input id="discoverInput" type="search" placeholder="Type a title — e.g. Toy Story, Inception, RRR…" autocomplete="off">
-            <button class="btn btn-primary" id="discoverGo">Find similar →</button>
+            <span class="query-ic" aria-hidden="true">⌕</span>
+            <label class="sr-only" for="discoverInput">Find similar titles</label>
+            <input id="discoverInput" type="search" placeholder="Type a title — e.g. Toy Story, Inception, RRR…" autocomplete="off" spellcheck="false">
+            <button class="btn btn-primary" id="discoverGo" type="button">Find similar <span aria-hidden="true">→</span></button>
           </div>
-          <div class="chips" id="examples">
+          <div class="chips" id="examples" aria-label="Quick examples">
             <span class="mono muted">QUICK:</span>
-            <button class="chip-btn" data-title="Toy Story">Toy Story</button>
-            <button class="chip-btn" data-title="Inception">Inception</button>
-            <button class="chip-btn" data-title="The Dark Knight">The Dark Knight</button>
-            <button class="chip-btn" data-title="RRR">RRR</button>
+            <button type="button" class="chip-btn" data-title="Toy Story">Toy Story</button>
+            <button type="button" class="chip-btn" data-title="Inception">Inception</button>
+            <button type="button" class="chip-btn" data-title="The Dark Knight">The Dark Knight</button>
+            <button type="button" class="chip-btn" data-title="RRR">RRR</button>
           </div>
         </div>
         <div class="result-hero glass" id="resultHero"></div>
@@ -178,7 +190,7 @@
           </select>
         </div>
         <div class="grid" id="libGrid"></div>
-        <div class="center"><button class="btn btn-ghost" id="libMore">Load more titles ↓</button></div>
+        <div class="center"><button class="btn btn-ghost" id="libMore" type="button">Load more titles <span aria-hidden="true">↓</span></button></div>
       </section>
 
       <!-- ---------------------------------------------------- GENRES -->
@@ -218,7 +230,7 @@
             <h1>My list. <span>Your taste, locally stored.</span></h1>
             <p>Add titles anywhere in the dashboard. Cine AI builds a genre DNA profile and blends the neighbourhoods of all your picks.</p>
           </div>
-          <button class="btn btn-ghost" id="clearLiked">Clear list</button>
+          <button class="btn btn-ghost" id="clearLiked" type="button">Clear list</button>
         </div>
         <div class="two-col">
           <div class="panel">
@@ -247,10 +259,10 @@
           </div>
         </div>
         <div class="pair-card glass">
-          <div class="pair-field"><label>Viewer A</label><select id="pairA"></select></div>
-          <span class="pair-x">×</span>
-          <div class="pair-field"><label>Viewer B</label><select id="pairB"></select></div>
-          <button class="btn btn-primary" id="pairGo">Find the middle ground →</button>
+          <div class="pair-field"><label for="pairA">Viewer A</label><select id="pairA"></select></div>
+          <span class="pair-x" aria-hidden="true">×</span>
+          <div class="pair-field"><label for="pairB">Viewer B</label><select id="pairB"></select></div>
+          <button class="btn btn-primary" id="pairGo" type="button">Find the middle ground <span aria-hidden="true">→</span></button>
         </div>
         <div class="section-head"><div><div class="eyebrow">COMPROMISE PICKS</div><h2>Good for both</h2></div></div>
         <div class="grid" id="pairGrid"></div>
@@ -276,7 +288,7 @@
           </div>
           <div class="panel">
             <div class="panel-head"><div><div class="eyebrow">DISTRIBUTION</div><h3>Rating histogram</h3></div>
-              <div class="segmented"><button class="seg active" data-dist="movie">Title</button><button class="seg" data-dist="global">Catalog</button></div></div>
+              <div class="segmented" role="group" aria-label="Distribution scope"><button type="button" class="seg active" data-dist="movie" aria-pressed="true">Title</button><button type="button" class="seg" data-dist="global" aria-pressed="false">Catalog</button></div></div>
             <div class="histogram tall" id="histogram"></div>
             <p class="hint" id="histCaption"></p>
             <div class="eyebrow spaced">LATENT VECTOR · qᵢ</div>
@@ -305,12 +317,12 @@ npx wrangler pages deploy public --project-name cine-ai</code></pre>
           <div class="chat-log" id="chatLog" aria-live="polite">
             <div class="msg bot">Hey — I'm the Cine AI curator. Ask about a plot, what to watch next, or what fits your mood.</div>
           </div>
-          <div class="suggestions" id="chatSuggestions">
-            <button>What is RRR about?</button><button>Movies like Inception</button>
-            <button>Something for a dark night</button><button>Best Sci-Fi titles</button>
-            <button>Who directed Parasite?</button>
+          <div class="suggestions" id="chatSuggestions" aria-label="Suggested questions">
+            <button type="button">What is RRR about?</button><button type="button">Movies like Inception</button>
+            <button type="button">Something for a dark night</button><button type="button">Best Sci-Fi titles</button>
+            <button type="button">Who directed Parasite?</button>
           </div>
-          <form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask your curator…" aria-label="Message"><button class="btn btn-primary" type="submit">Send</button></form>
+          <form class="chat-form" id="chatForm"><label class="sr-only" for="chatInput">Message the curator</label><input id="chatInput" placeholder="Ask your curator…" autocomplete="off" spellcheck="false"><button class="btn btn-primary" type="submit">Send</button></form>
         </div>
       </section>
 
@@ -345,12 +357,15 @@ npx wrangler pages deploy public --project-name cine-ai</code></pre>
         <div class="panel about-panel">
           <div class="eyebrow">SOURCE &amp; CREDITS</div>
           <p>Movie metadata and poster art: IMDb (non-commercial educational use). Plot summaries: Wikipedia. All recommendations and metrics are computed locally by this project's Python pipeline.</p>
-          <div class="about-links"><a href="https://github.com/tayyabahmadq/Cine.AI">GitHub repository →</a><a href="https://dash.cloudflare.com/">Cloudflare dashboard →</a></div>
+          <div class="about-links"><a href="https://github.com/tayyabahmadq/cine-ai" target="_blank" rel="noopener noreferrer">GitHub repository →</a><a href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare dashboard →</a></div>
         </div>
       </section>
 
     </main>
     <footer class="app-foot"><b>CINE AI</b> · Watch what you love. Understand why. <span class="mono">NO SIGN-UP · NO TRACKING · STATIC EDGE</span></footer>
+  </div>
+</div>
+<noscript><style>.app-shell{display:none}</style><div class="noscript">Cine AI needs JavaScript to load its static catalog and recommendations.</div></noscript>
   </div>
 </div>
 </body>

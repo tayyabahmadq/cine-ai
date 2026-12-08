@@ -48,7 +48,7 @@
 
   /* ------------------------------------------------------------- utils */
   function poster(m, cls = "", eager = false) {
-    return `<img class="${cls}" src="${esc(m.poster)}" alt="${esc(m.title)} poster" loading="${eager ? "eager" : "lazy"}" onerror="this.style.opacity=0">`;
+    return `<img class="${cls}" src="${esc(m.poster)}" alt="${esc(m.title)} poster" loading="${eager ? "eager" : "lazy"}" decoding="async" width="400" height="600" onerror="this.style.opacity=0">`;
   }
   function resolve(query) {
     const q = norm(query);
@@ -75,13 +75,13 @@
   function card(m, rec, bars = true) {
     const liked = state.liked.includes(m.id);
     const sub = rec?.reasons?.[0] || `${m.genres.slice(0, 2).join(" · ")} · ${m.rating.toFixed(1)}★`;
-    const mini = rec && bars ? `<div class="card-bars">
+    const mini = rec && bars ? `<div class="card-bars" aria-hidden="true">
         <span class="mini-bar"><i style="width:${Math.round((rec.storyScore ?? 0) * 100)}%"></i></span>
         <span class="mini-bar"><i class="b" style="width:${Math.round((rec.latentScore ?? 0) * 100)}%"></i></span></div>` : "";
     return `<article class="card" data-id="${esc(m.id)}" tabindex="0" role="button" aria-label="Find titles similar to ${esc(m.title)}">
       <div class="card-art">${poster(m)}
-        ${rec ? `<span class="pct">${rec.matchPct}%</span>` : ""}
-        <div class="card-actions"><button class="icon-btn ${liked ? "on" : ""}" data-like="${esc(m.id)}" aria-label="${liked ? "Remove from" : "Add to"} My List">${liked ? "✓" : "+"}</button></div>
+        ${rec ? `<span class="pct" aria-label="${rec.matchPct} percent match">${rec.matchPct}%</span>` : ""}
+        <div class="card-actions"><button type="button" class="icon-btn ${liked ? "on" : ""}" data-like="${esc(m.id)}" aria-label="${liked ? "Remove from" : "Add to"} My List" aria-pressed="${liked ? "true" : "false"}">${liked ? "✓" : "+"}</button></div>
         <div class="card-overlay">${esc(m.title)}<small>${m.year} · ${esc(m.genres[0])}${m.imdbId ? " · IMDb" : ""}</small></div>
       </div>
       <div class="card-title">${esc(m.title)}</div><div class="card-sub">${esc(sub)}</div>${mini}
@@ -92,13 +92,23 @@
   function go(view, updateHash = true) {
     if (!VIEW_NAMES.includes(view)) return;
     state.view = view;
-    $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
+    $$(".nav-item").forEach((b) => {
+      const on = b.dataset.view === view;
+      b.classList.toggle("active", on);
+      if (on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+    });
     $$(".view").forEach((s) => { s.hidden = s.dataset.view !== view; });
     $("#crumb").textContent = TITLES[view];
     $("#sidebar").classList.remove("open");
     $("#scrim").hidden = true;
+    const menu = $("#menuBtn");
+    if (menu) menu.setAttribute("aria-expanded", "false");
     if (updateHash && location.hash.slice(1) !== view) history.replaceState(null, "", `#${view}`);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    const main = $("#content");
+    if (main) main.focus({ preventScroll: true });
+    requestAnimationFrame(() => revealWithin(document.querySelector(`.view[data-view="${view}"]`) || document));
   }
 
   /* ------------------------------------------------------------- overview */
@@ -116,9 +126,9 @@
           <p>${esc(m.plot)}</p>
           <div class="chips" style="margin-top:14px">${m.mood.slice(0, 3).map((x) => `<span class="chip-btn">${esc(x)}</span>`).join("")}<span class="chip-btn">★ ${m.rating.toFixed(1)}/10</span></div>
           <div class="feature-actions">
-            <button class="btn btn-primary" id="featSimilar">Find similar →</button>
-            <button class="btn btn-ghost" id="featAnalytics">Inspect the maths</button>
-            <button class="btn btn-ghost" id="featLike">${state.liked.includes(m.id) ? "✓ Saved" : "+ Save to My List"}</button>
+            <button type="button" class="btn btn-primary" id="featSimilar">Find similar <span aria-hidden="true">→</span></button>
+            <button type="button" class="btn btn-ghost" id="featAnalytics">Inspect the maths</button>
+            <button type="button" class="btn btn-ghost" id="featLike" aria-pressed="${state.liked.includes(m.id) ? "true" : "false"}">${state.liked.includes(m.id) ? "✓ Saved" : "+ Save to My List"}</button>
           </div>
         </div>
         <div class="feature-metrics">
@@ -230,10 +240,10 @@
     const entries = Object.entries(state.model.genres).sort((a, b) => b[1] - a[1]);
     const max = entries[0][1];
     $("#genreCount").textContent = `${entries.length} categories · ${state.model.catalogSize} titles`;
-    $("#genreGrid").innerHTML = entries.map(([g, n]) => `<div class="genre-tile" data-genre="${esc(g)}">
-      <span class="glyph">${ICONS[g] || "◈"}</span><h3>${esc(g)}</h3>
+    $("#genreGrid").innerHTML = entries.map(([g, n]) => `<button type="button" class="genre-tile" data-genre="${esc(g)}">
+      <span class="glyph" aria-hidden="true">${ICONS[g] || "◈"}</span><h3>${esc(g)}</h3>
       <div class="count">${n} titles · ${Math.round(n / state.model.catalogSize * 100)}%</div>
-      <div class="bar"><i style="width:${n / max * 100}%"></i></div></div>`).join("");
+      <div class="bar" aria-hidden="true"><i style="width:${n / max * 100}%"></i></div></button>`).join("");
     $$("#genreGrid .genre-tile").forEach((t) => t.onclick = () => {
       go("library");
       $("#libGenre").value = t.dataset.genre;
@@ -242,9 +252,9 @@
     });
     const moods = Object.entries(state.model.moods).sort((a, b) => b[1] - a[1]);
     const maxMood = moods[0][1];
-    $("#moodInventory").innerHTML = moods.map(([m, n]) => `<div class="genre-tile" data-mood="${esc(m)}">
-      <span class="glyph">◐</span><h3>${esc(m)}</h3><div class="count">${n} titles</div>
-      <div class="bar"><i style="width:${n / maxMood * 100}%"></i></div></div>`).join("");
+    $("#moodInventory").innerHTML = moods.map(([m, n]) => `<button type="button" class="genre-tile" data-mood="${esc(m)}">
+      <span class="glyph" aria-hidden="true">◐</span><h3>${esc(m)}</h3><div class="count">${n} titles</div>
+      <div class="bar" aria-hidden="true"><i style="width:${n / maxMood * 100}%"></i></div></button>`).join("");
     $$("#moodInventory .genre-tile").forEach((t) => t.onclick = () => {
       state.mood = t.dataset.mood; go("mood"); renderMood();
     });
@@ -259,7 +269,7 @@
     }).sort((a, b) => b.pct - a.pct).slice(0, 18);
   }
   function renderMood() {
-    $("#moodBar").innerHTML = state.model.moodList.map((m) => `<button class="mood-btn ${m === state.mood ? "active" : ""}" data-mood="${esc(m)}">${esc(m)}</button>`).join("");
+    $("#moodBar").innerHTML = state.model.moodList.map((m) => `<button type="button" class="mood-btn ${m === state.mood ? "active" : ""}" data-mood="${esc(m)}" aria-pressed="${m === state.mood ? "true" : "false"}">${esc(m)}</button>`).join("");
     $$("#moodBar .mood-btn").forEach((b) => b.onclick = () => { state.mood = b.dataset.mood; renderMood(); });
     $("#moodTitle").textContent = `${state.mood} picks · 18 titles`;
     $("#moodGrid").innerHTML = moodRank(state.mood).map(({ m, pct }) => card(m, {
@@ -281,7 +291,7 @@
   function renderMyList() {
     const liked = state.liked.map((id) => state.byId[id]).filter(Boolean);
     $("#likedCount").textContent = `${liked.length} saved`;
-    $("#likedChips").innerHTML = liked.length ? liked.map((m) => `<span class="chip-btn">${esc(m.title)} <button class="link-btn" data-remove="${esc(m.id)}">×</button></span>`).join("") : `<span class="hint">Nothing saved yet. Add titles from any card.</span>`;
+    $("#likedChips").innerHTML = liked.length ? liked.map((m) => `<span class="chip-btn">${esc(m.title)} <button type="button" class="link-btn" data-remove="${esc(m.id)}" aria-label="Remove ${esc(m.title)} from My List">×</button></span>`).join("") : `<span class="hint">Nothing saved yet. Add titles from any card.</span>`;
     $$("[data-remove]").forEach((b) => b.onclick = () => toggleLike(b.dataset.remove));
     const queries = store(LS_QUERIES, []);
     $("#privacyList").innerHTML = [
@@ -435,19 +445,79 @@
     const box = $("#typeahead"), q = norm(query);
     const matches = q ? state.movies.filter((m) => norm(m.title).includes(q)).slice(0, 8) : [];
     state.taIndex = -1;
-    if (!matches.length) { box.hidden = true; box.innerHTML = ""; return; }
-    box.innerHTML = matches.map((m, i) => `<button role="option" data-i="${i}" data-id="${esc(m.id)}">${poster(m)}
+    if (!matches.length) { box.hidden = true; box.innerHTML = ""; $("#topSearch").setAttribute("aria-expanded", "false"); return; }
+    box.innerHTML = matches.map((m, i) => `<button type="button" role="option" data-i="${i}" data-id="${esc(m.id)}">${poster(m)}
       <span><span class="ty-title">${esc(m.title)}</span><span class="ty-sub">${m.year} · ${esc(m.genres.slice(0, 2).join(" / "))}</span></span></button>`).join("");
     box.hidden = false;
     $("#topSearch").setAttribute("aria-expanded", "true");
+  }
+
+  /* ------------------------------------------------------------- motion / ambient */
+  function initAmbient() {
+    const c = $("#ambient");
+    if (!c || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const ctx = c.getContext("2d", { alpha: true });
+    if (!ctx) return;
+    let w = 0, h = 0, dpr = 1, raf = 0, t = 0;
+    const dots = Array.from({ length: 36 }, () => ({
+      x: Math.random(), y: Math.random(), r: 0.6 + Math.random() * 1.8,
+      vx: (Math.random() - 0.5) * 0.00012, vy: (Math.random() - 0.5) * 0.00012, a: 0.12 + Math.random() * 0.25,
+    }));
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = c.clientWidth; h = c.clientHeight;
+      c.width = Math.floor(w * dpr); c.height = Math.floor(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    function draw() {
+      t += 0.008;
+      ctx.clearRect(0, 0, w, h);
+      const g = ctx.createRadialGradient(w * (0.72 + Math.sin(t) * 0.03), h * 0.18, 0, w * 0.72, h * 0.18, Math.max(w, h) * 0.55);
+      g.addColorStop(0, "rgba(0,229,255,0.10)");
+      g.addColorStop(0.45, "rgba(0,229,255,0.03)");
+      g.addColorStop(1, "rgba(0,229,255,0)");
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+      for (const p of dots) {
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < -0.05) p.x = 1.05; if (p.x > 1.05) p.x = -0.05;
+        if (p.y < -0.05) p.y = 1.05; if (p.y > 1.05) p.y = -0.05;
+        ctx.beginPath(); ctx.fillStyle = `rgba(111,240,255,${p.a})`;
+        ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.strokeStyle = "rgba(0,229,255,0.035)"; ctx.lineWidth = 1;
+      const gap = 96;
+      for (let x = (t * 10) % gap; x < w; x += gap) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
+      for (let y = (t * 10) % gap; y < h; y += gap) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+      raf = window.requestAnimationFrame(draw);
+    }
+    resize(); draw();
+    window.addEventListener("resize", resize, { passive: true });
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) { cancelAnimationFrame(raf); }
+      else { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); }
+    });
+  }
+
+  function revealWithin(root = document) {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const nodes = $$(".panel, .feature, .stat, .query-card, .result-hero, .genre-tile, .formula, .chat, .about-panel", root)
+      .filter((n) => !n.dataset.revealed && !n.closest(".view[hidden]"));
+    if (!nodes.length) return;
+    nodes.forEach((n) => { n.dataset.revealed = "1"; });
+    if (reduce) { nodes.forEach((n) => n.classList.add("reveal", "in")); return; }
+    nodes.forEach((n) => n.classList.add("reveal"));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
+    nodes.forEach((n) => io.observe(n));
   }
 
   /* ------------------------------------------------------------- wiring */
   function bind() {
     $$(".nav-item").forEach((b) => b.onclick = () => go(b.dataset.view));
     $$("[data-goto]").forEach((b) => b.onclick = () => go(b.dataset.goto));
-    $("#menuBtn").onclick = () => { $("#sidebar").classList.add("open"); $("#scrim").hidden = false; };
-    $("#scrim").onclick = () => { $("#sidebar").classList.remove("open"); $("#scrim").hidden = true; };
+    $("#menuBtn").onclick = () => { $("#sidebar").classList.add("open"); $("#scrim").hidden = false; $("#menuBtn").setAttribute("aria-expanded", "true"); };
+    $("#scrim").onclick = () => { $("#sidebar").classList.remove("open"); $("#scrim").hidden = true; $("#menuBtn").setAttribute("aria-expanded", "false"); };
     $("#overviewExplore").onclick = () => go("library");
 
     const top = $("#topSearch");
@@ -501,16 +571,17 @@
     $("#labSeed").onchange = (e) => { state.labId = e.target.value; renderAnalytics(); };
     $$(".seg").forEach((b) => b.onclick = () => {
       state.histScope = b.dataset.dist;
-      $$(".seg").forEach((x) => x.classList.toggle("active", x === b));
+      $$(".seg").forEach((x) => { const on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
       renderAnalytics();
     });
     $("#chatForm").addEventListener("submit", (e) => { e.preventDefault(); sendChat($("#chatInput").value); $("#chatInput").value = ""; });
     $$("#chatSuggestions button").forEach((b) => b.onclick = () => sendChat(b.textContent));
-    window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEW_NAMES.includes(v)) go(v, false); });
+    window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEW_NAMES.includes(v)) { go(v, false); revealWithin(); } });
   }
 
   /* ------------------------------------------------------------- init */
   async function init() {
+    initAmbient();
     try { await loadData(); }
     catch (err) {
       $("#feature").innerHTML = `<div class="empty">Could not load artifacts. Serve this folder over HTTP (python -m http.server) — file:// cannot fetch JSON.</div>`;
@@ -540,6 +611,7 @@
     renderOverview();
     const hash = location.hash.slice(1);
     go(VIEW_NAMES.includes(hash) ? hash : "overview", false);
+    revealWithin();
   }
   document.addEventListener("DOMContentLoaded", init);
 })();
