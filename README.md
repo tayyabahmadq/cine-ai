@@ -407,7 +407,7 @@ Create a **Static Site** (not a Web Service) and connect `https://github.com/tay
 | Publish directory | `public` (**lowercase** — Linux paths are case-sensitive) |
 
 > ⚠️ A publish directory of `Public` fails with **`Publish directory Public does not exist!`**. Use `public`.
-> ⚠️ Do **not** set a build command such as `pip install -r requirements.txt` — nothing needs to be built or installed at deploy time. The Python dependencies file is kept at `docs/pipeline-requirements.txt` (offline pipeline only) so Render does not auto-detect a Python build.
+> ⚠️ Build command should be **empty**. If an existing Render service still has `pip install -r requirements.txt` saved from an earlier auto-detection, either **clear that field** (recommended — fastest deploys) or leave it: the root `requirements.txt` is now a dependency-free no-op so the command succeeds. Offline pipeline notes are in `docs/pipeline-requirements.txt`.
 
 `render.yaml` in the repo root encodes the same settings for Render Blueprint deploys. Hash-based navigation (`#overview`, `#discover`, …) works without rewrite rules.
 
