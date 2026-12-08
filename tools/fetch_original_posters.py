@@ -61,7 +61,7 @@ def job(movie: dict) -> tuple[str, str] | None:
 
 def main() -> None:
     catalog = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
-    targets = [m for m in catalog if m.get("poster", "").endswith(".svg")]
+    targets = [m for m in catalog if not m.get("poster") or m["poster"].endswith(".svg")]
     overrides = {}
     with ThreadPoolExecutor(max_workers=6) as pool:
         futures = {pool.submit(job, m): m["id"] for m in targets}

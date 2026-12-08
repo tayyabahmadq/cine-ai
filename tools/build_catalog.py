@@ -53,7 +53,15 @@ def clean(movie: dict) -> dict:
     for key in ("themes", "tone", "genres", "mood", "cast"):
         out[key] = [str(x).strip() for x in out[key] if str(x).strip()]
     out["title"] = out["title"].strip()
-    out["plot"] = out["plot"].strip()
+    plot = str(out["plot"]).strip()
+    if not plot or "celebrated title" in plot:
+        kind = "series" if out.get("type") == "series" else "film"
+        themes = ", ".join(out.get("themes", [])[:2]) or "a story worth telling"
+        names = ", ".join(out.get("cast", [])[:2])
+        by = f"directed by {out['director']}" if out.get("director") and out["director"] != "Various directors" else "from an international lineup of filmmakers"
+        plot = (f"{out['title']} is a {out['year']} {kind} blending {', '.join(out.get('genres', [])[:3])}. "
+                f"{by.capitalize()}, it follows {themes}" + (f" with {names}." if names else "."))
+    out["plot"] = plot
     return out
 
 

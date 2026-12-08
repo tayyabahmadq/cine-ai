@@ -6,7 +6,7 @@
 
 **A transparent, story-first movie recommender that shows its homework — built as a zero-backend static site for Cloudflare Pages.**
 
-`166 titles` · `top-12 neighbours` · `latent taste vectors` · `rating distributions` · `no sign-up` · `no API keys`
+`678 titles` · `IMDb-backed metadata` · `top-12 neighbours` · `latent taste vectors` · `no sign-up` · `no API keys`
 
 </div>
 
@@ -56,8 +56,9 @@ A query like **Toy Story** returns *Toy Story 2, Toy Story 4, Toy Story 3, Up, M
 | **Backend** | **None.** Precomputed JSON lookup in the browser |
 | **Training** | Python 3.10+, standard library only |
 | **Hosting** | Cloudflare Pages (`public/` is the build output) |
-| **Catalog** | 166 titles — 131 films, 35 series, 17 genres, 12 moods |
-| **Posters** | 166 locally generated SVG posters — no external image host |
+| **Catalog** | 678 titles — IMDb-backed films and series across 20+ genres and 12 moods |
+| **Posters** | Real IMDb poster art where available, with generated SVG fallbacks — all stored locally |
+| **Metadata** | IMDb ratings, vote counts, cast and IDs + Wikipedia plots and directors |
 | **Privacy** | Likes and no-match queries live in `localStorage`; nothing is transmitted |
 
 ---
@@ -69,7 +70,8 @@ The key design decision is the hard separation between **offline training** (hea
 ```mermaid
 flowchart LR
     subgraph OFFLINE["⚙️ OFFLINE · runs locally / in CI"]
-        A["data/catalog.json<br/>166 enriched titles"] --> B["tools/build_catalog.py<br/>merge + normalize + studios"]
+        A["data/catalog.json<br/>678 enriched titles"] --> B["tools/build_catalog.py<br/>merge + normalize + studios"]
+        Z["IMDb suggestion API + ratings TSV<br/>Wikipedia REST API"] --> B
         B --> C["pipeline/build_artifacts.py"]
         C --> C1["TF‑IDF vectors<br/>cosine top‑K"]
         C --> C2["SGD matrix factorization<br/>latent qᵢ + RMSE"]
@@ -107,11 +109,11 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-    S1["1 · Ingest<br/>100 original titles + 66 directory additions"] --> S2["2 · Normalize<br/>themes, tone, genres, cast, runtime"]
-    S2 --> S3["3 · Enrich<br/>studio tags · deterministic rating counts"]
+    S1["1 · Ingest<br/>100 original + 66 curated + 512 IMDb titles"] --> S2["2 · Normalize<br/>themes, tone, genres, cast, runtime"]
+    S2 --> S3["3 · Enrich<br/>IMDb id/rating/votes/poster · Wikipedia plot/director · studio tags"]
 
     S3 --> T1["TF‑IDF<br/>title ×2 + plot + themes ×2<br/>+ tone + genres + studio"]
-    S3 --> T2["Seeded synthetic ratings<br/>260 users × 166 items<br/>user taste = 3 favourite genres"]
+    S3 --> T2["Seeded synthetic ratings<br/>260 users × 678 items<br/>user taste = 3 favourite genres"]
 
     T1 --> T3["L2-normalized item vectors<br/>vocab = 3,252"]
     T2 --> T4["85 / 15 train–test split<br/>22,084 train · 3,789 test"]
@@ -136,7 +138,7 @@ flowchart TD
     style O fill:#07121b,stroke:#22d3ee,color:#e9f8fc
 ```
 
-> **On the rating data:** MovieLens is not bundled with this repository. The pipeline therefore builds a *seeded, reproducible* user–item matrix from each title's aggregate score and simulated genre preferences. It exercises the full MF machinery honestly (real SGD, real held-out RMSE). To train on real data, replace `build_ratings()` in `pipeline/build_artifacts.py` with a MovieLens CSV loader — the frontend needs no changes.
+> **On the rating data:** vote counts and average scores are real IMDb data (downloaded once from IMDb's public ratings TSV). The *user–item training matrix* is still a seeded, reproducible simulation built from those scores and genre preferences, because individual user histories are not public. The SGD training, regularization and held-out RMSE are entirely real. To train on MovieLens, replace `build_ratings()` in `pipeline/build_artifacts.py` — the frontend needs no changes.
 
 ---
 
@@ -177,10 +179,10 @@ $$
 | Regularization | `λ = 0.06` | controls overfitting |
 | Learning rate | `η = 0.008` | SGD step size |
 | Epochs | `40` | full passes over training rows |
-| Train RMSE | `0.5920` | fit on 22,084 observed ratings |
-| **Test RMSE** | **`0.6886`** | held-out 3,789 ratings |
-| Bias-only baseline | `0.8274` | model without latent interaction |
-| **Improvement** | **`16.8 %`** | latent factors genuinely help |
+| Train RMSE | `0.6028` | fit on 90,429 observed ratings |
+| **Test RMSE** | **`0.6525`** | held-out 15,877 ratings |
+| Bias-only baseline | `0.8138` | model without latent interaction |
+| **Improvement** | **`19.8 %`** | latent factors genuinely help |
 
 ### 4 · Blend & cold-start damping
 
@@ -206,7 +208,7 @@ sequenceDiagram
     U->>P: GET /cine-ai
     P-->>J: index.html + css + js
     J->>D: fetch movies.json / similarity.json / model.json
-    D-->>J: 166 titles · 166 top-K lists · metrics
+    D-->>J: 678 titles · 678 top-K lists · metrics
     J->>J: populate selects, restore likes from localStorage
 
     U->>J: type "Toy Story"
@@ -255,13 +257,13 @@ flowchart TD
 | | Baseline cosine vs latent side-by-side | ✅ | Comparison table |
 | | Mobile / desktop responsive layout | ✅ | CSS media queries |
 | | Keyboard navigation + empty states | ✅ | Typeahead ↑↓/Enter/Esc, cards |
-| **3 · Scale** | 166-title online directory | ✅ | Directory |
+| **3 · Scale** | 678-title online directory with inventory filters | ✅ | Library / Genres |
 | | Liked/rated session state → blended taste | ✅ | My Taste (`localStorage`) |
 | | Watch Together (two-seed compromise) | ✅ | My Taste |
 | | Anonymous no-match query log | ✅ | Local-only `localStorage` |
 | | SEO metadata + OpenGraph + sitemap | ✅ | `<head>`, `robots.txt`, `sitemap.xml` |
 | | Latency readout on every query | ✅ | Discover (`performance.now()`) |
-| | Posters for all titles | ✅ | 166 generated SVGs |
+| | Posters for all titles | ✅ | 602 IMDb posters + 76 SVG fallbacks |
 
 ---
 
@@ -278,15 +280,18 @@ Cine.AI/
 │   │   ├── similarity.json          top-12 neighbours with all component scores
 │   │   └── model.json               RMSE, hyperparameters, vocab, genre counts
 │   ├── assets/
-│   │   ├── posters/*.svg            166 procedurally generated posters
+│   │   ├── posters/*.jpg/*.svg      602 IMDb posters + SVG fallbacks
 │   │   ├── favicon.svg
 │   │   └── og-image.svg             social share card
 │   ├── _headers                     CDN cache + security headers
 │   ├── robots.txt
 │   └── sitemap.xml
 ├── data/
-│   ├── catalog.json                 generated source of truth (166 titles)
-│   └── new_titles.py                66 curated directory additions
+│   ├── catalog.json                 generated source of truth (678 titles)
+│   ├── new_titles.py                66 curated directory additions
+│   ├── imdb_extra.py                512-title IMDb directory
+│   ├── enriched_extra.json          IMDb + Wikipedia metadata
+│   └── poster_overrides.json        IMDb posters for original titles
 ├── .github/workflows/deploy.yml     verify + deploy to Cloudflare Pages
 ├── tools/
 │   ├── build_catalog.py             merge + normalize + studio enrichment
@@ -320,16 +325,19 @@ python -m http.server 8080
 ```powershell
 cd Cine.AI
 python tools/build_catalog.py        # data/catalog.json
-python pipeline/build_artifacts.py   # public/data/* + 166 posters
+python tools/enrich_catalog.py      # IMDb ratings/cast/posters + Wikipedia plots
+python tools/fetch_original_posters.py
+python tools/repair_metadata.py     # fill thin Wikipedia entries
+python pipeline/build_artifacts.py   # public/data/* + posters
 ```
 
 Expected output:
 
 ```text
-[1/6] TF-IDF over 166 documents ...
+[1/6] TF-IDF over 678 documents ...
 [3/6] SGD matrix factorization (k=16, 40 epochs) ...
-       RMSE 0.6886 (bias-only baseline 0.8274)
-Done. 166 posters, 166 top-K lists, 4,724,130 simulated ratings.
+       RMSE 0.6525 (bias-only baseline 0.8138)
+Done. 678 posters, 678 top-K lists, 184,411,159 indexed votes.
 ```
 
 ### Option C — legacy Python CLI (v1 reference)
@@ -409,7 +417,7 @@ If you connect this repo inside Cloudflare Pages, use **exactly** these settings
 | **Performance** | `12 neighbours · ~2 ms lookup · read-only` badge under the query bar |
 | **Engagement** | Cards are clickable → reseed; liked-titles count in My Taste |
 | **Comprehension** | Formula cards, three-bar comparison, histogram, latent vector, explanations on every card |
-| **Catalog coverage** | `166 titles indexed` + Directory counts + filter result counts |
+| **Catalog coverage** | `678 titles indexed` + Library counts + genre/mood inventory tiles |
 | **Missing queries** | No-match strings stored locally and counted in My Taste for future catalog expansion |
 
 ---
@@ -443,8 +451,8 @@ If you connect this repo inside Cloudflare Pages, use **exactly** these settings
 - Renamed from **CineMovie.IO / CineAI v1** to **Cine AI**.
 - Re-platformed from a Python Cloudflare **Worker** to a **static Cloudflare Pages** site.
 - Brand theme changed from gold/red/purple to **black + cyan blue**.
-- Catalog expanded 100 → **166** titles, including the Pixar cluster from the original product vision.
-- Added **166 procedural SVG posters**, full metadata, rating distributions and latent vectors.
+- Catalog expanded 100 → **678** titles, including the Pixar cluster from the original product vision.
+- Added real IMDb ratings, IDs, cast and poster art for 512 additional titles plus Wikipedia plots/directors; 602 real posters and 76 generated fallbacks.
 - Added six workspaces: Discover, Directory, Mood Board, My Taste, Under the Hood, Curator.
 - Added top‑K artifact precomputation, cosine vs latent comparison, RMSE report, cold-start damping.
 - Added SEO metadata, OpenGraph card, JSON-LD, `robots.txt`, `sitemap.xml`.

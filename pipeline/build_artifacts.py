@@ -88,6 +88,8 @@ def doc_tokens(movie: dict) -> list[str]:
         + tokenize(" ".join(movie["tone"]))
         + tokenize(" ".join(movie["genres"]))
         + tokenize(movie.get("studio", ""))
+        + tokenize(movie.get("director", "")) * 2
+        + tokenize(" ".join(movie.get("cast", [])))
     )
 
 
