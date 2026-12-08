@@ -203,7 +203,9 @@ def latent_cosine(a: list[float], b: list[float]) -> float:
 # ----------------------------------------------------------------- distributions
 def rating_distribution(movie: dict) -> tuple[int, list[int]]:
     rng = random.Random(stable_seed(movie["id"]))
-    count = int(1800 + rng.random() * 42000 + movie["rating"] * 900)
+    # Real IMDb vote counts when available; deterministic estimate otherwise.
+    count = int(movie.get("votes") or movie.get("ratingCount") or
+                (1800 + rng.random() * 42000 + movie["rating"] * 900))
     sigma = 1.25 + (10 - movie["rating"]) * 0.12
     weights = [math.exp(-0.5 * ((b - movie["rating"]) / sigma) ** 2) for b in range(1, 11)]
     total_w = sum(weights)
@@ -395,17 +397,19 @@ def main() -> None:
     for i, m in enumerate(movies):
         count, buckets = rating_distribution(m)
         counts[m["id"]] = count
-        poster = f"assets/posters/{m['id']}.svg"
-        (poster_dir / f"{m['id']}.svg").write_text(
-            poster_svg(m, count), encoding="utf-8"
-        )
+        poster = m.get("poster", "")
+        if not poster or not (ROOT / "public" / poster).exists():
+            poster = f"assets/posters/{m['id']}.svg"
+            (poster_dir / f"{m['id']}.svg").write_text(
+                poster_svg(m, count), encoding="utf-8"
+            )
         item = dict(m)
         item.update({
             "poster": poster,
             "ratingCount": count,
             "ratingDistribution": buckets,
             "latent": mf["factors"][i],
-            "popularity": round(min(100, count / 450), 1),
+            "popularity": round(min(100, math.log10(1 + count) / math.log10(2_000_000) * 100), 1),
         })
         enriched.append(item)
 

@@ -3,273 +3,355 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cine AI — Watch what you love. Understand why.</title>
-  <meta name="description" content="Cine AI is an open recommender lab: discover movies by story similarity, latent taste vectors and rating distributions. 166 titles, zero sign-up, pure static edge site.">
-  <meta name="keywords" content="Cine AI, movie recommender, collaborative filtering, cosine similarity, matrix factorization, latent factors, MovieLens, Cloudflare Pages, open source">
-  <meta name="author" content="Cine AI">
-  <meta name="theme-color" content="#02060a">
+  <title>Cine AI — Movie Intelligence Dashboard</title>
+  <meta name="description" content="Cine AI: a transparent movie recommender with 600+ IMDb-backed titles, cosine similarity, latent taste vectors, rating distributions and a full discovery dashboard.">
+  <meta name="keywords" content="Cine AI, movie recommender, IMDb, collaborative filtering, cosine similarity, matrix factorization, Cloudflare Pages">
+  <meta name="theme-color" content="#03080d">
   <meta name="robots" content="index, follow, max-image-preview:large">
-
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cine AI">
-  <meta property="og:title" content="Cine AI — Watch what you love. Understand why.">
-  <meta property="og:description" content="Story-first movie discovery with transparent math: cosine similarity, latent taste vectors and rating distributions.">
+  <meta property="og:title" content="Cine AI — Movie Intelligence Dashboard">
+  <meta property="og:description" content="Discover films with visible maths: cosine similarity, latent taste vectors and rating distributions.">
   <meta property="og:url" content="https://cine-ai.pages.dev/">
   <meta property="og:image" content="https://cine-ai.pages.dev/assets/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cine AI — Watch what you love. Understand why.">
-  <meta name="twitter:description" content="Transparent movie recommendations, served as a static site on the edge.">
-  <meta name="twitter:image" content="https://cine-ai.pages.dev/assets/og-image.svg">
-
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="canonical" href="https://cine-ai.pages.dev/">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "name": "Cine AI",
-        "url": "https://cine-ai.pages.dev/",
-        "description": "Transparent, story-first movie discovery with cosine similarity, latent taste vectors and rating distributions."
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "Cine AI",
-        "applicationCategory": "EntertainmentApplication",
-        "operatingSystem": "Web",
-        "description": "Static, serverless movie recommender for movie fans and ML learners.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-      }
-    ]
-  }
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"WebSite","name":"Cine AI","url":"https://cine-ai.pages.dev/","description":"Transparent movie discovery with IMDb-backed metadata and explainable recommendations."},
+    {"@type":"SoftwareApplication","name":"Cine AI","applicationCategory":"EntertainmentApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  ]}
   </script>
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="backdrop" aria-hidden="true">
-    <div class="grid-lines"></div>
-    <div class="glow glow-a"></div>
-    <div class="glow glow-b"></div>
-    <div class="vignette"></div>
-  </div>
+<div class="app-shell">
 
-  <div class="wrap">
-    <header class="site-head">
-      <a class="brand" href="#discover">
-        <span class="brand-mark" aria-hidden="true"><span></span></span>
-        <span class="brand-text">CINE<b>AI</b><small>RECOMMENDER LAB</small></span>
-      </a>
-      <div class="head-right">
-        <span class="pill"><i class="dot"></i> STATIC · EDGE · LIVE</span>
-        <span class="pill pill-quiet"><b id="catalogCount">—</b> TITLES INDEXED</span>
+  <!-- ============================================================ SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#overview" aria-label="Cine AI dashboard">
+      <span class="brand-mark"><i></i></span>
+      <span class="brand-copy"><strong>CINE<b>AI</b></strong><small>INTELLIGENCE DASHBOARD</small></span>
+    </a>
+
+    <div class="side-status"><span class="pulse"></span><span>STATIC EDGE · LIVE</span><b id="sideCount">—</b></div>
+
+    <nav class="side-nav" aria-label="Primary">
+      <div class="nav-group">
+        <div class="nav-label">Workspace</div>
+        <button class="nav-item active" data-view="overview"><span class="ic">◧</span> Overview</button>
+        <button class="nav-item" data-view="discover"><span class="ic">⌕</span> Discover</button>
+        <button class="nav-item" data-view="library"><span class="ic">▦</span> Library</button>
+        <button class="nav-item" data-view="genres"><span class="ic">◈</span> Genres</button>
+      </div>
+      <div class="nav-group">
+        <div class="nav-label">Personal</div>
+        <button class="nav-item" data-view="mood"><span class="ic">◐</span> Mood Board</button>
+        <button class="nav-item" data-view="mylist"><span class="ic">✦</span> My List <span class="nav-badge" id="navLiked">0</span></button>
+        <button class="nav-item" data-view="together"><span class="ic">⇄</span> Watch Together</button>
+      </div>
+      <div class="nav-group">
+        <div class="nav-label">Intelligence</div>
+        <button class="nav-item" data-view="analytics"><span class="ic">∿</span> Analytics</button>
+        <button class="nav-item" data-view="curator"><span class="ic">◇</span> Curator</button>
+      </div>
+      <div class="nav-group">
+        <div class="nav-label">System</div>
+        <button class="nav-item" data-view="about"><span class="ic">ⓘ</span> About &amp; Deploy</button>
+      </div>
+    </nav>
+
+    <div class="side-foot">
+      <div class="side-foot-title">LOCAL SESSION</div>
+      <div class="side-foot-note">Likes &amp; searches stay in this browser. No account, no cookies.</div>
+      <div class="side-foot-meta mono">v2.1 · CLOUDFLARE PAGES</div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <!-- ============================================================ MAIN -->
+  <div class="main-area">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+      <div class="crumbs"><span>Cine AI</span><i>/</i><b id="crumb">Overview</b></div>
+      <form class="top-search" id="topSearchForm">
+        <span class="top-search-ic">⌕</span>
+        <input id="topSearch" type="search" autocomplete="off" role="combobox" aria-expanded="false"
+               aria-controls="typeahead" placeholder="Search any title…  (press / )">
+        <kbd>/</kbd>
+        <div class="typeahead" id="typeahead" role="listbox" hidden></div>
+      </form>
+      <div class="top-actions">
+        <span class="top-pill"><i class="dot"></i> 100% STATIC</span>
+        <button class="icon-button" id="clearLocal" title="Clear local session data" aria-label="Clear local session data">↺</button>
       </div>
     </header>
 
-    <nav class="tabs" role="tablist" aria-label="Workspace">
-      <button class="tab active" role="tab" aria-selected="true" data-tab="discover">01 <span>Discover</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="directory">02 <span>Directory</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="mood">03 <span>Mood Board</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="taste">04 <span>My Taste</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="lab">05 <span>Under the Hood</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="curator">06 <span>Curator</span></button>
-    </nav>
+    <main class="content" id="content">
 
-    <main>
-      <!-- ============================================================ DISCOVER -->
-      <section id="view-discover" role="tabpanel">
-        <div class="section-intro">
-          <div class="eyebrow">INTERACTIVE MOVIE DISCOVERY</div>
-          <h1>Find the film you loved. <span>See the maths behind the match.</span></h1>
-          <p>Type any title in the catalog. Cine AI ranks its nearest neighbours with TF‑IDF cosine similarity, a trained latent‑factor model and a transparent blended score — then shows you every component.</p>
-        </div>
-
-        <div class="glass hero" id="hero" aria-live="polite">
-          <div class="loading">LOADING MODEL ARTIFACTS<span class="dots"></span></div>
-        </div>
-
-        <div class="block-head">
-          <h2>Query the catalog</h2>
-          <span class="mono muted" id="recMeta">read-only lookup · no backend</span>
-        </div>
-        <div class="search-shell">
-          <div class="search-box">
-            <span class="search-icon" aria-hidden="true">⌕</span>
-            <input id="seedInput" type="search" autocomplete="off" role="combobox" aria-expanded="false"
-                   aria-controls="typeahead" placeholder="Try “Toy Story”, “Inception”, “Severance”…">
-            <button class="btn btn-primary" id="seedGo">Find similar <span aria-hidden="true">→</span></button>
-            <div class="typeahead" id="typeahead" role="listbox" hidden></div>
+      <!-- ---------------------------------------------------- OVERVIEW -->
+      <section class="view" data-view="overview">
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">COMMAND CENTER / 01</div>
+            <h1>Good evening. <span>Let's find something worth watching.</span></h1>
+            <p>One index of IMDb-backed films and series, ranked by story similarity, latent taste and real audience ratings — with every number visible.</p>
           </div>
-          <div class="examples">
-            <span class="mono muted">TRY:</span>
-            <button class="example" data-title="Toy Story">Toy Story</button>
-            <button class="example" data-title="Inception">Inception</button>
-            <button class="example" data-title="The Dark Knight">The Dark Knight</button>
-            <button class="example" data-title="Severance">Severance</button>
+          <button class="btn btn-primary" id="overviewExplore">Explore the library <span>→</span></button>
+        </div>
+
+        <div class="feature" id="feature">
+          <div class="loading-card">LOADING CATALOG…</div>
+        </div>
+
+        <div class="stat-grid" id="overviewStats"></div>
+
+        <div class="two-col">
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">CURATED PICKS</div><h3>Top rated in the index</h3></div>
+              <button class="link-btn" data-goto="library">View all →</button></div>
+            <div class="row-grid" id="topRated"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">SIGNAL</div><h3>Rating distribution</h3></div>
+              <button class="link-btn" data-goto="analytics">Open analytics →</button></div>
+            <div class="histogram" id="overviewHist"></div>
+            <p class="hint" id="overviewHistCaption"></p>
+            <div class="mini-metrics" id="overviewMetrics"></div>
           </div>
         </div>
-
-        <div class="block-head">
-          <h2>Nearest neighbours <span class="muted" id="recCount"></span></h2>
-          <div class="legend">
-            <span><i class="swatch swatch-story"></i> story cosine</span>
-            <span><i class="swatch swatch-latent"></i> latent</span>
-            <span><i class="swatch swatch-blend"></i> blended</span>
-          </div>
-        </div>
-        <div class="grid" id="recGrid"><div class="empty">Loading recommendations…</div></div>
       </section>
 
-      <!-- ============================================================ DIRECTORY -->
-      <section id="view-directory" role="tabpanel" hidden>
-        <div class="section-intro">
-          <div class="eyebrow">THE FULL DIRECTORY</div>
-          <h2>Browse every title in the index.</h2>
-          <p>166 films and series, each with plot, themes, cast, crew, ratings, a generated poster and a precomputed rating distribution. Filter it, sort it, or click any card to run a similarity query.</p>
+      <!-- ---------------------------------------------------- DISCOVER -->
+      <section class="view" data-view="discover" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">RECOMMENDATION ENGINE / 02</div>
+            <h1>Query a title. <span>See the neighbours.</span></h1>
+            <p>Every result is a precomputed top‑K lookup with its cosine, latent and blended components exposed.</p>
+          </div>
         </div>
-        <div class="stat-strip" id="dirStats"></div>
-        <div class="toolbar glass">
-          <input id="dirSearch" type="search" placeholder="Search title, theme, director, cast…" aria-label="Search directory">
-          <select id="dirGenre" aria-label="Filter by genre"><option value="">All genres</option></select>
-          <select id="dirType" aria-label="Filter by type">
-            <option value="">Movies + Series</option><option value="movie">Movies</option><option value="series">Series</option>
-          </select>
-          <select id="dirMood" aria-label="Filter by mood"><option value="">All moods</option></select>
-          <select id="dirSort" aria-label="Sort results">
-            <option value="rating">Highest rated</option>
-            <option value="popular">Most rated</option>
-            <option value="new">Newest first</option>
-            <option value="old">Oldest first</option>
-            <option value="az">A → Z</option>
-          </select>
+        <div class="query-card">
+          <div class="query-input">
+            <span class="query-ic">⌕</span>
+            <input id="discoverInput" type="search" placeholder="Type a title — e.g. Toy Story, Inception, RRR…" autocomplete="off">
+            <button class="btn btn-primary" id="discoverGo">Find similar →</button>
+          </div>
+          <div class="chips" id="examples">
+            <span class="mono muted">QUICK:</span>
+            <button class="chip-btn" data-title="Toy Story">Toy Story</button>
+            <button class="chip-btn" data-title="Inception">Inception</button>
+            <button class="chip-btn" data-title="The Dark Knight">The Dark Knight</button>
+            <button class="chip-btn" data-title="RRR">RRR</button>
+          </div>
         </div>
-        <div class="block-head"><h2>Results <span class="muted mono" id="dirCount"></span></h2></div>
-        <div class="grid" id="dirGrid"></div>
-        <div class="center"><button class="btn btn-ghost" id="dirMore">Load more titles ↓</button></div>
+        <div class="result-hero glass" id="resultHero"></div>
+        <div class="section-head">
+          <div><div class="eyebrow">NEAREST NEIGHBOURS</div><h2>Ranked by blended similarity <span class="muted mono" id="recMeta"></span></h2></div>
+          <div class="legend"><span><i class="sw s1"></i>story</span><span><i class="sw s2"></i>latent</span><span><i class="sw s3"></i>blend</span></div>
+        </div>
+        <div class="grid" id="recGrid"></div>
       </section>
 
-      <!-- ============================================================ MOOD -->
-      <section id="view-mood" role="tabpanel" hidden>
-        <div class="section-intro">
-          <div class="eyebrow">MOOD BOARD</div>
-          <h2>What does tonight feel like?</h2>
-          <p>Pick an energy. Cine AI combines mood tags, latent taste affinity and rating quality to surface a balanced watchlist.</p>
+      <!-- ---------------------------------------------------- LIBRARY -->
+      <section class="view" data-view="library" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">FULL INVENTORY / 03</div>
+            <h1>The library. <span>Every title, fully searchable.</span></h1>
+            <p>Filter by genre, mood, type and decade. Sort by IMDb rating or vote count. Click a card to run a similarity query.</p>
+          </div>
+          <div class="mono muted" id="libCounter"></div>
         </div>
-        <div class="glass mood-row" id="moodRow" role="group" aria-label="Mood filters"></div>
-        <div class="block-head"><h2 id="moodTitle">Dark picks</h2></div>
+        <div class="stat-grid compact" id="libStats"></div>
+        <div class="filter-bar glass">
+          <input id="libSearch" type="search" placeholder="Search title, director, cast, theme…" aria-label="Search library">
+          <select id="libGenre" aria-label="Genre"><option value="">All genres</option></select>
+          <select id="libMood" aria-label="Mood"><option value="">All moods</option></select>
+          <select id="libType" aria-label="Type"><option value="">Films + Series</option><option value="movie">Films</option><option value="series">Series</option></select>
+          <select id="libDecade" aria-label="Decade"><option value="">All decades</option></select>
+          <select id="libSort" aria-label="Sort">
+            <option value="rating">Highest rated</option><option value="votes">Most voted</option>
+            <option value="new">Newest</option><option value="old">Oldest</option><option value="az">A → Z</option>
+          </select>
+        </div>
+        <div class="grid" id="libGrid"></div>
+        <div class="center"><button class="btn btn-ghost" id="libMore">Load more titles ↓</button></div>
+      </section>
+
+      <!-- ---------------------------------------------------- GENRES -->
+      <section class="view" data-view="genres" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">TAXONOMY / 04</div>
+            <h1>Genres &amp; moods. <span>The map of the catalog.</span></h1>
+            <p>Each tile is a live slice of the inventory — click one to open that genre in the library.</p>
+          </div>
+        </div>
+        <div class="section-head"><div><div class="eyebrow">GENRE INVENTORY</div><h2 id="genreCount"></h2></div></div>
+        <div class="genre-grid" id="genreGrid"></div>
+        <div class="section-head"><div><div class="eyebrow">MOOD INVENTORY</div><h2>How does it feel?</h2></div></div>
+        <div class="genre-grid moods" id="moodInventory"></div>
+      </section>
+
+      <!-- ---------------------------------------------------- MOOD -->
+      <section class="view" data-view="mood" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">MOOD BOARD / 05</div>
+            <h1>What's the vibe tonight?</h1>
+            <p>Mood tags, rating quality and volume combine into a balanced watchlist.</p>
+          </div>
+        </div>
+        <div class="mood-bar glass" id="moodBar"></div>
+        <div class="section-head"><div><div class="eyebrow">CURATED FOR YOU</div><h2 id="moodTitle"></h2></div></div>
         <div class="grid" id="moodGrid"></div>
       </section>
 
-      <!-- ============================================================ TASTE -->
-      <section id="view-taste" role="tabpanel" hidden>
-        <div class="section-intro">
-          <div class="eyebrow">SESSION TASTE PROFILE</div>
-          <h2>Blend the films you love.</h2>
-          <p>Add titles on any card. Cine AI builds a genre DNA profile and blends the top‑K neighbourhoods of every liked film into one personalized ranking.</p>
-          <p class="privacy"><span class="mono">LOCAL ONLY</span> — likes and anonymous no-match queries stay in this browser's localStorage. No account, no cookies, no telemetry sent anywhere.</p>
+      <!-- ---------------------------------------------------- MY LIST -->
+      <section class="view" data-view="mylist" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">PERSONAL / 06</div>
+            <h1>My list. <span>Your taste, locally stored.</span></h1>
+            <p>Add titles anywhere in the dashboard. Cine AI builds a genre DNA profile and blends the neighbourhoods of all your picks.</p>
+          </div>
+          <button class="btn btn-ghost" id="clearLiked">Clear list</button>
         </div>
         <div class="two-col">
-          <div class="glass panel">
-            <div class="panel-head"><h3>Liked titles</h3><button class="link-btn" id="clearLiked">clear all</button></div>
-            <div class="chips" id="likedChips"><span class="muted">Nothing yet — add a film from any card.</span></div>
-            <h4 class="subhead">Your genre DNA</h4>
-            <div id="tasteDna" class="dna"><span class="muted">Add two or three titles to see your taste vector.</span></div>
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">SESSION STATE</div><h3>Saved titles</h3></div><span class="mono muted" id="likedCount"></span></div>
+            <div class="chips" id="likedChips"></div>
+            <div class="eyebrow spaced">GENRE DNA</div>
+            <div class="dna" id="tasteDna"></div>
           </div>
-          <div class="glass panel">
-            <div class="panel-head"><h3>Watch together</h3><span class="mono muted">2 seeds</span></div>
-            <p class="small muted">Pick two VERY different tastes. We score every title against both neighbourhoods and surface the best compromise.</p>
-            <div class="pair">
-              <select id="pairA" aria-label="First movie"><option value="">Choose first…</option></select>
-              <span class="mono">×</span>
-              <select id="pairB" aria-label="Second movie"><option value="">Choose second…</option></select>
-              <button class="btn btn-ghost" id="pairGo">Mix</button>
-            </div>
-            <div class="grid grid-mini" id="pairGrid"></div>
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">PRIVACY</div><h3>Nothing leaves this device</h3></div></div>
+            <p class="hint">Likes, filters and no-match queries are written to <span class="mono">localStorage</span>. There is no backend to send them to.</p>
+            <div class="privacy-list" id="privacyList"></div>
           </div>
         </div>
-        <div class="block-head"><h2>Blended for you</h2><span class="mono muted" id="tasteMeta"></span></div>
-        <div class="grid" id="tasteGrid"><div class="empty">Add a few liked titles to build your profile.</div></div>
+        <div class="section-head"><div><div class="eyebrow">BLENDED RECOMMENDATIONS</div><h2>Built from your list</h2></div></div>
+        <div class="grid" id="tasteGrid"></div>
       </section>
 
-      <!-- ============================================================ LAB -->
-      <section id="view-lab" role="tabpanel" hidden>
-        <div class="section-intro">
-          <div class="eyebrow">UNDER THE HOOD</div>
-          <h2>A recommender you can inspect.</h2>
-          <p>The model is trained offline. The browser only reads precomputed numbers — so every score you see can be traced back to a formula, a vector and a rating distribution.</p>
+      <!-- ---------------------------------------------------- TOGETHER -->
+      <section class="view" data-view="together" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">PAIRING / 07</div>
+            <h1>Watch together. <span>Two tastes, one shortlist.</span></h1>
+            <p>Pick two very different films. Cine AI scores the whole library against both neighbourhoods and keeps the best compromise.</p>
+          </div>
         </div>
+        <div class="pair-card glass">
+          <div class="pair-field"><label>Viewer A</label><select id="pairA"></select></div>
+          <span class="pair-x">×</span>
+          <div class="pair-field"><label>Viewer B</label><select id="pairB"></select></div>
+          <button class="btn btn-primary" id="pairGo">Find the middle ground →</button>
+        </div>
+        <div class="section-head"><div><div class="eyebrow">COMPROMISE PICKS</div><h2>Good for both</h2></div></div>
+        <div class="grid" id="pairGrid"></div>
+      </section>
 
+      <!-- ---------------------------------------------------- ANALYTICS -->
+      <section class="view" data-view="analytics" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">UNDER THE HOOD / 08</div>
+            <h1>The maths, in the open.</h1>
+            <p>Training happens offline. The dashboard only reads precomputed numbers — every one traceable to a formula.</p>
+          </div>
+        </div>
         <div class="formula-grid" id="formulaGrid"></div>
-
-        <div class="stat-strip" id="modelStats"></div>
-
+        <div class="stat-grid compact" id="modelStats"></div>
         <div class="two-col">
-          <div class="glass panel">
-            <div class="panel-head"><h3>Baseline vs latent similarity</h3>
-              <select id="labSeed" aria-label="Movie to inspect"></select>
-            </div>
-            <p class="small muted">Same query, two models. Story cosine reads plot language; the latent model reads learned taste dimensions. The blend is what you see in Discover.</p>
-            <div class="compare-table" id="compareTable"></div>
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">MODEL COMPARISON</div><h3>Baseline vs latent</h3></div>
+              <select id="labSeed" aria-label="Title to inspect"></select></div>
+            <p class="hint">Story cosine reads language; the latent model reads learned taste dimensions. The blend is what Discover shows.</p>
+            <div class="compare" id="compareTable"></div>
           </div>
-          <div class="glass panel">
-            <div class="panel-head"><h3>Rating distribution</h3>
-              <div class="seg" role="group" aria-label="Distribution scope">
-                <button class="seg-btn active" data-dist="movie">This title</button>
-                <button class="seg-btn" data-dist="global">Whole catalog</button>
-              </div>
-            </div>
-            <div id="histogram" class="histogram"></div>
-            <p class="small muted" id="histCaption"></p>
-            <h4 class="subhead">Latent taste vector <span class="mono muted">qᵢ · 16 dims</span></h4>
-            <div id="latentBars" class="latent-bars"></div>
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">DISTRIBUTION</div><h3>Rating histogram</h3></div>
+              <div class="segmented"><button class="seg active" data-dist="movie">Title</button><button class="seg" data-dist="global">Catalog</button></div></div>
+            <div class="histogram tall" id="histogram"></div>
+            <p class="hint" id="histCaption"></p>
+            <div class="eyebrow spaced">LATENT VECTOR · qᵢ</div>
+            <div class="latent" id="latentBars"></div>
           </div>
         </div>
-
-        <div class="glass panel code-panel">
-          <div class="panel-head"><h3>Retrain the artifacts yourself</h3><span class="mono muted">python 3.10+</span></div>
-          <pre><code>python tools/build_catalog.py      # merge catalog + directory expansion
-python pipeline/build_artifacts.py # TF-IDF → cosine → SGD factors → RMSE → JSON/SVG
-
-# deploy the generated static site
+        <div class="panel code-panel">
+          <div class="panel-head"><div><div class="eyebrow">REPRODUCIBLE</div><h3>Rebuild the artifacts</h3></div></div>
+          <pre><code>python tools/build_catalog.py
+python tools/enrich_catalog.py     # IMDb + Wikipedia enrichment
+python pipeline/build_artifacts.py # TF-IDF -> cosine -> SGD -> RMSE -> JSON/SVG
 npx wrangler pages deploy public --project-name cine-ai</code></pre>
         </div>
       </section>
 
-      <!-- ============================================================ CURATOR -->
-      <section id="view-curator" role="tabpanel" hidden>
-        <div class="section-intro">
-          <div class="eyebrow">GROUNDED CURATOR</div>
-          <h2>Ask about anything in the catalog.</h2>
-          <p>A deterministic, catalog-grounded curator — no LLM, no API key, no network call. It answers plot, cast, mood and “what next?” questions from the same data.</p>
+      <!-- ---------------------------------------------------- CURATOR -->
+      <section class="view" data-view="curator" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">CURATOR / 09</div>
+            <h1>Ask the catalog.</h1>
+            <p>A deterministic, grounded assistant — no LLM, no API key, no network call.</p>
+          </div>
         </div>
-        <div class="glass chat">
+        <div class="chat glass">
           <div class="chat-log" id="chatLog" aria-live="polite">
-            <div class="msg bot">Hey — I'm the Cine AI curator. Ask me about a plot, what to watch after a film, or what fits your mood tonight.</div>
+            <div class="msg bot">Hey — I'm the Cine AI curator. Ask about a plot, what to watch next, or what fits your mood.</div>
           </div>
           <div class="suggestions" id="chatSuggestions">
-            <button>What is Toy Story about?</button>
-            <button>Movies like Interstellar</button>
-            <button>Something for a dark night</button>
-            <button>Best Sci-Fi titles</button>
-            <button>Who directed Dune?</button>
+            <button>What is RRR about?</button><button>Movies like Inception</button>
+            <button>Something for a dark night</button><button>Best Sci-Fi titles</button>
+            <button>Who directed Parasite?</button>
           </div>
-          <form class="chat-form" id="chatForm">
-            <input id="chatInput" autocomplete="off" placeholder="Ask your curator…" aria-label="Message">
-            <button class="btn btn-primary" type="submit">Send</button>
-          </form>
+          <form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask your curator…" aria-label="Message"><button class="btn btn-primary" type="submit">Send</button></form>
         </div>
       </section>
-    </main>
 
-    <footer class="site-foot">
-      <div><b>CINE<span>AI</span></b> — Watch what you love. Understand why.</div>
-      <div class="foot-links">
-        <a href="#directory">Directory</a><a href="#lab">The maths</a>
-        <a href="https://github.com/tayyabahmadq/Cine.AI" rel="noopener">Source</a>
-      </div>
-      <div class="mono">STATIC SITE · CLOUDFLARE PAGES · NO SIGN-UP · NO TRACKING</div>
-    </footer>
+      <!-- ---------------------------------------------------- ABOUT -->
+      <section class="view" data-view="about" hidden>
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">SYSTEM / 10</div>
+            <h1>About &amp; deployment.</h1>
+            <p>Everything you need to understand, rebuild and host this project.</p>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">ARCHITECTURE</div><h3>Offline training, static serving</h3></div></div>
+            <ul class="bullet-list">
+              <li><b>Ingest</b> — curated IMDb directory + original catalog, enriched from IMDb and Wikipedia.</li>
+              <li><b>Train</b> — TF‑IDF cosine and regularized SGD matrix factorization in Python.</li>
+              <li><b>Export</b> — top‑12 neighbours, rating histograms, latent vectors, posters.</li>
+              <li><b>Serve</b> — Cloudflare Pages serves files; the browser does zero heavy math.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">DEPLOY</div><h3>Three ways</h3></div></div>
+            <ul class="bullet-list">
+              <li><b>GitHub Actions</b> — add <span class="mono">CLOUDFLARE_API_TOKEN</span> and <span class="mono">CLOUDFLARE_ACCOUNT_ID</span> secrets; push to <span class="mono">main</span>.</li>
+              <li><b>CLI</b> — <span class="mono">npx wrangler pages deploy public --project-name cine-ai</span>.</li>
+              <li><b>Pages Git</b> — preset None, no build command, no deploy command, output <span class="mono">public</span>.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="panel about-panel">
+          <div class="eyebrow">SOURCE &amp; CREDITS</div>
+          <p>Movie metadata and poster art: IMDb (non-commercial educational use). Plot summaries: Wikipedia. All recommendations and metrics are computed locally by this project's Python pipeline.</p>
+          <div class="about-links"><a href="https://github.com/tayyabahmadq/Cine.AI">GitHub repository →</a><a href="https://dash.cloudflare.com/">Cloudflare dashboard →</a></div>
+        </div>
+      </section>
+
+    </main>
+    <footer class="app-foot"><b>CINE AI</b> · Watch what you love. Understand why. <span class="mono">NO SIGN-UP · NO TRACKING · STATIC EDGE</span></footer>
   </div>
+</div>
 </body>
 </html>

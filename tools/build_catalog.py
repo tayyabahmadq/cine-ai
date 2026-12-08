@@ -22,6 +22,10 @@ sys.path.insert(0, str(ROOT))
 from catalog_data import MOVIES as ORIGINAL_TITLES  # noqa: E402
 from data.new_titles import NEW_TITLES  # noqa: E402
 
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+ENRICHED_PATH = DATA_DIR / "enriched_extra.json"
+POSTER_OVERRIDES = DATA_DIR / "poster_overrides.json"
+
 REQUIRED = {
     "id", "title", "year", "type", "genres", "mood", "tone",
     "themes", "plot", "rating", "runtime", "director", "cast", "language",
@@ -54,8 +58,10 @@ def clean(movie: dict) -> dict:
 
 
 def main() -> None:
+    enriched = json.loads(ENRICHED_PATH.read_text(encoding="utf-8")) if ENRICHED_PATH.exists() else []
+    poster_overrides = json.loads(POSTER_OVERRIDES.read_text(encoding="utf-8")) if POSTER_OVERRIDES.exists() else {}
     seen: dict[str, dict] = {}
-    for movie in [*ORIGINAL_TITLES, *NEW_TITLES]:
+    for movie in [*ORIGINAL_TITLES, *NEW_TITLES, *enriched]:
         missing = REQUIRED - set(movie)
         if missing:
             raise ValueError(f"{movie.get('id')}: missing fields {sorted(missing)}")
@@ -63,6 +69,8 @@ def main() -> None:
         studio = next((name for name, ids in STUDIOS.items() if item["id"] in ids), "")
         if studio:
             item["studio"] = studio
+        if item["id"] in poster_overrides:
+            item["poster"] = poster_overrides[item["id"]]
         if item["id"] in seen:
             raise ValueError(f"duplicate id: {item['id']}")
         seen[item["id"]] = item
