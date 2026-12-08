@@ -473,18 +473,22 @@
       t += 0.008;
       ctx.clearRect(0, 0, w, h);
       const g = ctx.createRadialGradient(w * (0.72 + Math.sin(t) * 0.03), h * 0.18, 0, w * 0.72, h * 0.18, Math.max(w, h) * 0.55);
-      g.addColorStop(0, "rgba(0,229,255,0.10)");
-      g.addColorStop(0.45, "rgba(0,229,255,0.03)");
-      g.addColorStop(1, "rgba(0,229,255,0)");
+      g.addColorStop(0, "rgba(124,140,255,0.13)");
+      g.addColorStop(0.4, "rgba(167,139,250,0.06)");
+      g.addColorStop(1, "rgba(0,0,0,0)");
       ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+      const g2 = ctx.createRadialGradient(w * 0.18, h * 0.75, 0, w * 0.18, h * 0.75, Math.max(w, h) * 0.35);
+      g2.addColorStop(0, "rgba(45,212,191,0.07)");
+      g2.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = g2; ctx.fillRect(0, 0, w, h);
       for (const p of dots) {
         p.x += p.vx; p.y += p.vy;
         if (p.x < -0.05) p.x = 1.05; if (p.x > 1.05) p.x = -0.05;
         if (p.y < -0.05) p.y = 1.05; if (p.y > 1.05) p.y = -0.05;
-        ctx.beginPath(); ctx.fillStyle = `rgba(111,240,255,${p.a})`;
+        ctx.beginPath(); ctx.fillStyle = `rgba(167,139,250,${p.a})`;
         ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2); ctx.fill();
       }
-      ctx.strokeStyle = "rgba(0,229,255,0.035)"; ctx.lineWidth = 1;
+      ctx.strokeStyle = "rgba(124,140,255,0.035)"; ctx.lineWidth = 1;
       const gap = 96;
       for (let x = (t * 10) % gap; x < w; x += gap) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
       for (let y = (t * 10) % gap; y < h; y += gap) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
