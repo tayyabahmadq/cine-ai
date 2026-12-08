@@ -25650,5 +25650,614 @@
     "imdbId": "tt3895150",
     "votes": 55669,
     "poster": "assets/posters/your-lie-in-april.jpg"
+  },
+  {
+    "id": "the-lion-king-1994",
+    "title": "The Lion King",
+    "year": 1994,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Feel-Good"
+    ],
+    "tone": [
+      "mythic",
+      "heartfelt"
+    ],
+    "themes": [
+      "identity",
+      "responsibility",
+      "family"
+    ],
+    "plot": "A young lion prince flees his kingdom after tragedy, only to learn the meaning of responsibility and courage.",
+    "rating": 8.5,
+    "runtime": 88,
+    "director": "Roger Allers",
+    "cast": [
+      "Matthew Broderick",
+      "Jeremy Irons",
+      "James Earl Jones"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "her-2013",
+    "title": "Her",
+    "year": 2013,
+    "type": "movie",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Emotional",
+      "Mind-Bending"
+    ],
+    "tone": [
+      "tender",
+      "melancholic"
+    ],
+    "themes": [
+      "loneliness",
+      "love",
+      "technology"
+    ],
+    "plot": "A lonely writer develops an unexpected relationship with an advanced operating system designed to meet his every need.",
+    "rating": 8.0,
+    "runtime": 126,
+    "director": "Spike Jonze",
+    "cast": [
+      "Joaquin Phoenix",
+      "Scarlett Johansson",
+      "Amy Adams"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "spider-man-no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Feel-Good"
+    ],
+    "tone": [
+      "emotional",
+      "spectacular"
+    ],
+    "themes": [
+      "responsibility",
+      "identity",
+      "sacrifice"
+    ],
+    "plot": "Peter Parker asks Doctor Strange for help restoring his secret identity, but the spell unleashes villains from other universes.",
+    "rating": 8.2,
+    "runtime": 148,
+    "director": "Jon Watts",
+    "cast": [
+      "Tom Holland",
+      "Zendaya",
+      "Benedict Cumberbatch"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "the-batman-2022",
+    "title": "The Batman",
+    "year": 2022,
+    "type": "movie",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Intense"
+    ],
+    "tone": [
+      "noir",
+      "brooding"
+    ],
+    "themes": [
+      "justice",
+      "corruption",
+      "vengeance"
+    ],
+    "plot": "Batman investigates a sadistic killer's trail of cryptic clues that exposes corruption in Gotham City.",
+    "rating": 7.8,
+    "runtime": 176,
+    "director": "Matt Reeves",
+    "cast": [
+      "Robert Pattinson",
+      "Zoë Kravitz",
+      "Paul Dano"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "dune-part-one",
+    "title": "Dune",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Epic",
+      "Mind-Bending"
+    ],
+    "tone": [
+      "mythic",
+      "grand"
+    ],
+    "themes": [
+      "destiny",
+      "power",
+      "ecology"
+    ],
+    "plot": "Paul Atreides travels to the dangerous desert planet Arrakis, where his family becomes entangled in a battle for control of spice.",
+    "rating": 8.0,
+    "runtime": 155,
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Timothée Chalamet",
+      "Rebecca Ferguson",
+      "Oscar Isaac"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "barbie-2023",
+    "title": "Barbie",
+    "year": 2023,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "mood": [
+      "Funny",
+      "Feel-Good"
+    ],
+    "tone": [
+      "playful",
+      "satirical"
+    ],
+    "themes": [
+      "identity",
+      "womanhood",
+      "self-discovery"
+    ],
+    "plot": "Barbie suffers a crisis that leads her into the real world, where she discovers both the joys and challenges of being human.",
+    "rating": 6.8,
+    "runtime": 114,
+    "director": "Greta Gerwig",
+    "cast": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "America Ferrera"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "the-hunger-games",
+    "title": "The Hunger Games",
+    "year": 2012,
+    "type": "movie",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Intense",
+      "Thrilling"
+    ],
+    "tone": [
+      "dystopian",
+      "urgent"
+    ],
+    "themes": [
+      "survival",
+      "rebellion",
+      "media"
+    ],
+    "plot": "Katniss Everdeen volunteers to take her sister's place in a televised fight to the death in a dystopian society.",
+    "rating": 7.2,
+    "runtime": 142,
+    "director": "Gary Ross",
+    "cast": [
+      "Jennifer Lawrence",
+      "Josh Hutcherson",
+      "Liam Hemsworth"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "a-quiet-place-2018",
+    "title": "A Quiet Place",
+    "year": 2018,
+    "type": "movie",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Intense",
+      "Dark"
+    ],
+    "tone": [
+      "tense",
+      "sparse"
+    ],
+    "themes": [
+      "family",
+      "survival",
+      "sacrifice"
+    ],
+    "plot": "A family must live in silence to avoid mysterious creatures that hunt by sound.",
+    "rating": 7.5,
+    "runtime": 90,
+    "director": "John Krasinski",
+    "cast": [
+      "Emily Blunt",
+      "John Krasinski",
+      "Millicent Simmonds"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "shogun-2024",
+    "title": "Shōgun",
+    "year": 2024,
+    "type": "series",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "History"
+    ],
+    "mood": [
+      "Epic",
+      "Intense"
+    ],
+    "tone": [
+      "political",
+      "immersive"
+    ],
+    "themes": [
+      "power",
+      "culture",
+      "survival"
+    ],
+    "plot": "A shipwrecked English sailor becomes entangled in political intrigue in feudal Japan.",
+    "rating": 8.6,
+    "runtime": 60,
+    "director": "Rachel Kondo",
+    "cast": [
+      "Hiroyuki Sanada",
+      "Cosmo Jarvis",
+      "Anna Sawai"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "dark-2017",
+    "title": "Dark",
+    "year": 2017,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Dark",
+      "Mind-Bending"
+    ],
+    "tone": [
+      "complex",
+      "moody"
+    ],
+    "themes": [
+      "time",
+      "fate",
+      "family"
+    ],
+    "plot": "The disappearance of children in a German town exposes tangled relationships and a time-travel conspiracy spanning generations.",
+    "rating": 8.7,
+    "runtime": 60,
+    "director": "Baran bo Odar",
+    "cast": [
+      "Louis Hofmann",
+      "Lisa Vicari",
+      "Andreas Pietschmann"
+    ],
+    "language": "German"
+  },
+  {
+    "id": "black-bird",
+    "title": "Black Bird",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Intense"
+    ],
+    "tone": [
+      "tense",
+      "psychological"
+    ],
+    "themes": [
+      "truth",
+      "manipulation",
+      "redemption"
+    ],
+    "plot": "A convicted drug dealer is offered freedom if he can elicit a confession from a suspected serial killer in prison.",
+    "rating": 8.1,
+    "runtime": 58,
+    "director": "Dennis Lehane",
+    "cast": [
+      "Taron Egerton",
+      "Paul Walter Hauser",
+      "Ray Liotta"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "slow-horses",
+    "title": "Slow Horses",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Dark",
+      "Intense"
+    ],
+    "tone": [
+      "wry",
+      "spy-thriller"
+    ],
+    "themes": [
+      "espionage",
+      "redemption",
+      "failure"
+    ],
+    "plot": "A team of disgraced MI5 agents led by a miserable boss stumble into real espionage dangers.",
+    "rating": 8.3,
+    "runtime": 45,
+    "director": "Will Smith",
+    "cast": [
+      "Gary Oldman",
+      "Jack Lowden",
+      "Kristin Scott Thomas"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "beef",
+    "title": "Beef",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Intense"
+    ],
+    "tone": [
+      "unhinged",
+      "raw"
+    ],
+    "themes": [
+      "anger",
+      "loneliness",
+      "identity"
+    ],
+    "plot": "A road rage incident between two strangers escalates into an all-consuming feud that upends their lives.",
+    "rating": 8.0,
+    "runtime": 35,
+    "director": "Lee Sung Jin",
+    "cast": [
+      "Steven Yeun",
+      "Ali Wong",
+      "Joseph Lee"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "one-piece-live-action",
+    "title": "One Piece",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Adventurous",
+      "Feel-Good"
+    ],
+    "tone": [
+      "swashbuckling",
+      "earnest"
+    ],
+    "themes": [
+      "friendship",
+      "freedom",
+      "dreams"
+    ],
+    "plot": "Monkey D. Luffy and his pirate crew sail in search of the ultimate treasure known as the One Piece.",
+    "rating": 8.3,
+    "runtime": 55,
+    "director": "Matt Owens",
+    "cast": [
+      "Iñaki Godoy",
+      "Emily Rudd",
+      "Mackenyu"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "inside-out-2-2024",
+    "title": "Inside Out 2",
+    "year": 2024,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Emotional"
+    ],
+    "tone": [
+      "playful",
+      "heartfelt"
+    ],
+    "themes": [
+      "anxiety",
+      "identity",
+      "growing up"
+    ],
+    "plot": "Riley enters puberty and her mind headquarters is disrupted by new emotions including Anxiety.",
+    "rating": 7.6,
+    "runtime": 96,
+    "director": "Kelsey Mann",
+    "cast": [
+      "Amy Poehler",
+      "Maya Hawke",
+      "Kensington Tallman"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "the-penguin",
+    "title": "The Penguin",
+    "year": 2024,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Intense"
+    ],
+    "tone": [
+      "gritty",
+      "gangster"
+    ],
+    "themes": [
+      "power",
+      "ambition",
+      "loyalty"
+    ],
+    "plot": "Oz Cobb rises through Gotham's criminal underworld after the events of The Batman.",
+    "rating": 8.6,
+    "runtime": 60,
+    "director": "Lauren LeFranc",
+    "cast": [
+      "Colin Farrell",
+      "Cristin Milioti",
+      "Rhenzy Feliz"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "blue-eye-samurai",
+    "title": "Blue Eye Samurai",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation"
+    ],
+    "mood": [
+      "Intense",
+      "Dark"
+    ],
+    "tone": [
+      "stylish",
+      "violent"
+    ],
+    "themes": [
+      "revenge",
+      "identity",
+      "honor"
+    ],
+    "plot": "A mixed-race master of the sword lives in disguise while seeking vengeance in Edo-period Japan.",
+    "rating": 8.7,
+    "runtime": 45,
+    "director": "Michael Green",
+    "cast": [
+      "Maya Erskine",
+      "Kenneth Branagh",
+      "Masi Oka"
+    ],
+    "language": "English"
+  },
+  {
+    "id": "x-men-97",
+    "title": "X-Men '97",
+    "year": 2024,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic"
+    ],
+    "tone": [
+      "heroic",
+      "nostalgic"
+    ],
+    "themes": [
+      "prejudice",
+      "teamwork",
+      "hope"
+    ],
+    "plot": "The X-Men face new challenges after the loss of Professor X as old enemies and new threats emerge.",
+    "rating": 8.7,
+    "runtime": 30,
+    "director": "Beau DeMayo",
+    "cast": [
+      "Ray Chase",
+      "Jennifer Hale",
+      "Cal Dodd"
+    ],
+    "language": "English"
   }
 ]
