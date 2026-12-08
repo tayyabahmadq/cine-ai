@@ -1,0 +1,10 @@
+# Render Blueprint — deploy Cine AI as a pure static site.
+# No Python/Node build is needed: public/ is committed and ready to serve.
+services:
+  - type: web
+    name: cine-ai
+    env: static
+    plan: free
+    branch: main
+    buildCommand: ""
+    staticPublishPath: ./public
