@@ -31,6 +31,13 @@
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const norm = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
   const num = (n) => Number(n || 0).toLocaleString("en-US");
+  const compact = (n) => {
+    n = Number(n || 0);
+    if (n >= 1e9) return (n / 1e9).toFixed(1) + "B";
+    if (n >= 1e6) return (n / 1e6).toFixed(1) + "M";
+    if (n >= 1e3) return (n / 1e3).toFixed(1) + "K";
+    return String(n);
+  };
   const store = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } };
 
@@ -209,7 +216,7 @@
       ["Films", state.model.movies, "feature titles"],
       ["Series", state.model.series, "episodic titles"],
       ["Genres", Object.keys(genres).length, "taxonomy nodes"],
-      ["IMDb ratings", num(rated), "indexed votes"],
+      ["IMDb ratings", compact(rated), `${num(rated)} votes`],
       ["Test RMSE", state.model.factorization.testRmse.toFixed(3), `vs ${state.model.factorization.biasOnlyRmse.toFixed(3)} baseline`],
     ].map(([k, v, sub]) => `<div class="stat"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="sub">${esc(sub)}</div></div>`).join("");
 
@@ -288,7 +295,7 @@
     $("#libStats").innerHTML = [
       ["Indexed", state.model.catalogSize], ["Films", state.model.movies], ["Series", state.model.series],
       ["Genres", Object.keys(state.model.genres).length], ["Moods", state.model.moodList.length],
-      ["Decades", decades.length], ["Ratings", num(state.model.totalRatings)],
+      ["Decades", decades.length], ["Ratings", compact(state.model.totalRatings)],
     ].map(([k, v]) => `<div class="stat"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`).join("");
   }
 
