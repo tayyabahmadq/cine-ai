@@ -18,8 +18,9 @@
 
 - **TF‑IDF story similarity** → cosine similarity over plot, themes, tone, genres and studio
 - **Latent factors** → a regularized matrix-factorization model trained offline with SGD
-- **Rating distributions** → per-title histograms you can inspect
+- **Rating distributions** → open any title to see its full 1★–10★ audience histogram inside the description panel
 - **Explainability** → every card carries a human-readable reason and three comparable scores
+- **Diamond gloss UI** → faceted glass surfaces, icy cyan/violet highlights and moving gloss animations, with reduced-motion support
 
 A query like **Toy Story** returns *Toy Story 2, Toy Story 4, Toy Story 3, Up, Monsters, Inc., Finding Dory, Ratatouille* and *A Bug's Life* — along with the cosine, latent and blended scores that produced that ranking.
 
