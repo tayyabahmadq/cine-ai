@@ -12,7 +12,8 @@
   --violet:#a78bfa; --gold:#f6c76e; --rose:#fb7185;
   --text:#f3f6ff; --dim:#b8c3da; --muted:#8491ab; --good:#41d69a;
   --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
-  --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --display:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,"Times New Roman",serif;
+  --sans:"Avenir Next",Avenir,"Segoe UI Variable","Segoe UI",ui-sans-serif,system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
   --r:14px; --rs:10px; --rx:8px;
   --shadow:0 12px 40px -18px rgba(0,0,0,.65);
   --ease:cubic-bezier(.2,.8,.2,1);
@@ -410,4 +411,18 @@ body.modal-open{overflow:hidden}
 .detail-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;position:relative;z-index:1}
 @media(max-width:640px){.detail-hero{grid-template-columns:1fr;justify-items:center;text-align:center}.detail-poster{width:150px;height:225px}.detail-graph{height:160px;gap:3px;padding:10px 6px}.detail-graph-count{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.panel::before,.stat::before,.query-card::before,.result-hero::before,.about-panel::before,.modal-card::before,.feature::after,.detail-hero::after{animation:none!important;display:none}}
+
+/* ---------------------------------------------------------- editorial display type */
+.page-head h1,.section-head h2,.panel-head h3,.feature-copy h2,.result-hero h3,
+.genre-tile h3,.detail-info h2,.detail-section h3,.about-panel h3{
+  font-family:var(--display);font-weight:600;letter-spacing:-.018em;line-height:1.14
+}
+.page-head h1{font-size:clamp(30px,3.4vw,44px);font-weight:600}
+.page-head h1 span{font-weight:600}
+.feature-copy h2{font-weight:600}
+.result-hero h3{font-weight:600}
+.detail-info h2{font-weight:600}
+.genre-tile h3{font-weight:600}
+.panel-head h3{font-weight:600}
+.eyebrow{font-family:var(--mono)}
 
