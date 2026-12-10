@@ -64,7 +64,7 @@
       </div>
       <div class="nav-group">
         <div class="nav-label">System</div>
-        <button type="button" class="nav-item" data-view="about"><span class="ic" aria-hidden="true">ⓘ</span> About &amp; Deploy</button>
+        <button type="button" class="nav-item" data-view="about"><span class="ic" aria-hidden="true">ⓘ</span> About</button>
       </div>
     </nav>
 
@@ -266,33 +266,55 @@
       <section class="view" data-view="about" hidden>
         <div class="page-head">
           <div>
-            <div class="eyebrow">SYSTEM / 10</div>
-            <h1>About &amp; deployment.</h1>
-            <p>Everything you need to understand, rebuild and host this project.</p>
+            <div class="eyebrow">ABOUT / 08</div>
+            <h1>How Cine AI <span>understands your taste.</span></h1>
+            <p>From the signals you give us to a ranked shortlist — with every step visible and nothing sent to a server.</p>
           </div>
         </div>
         <div class="two-col">
           <div class="panel">
-            <div class="panel-head"><div><div class="eyebrow">ARCHITECTURE</div><h3>Offline training, static serving</h3></div></div>
+            <div class="panel-head"><div><div class="eyebrow">SIGNALS</div><h3>How we learn what you like</h3></div></div>
             <ul class="bullet-list">
-              <li><b>Ingest</b> — curated IMDb directory + original catalog, enriched from IMDb and Wikipedia.</li>
-              <li><b>Train</b> — TF‑IDF cosine and regularized SGD matrix factorization in Python.</li>
-              <li><b>Export</b> — top‑12 neighbours, rating histograms, latent vectors, posters.</li>
-              <li><b>Serve</b> — Cloudflare Pages serves files; the browser does zero heavy math.</li>
+              <li><b>My List</b> — every title you save tells us which stories, genres and moods you keep coming back to.</li>
+              <li><b>Your searches</b> — typeahead picks and no-match queries show what you are in the mood for, even when we missed it.</li>
+              <li><b>Filters</b> — genre, mood, type and decade narrow the library to the kind of title you want right now.</li>
+              <li><b>Watch Together</b> — two chosen titles describe two different tastes; we look for the middle ground.</li>
+              <li><b>Your privacy</b> — these signals live in this browser only. No account, no tracking, no server call.</li>
             </ul>
           </div>
           <div class="panel">
-            <div class="panel-head"><div><div class="eyebrow">DEPLOY</div><h3>Three ways</h3></div></div>
+            <div class="panel-head"><div><div class="eyebrow">RECOMMENDATION</div><h3>How we turn taste into a shortlist</h3></div></div>
+            <ul class="bullet-list">
+              <li><b>Story similarity</b> — TF‑IDF over plot, themes, tone, genres, director and cast; compared with cosine similarity.</li>
+              <li><b>Latent taste</b> — a regularized SGD matrix factorization learns 16 hidden preference dimensions from 696 titles.</li>
+              <li><b>One visible blend</b> — 48% story, 28% latent, 10% genre, 8% studio and 6% IMDb quality become the match percent.</li>
+              <li><b>Fair to new titles</b> — vote-count shrinkage pulls low-volume neighbours toward neutral so popularity does not dominate.</li>
+              <li><b>Explainable</b> — the top‑12 neighbours are precomputed, with the cosine, latent score and a plain-language reason for each.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">THE PATH</div><h3>Signal to suggestion</h3></div></div>
+            <ul class="bullet-list">
+              <li><b>Understand</b> — read your saved titles, searches and filters as a taste profile.</li>
+              <li><b>Match</b> — blend story, latent, genre, studio and quality scores against the whole catalog.</li>
+              <li><b>Explain</b> — show the match percent, the component bars and why the two titles connect.</li>
+              <li><b>Refine</b> — every new save or query changes the next shortlist; nothing is locked in.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><div><div class="eyebrow">DEPLOY</div><h3>Still a static site</h3></div></div>
             <ul class="bullet-list">
               <li><b>GitHub Actions</b> — add <span class="mono">CLOUDFLARE_API_TOKEN</span> and <span class="mono">CLOUDFLARE_ACCOUNT_ID</span> secrets; push to <span class="mono">main</span>.</li>
               <li><b>CLI</b> — <span class="mono">npx wrangler pages deploy public --project-name cine-ai</span>.</li>
-              <li><b>Pages Git</b> — preset None, no build command, no deploy command, output <span class="mono">public</span>.</li>
+              <li><b>Pages or Render</b> — no build command, no deploy command, output <span class="mono">public</span>.</li>
             </ul>
           </div>
         </div>
         <div class="panel about-panel">
           <div class="eyebrow">SOURCE &amp; CREDITS</div>
-          <p>Movie metadata and poster art: IMDb (non-commercial educational use). Plot summaries: Wikipedia. All recommendations and metrics are computed locally by this project's Python pipeline.</p>
+          <p>Movie metadata and poster art: IMDb (non-commercial educational use). Plot summaries: Wikipedia. All recommendations, similarity scores and model metrics are computed locally by this project's Python pipeline.</p>
           <div class="about-links"><a href="https://github.com/tayyabahmadq/cine-ai" target="_blank" rel="noopener noreferrer">GitHub repository →</a><a href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare dashboard →</a></div>
         </div>
       </section>
@@ -302,7 +324,5 @@
   </div>
 </div>
 <noscript><style>.app-shell{display:none}</style><div class="noscript">Cine AI needs JavaScript to load its static catalog and recommendations.</div></noscript>
-  </div>
-</div>
 </body>
 </html>
