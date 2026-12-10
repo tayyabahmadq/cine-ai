@@ -12,7 +12,7 @@
   const TITLES = {
     overview: "Overview", discover: "Discover", library: "Library", genres: "Genres",
     mood: "Mood Board", mylist: "My List", together: "Watch Together",
-    about: "About & Deploy",
+    about: "About",
   };
   const ICONS = {
     "Sci-Fi": "◉", "Action": "⚡", "Drama": "◐", "Comedy": "☺", "Thriller": "⚠",
