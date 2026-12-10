@@ -8,11 +8,11 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const LS_LIKED = "cineai.liked.v2";
   const LS_QUERIES = "cineai.queries.v2";
-  const VIEW_NAMES = ["overview", "discover", "library", "genres", "mood", "mylist", "together", "analytics", "curator", "about"];
+  const VIEW_NAMES = ["overview", "discover", "library", "genres", "mood", "mylist", "together", "about"];
   const TITLES = {
     overview: "Overview", discover: "Discover", library: "Library", genres: "Genres",
     mood: "Mood Board", mylist: "My List", together: "Watch Together",
-    analytics: "Analytics", curator: "Curator", about: "About & Deploy",
+    about: "About & Deploy",
   };
   const ICONS = {
     "Sci-Fi": "◉", "Action": "⚡", "Drama": "◐", "Comedy": "☺", "Thriller": "⚠",
@@ -24,8 +24,8 @@
 
   const state = {
     movies: [], byId: {}, sim: {}, model: null,
-    view: "overview", liked: [], seedId: null, labId: null,
-    mood: "Dark", histScope: "movie", libLimit: 48, taIndex: -1,
+    view: "overview", liked: [], seedId: null,
+    mood: "Dark", libLimit: 48, taIndex: -1,
   };
 
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -127,7 +127,6 @@
           <div class="chips" style="margin-top:14px">${m.mood.slice(0, 3).map((x) => `<span class="chip-btn">${esc(x)}</span>`).join("")}<span class="chip-btn">★ ${m.rating.toFixed(1)}/10</span></div>
           <div class="feature-actions">
             <button type="button" class="btn btn-primary" id="featSimilar">Find similar <span aria-hidden="true">→</span></button>
-            <button type="button" class="btn btn-ghost" id="featAnalytics">Inspect the maths</button>
             <button type="button" class="btn btn-ghost" id="featLike" aria-pressed="${state.liked.includes(m.id) ? "true" : "false"}">${state.liked.includes(m.id) ? "✓ Saved" : "+ Save to My List"}</button>
           </div>
         </div>
@@ -139,7 +138,6 @@
         </div>
       </div>`;
     $("#featSimilar").onclick = () => { $("#discoverInput").value = m.title; setSeed(m.id); go("discover"); };
-    $("#featAnalytics").onclick = () => go("analytics");
     $("#featLike").onclick = () => toggleLike(m.id);
 
     const genres = state.model.genres;
@@ -156,7 +154,7 @@
     const topRated = [...state.movies].sort((a, b) => (b.votes || b.ratingCount || 0) - (a.votes || a.ratingCount || 0) || b.rating - a.rating).slice(0, 6);
     $("#topRated").innerHTML = topRated.map((x) => card(x, null, false)).join("");
     renderHistogram($("#overviewHist"), state.model.globalDistribution, "global");
-    $("#overviewHistCaption").textContent = `${num(state.model.totalRatings)} ratings across the full catalog · click Analytics for per-title detail.`;
+    $("#overviewHistCaption").textContent = `${num(state.model.totalRatings)} ratings across the full catalog · open the Library for per-title detail.`;
     $("#overviewMetrics").innerHTML = [
       `Latent gain <b>${state.model.factorization.improvementPct}%</b>`,
       `Factors <b>${state.model.factorization.factors}</b>`,
@@ -170,7 +168,6 @@
     if (!m) return;
     const t0 = performance.now();
     state.seedId = id;
-    state.labId = id;
     const recs = state.sim[id] || [];
     const top = recs[0];
     $("#resultHero").innerHTML = top ? `
@@ -188,8 +185,6 @@
       </div>` : `<div class="empty">No neighbours precomputed.</div>`;
     $("#recGrid").innerHTML = recs.length ? recs.map((r) => card(state.byId[r.id], r)).join("") : `<div class="empty">No matches.</div>`;
     $("#recMeta").textContent = `— ${recs.length} computed · ${(performance.now() - t0).toFixed(1)} ms lookup · read-only`;
-    if ($("#labSeed")) $("#labSeed").value = id;
-    renderAnalytics();
     if (scroll) $("#recGrid").scrollIntoView({ behavior: "smooth", block: "start" });
   }
   function findSimilar(q) {
@@ -347,7 +342,7 @@
     }, false)).join("");
   }
 
-  /* ------------------------------------------------------------- analytics */
+  /* ------------------------------------------------------------- data viz */
   function renderHistogram(target, buckets, scope) {
     const max = Math.max(...buckets, 1);
     const total = buckets.reduce((a, b) => a + b, 0);
@@ -355,91 +350,6 @@
       <div class="hist-bar" style="height:${Math.max(2, n / max * 100)}%"></div><span class="hist-label">${i + 1}</span></div>`).join("");
     return total;
   }
-  function renderAnalytics() {
-    if (!state.model) return;
-    const id = state.labId || state.seedId || state.movies[0].id;
-    const m = state.byId[id];
-    if (!m) return;
-    $("#labSeed").value = id;
-    const f = state.model.factorization;
-    $("#formulaGrid").innerHTML = [
-      ["Item–item cosine", state.model.notes.cosineFormula, "TF‑IDF over plot, themes, tone, genres and studio; L2-normalized."],
-      ["Rating prediction", state.model.notes.predictionFormula, "Biases plus the inner product of user and item factors."],
-      ["SGD update", state.model.notes.updateRule, `η = ${f.learningRate}, λ = ${f.regularization}, ${f.epochs} epochs.`],
-      ["Evaluation", state.model.notes.rmseFormula, "Held-out test split — lower is better."],
-    ].map(([n, e, d]) => `<div class="formula"><div class="name">${esc(n)}</div><div class="eq">${esc(e)}</div><div class="desc">${esc(d)}</div></div>`).join("");
-    $("#modelStats").innerHTML = [
-      ["Catalog", `${state.model.catalogSize} titles`], ["TF‑IDF vocab", num(state.model.tfidf.vocabulary)],
-      ["Observations", num(f.observations)], ["Train RMSE", f.trainRmse.toFixed(4)],
-      ["Test RMSE", f.testRmse.toFixed(4)], ["Bias-only", f.biasOnlyRmse.toFixed(4)],
-      ["Latent gain", `${f.improvementPct}% better`], ["Factors", f.factors],
-    ].map(([k, v]) => `<div class="stat"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`).join("");
-    const recs = state.sim[id] || [];
-    $("#compareTable").innerHTML = recs.slice(0, 10).map((r) => `<div class="compare-item">
-      <div class="top"><span>${esc(state.byId[r.id]?.title || r.id)}</span><b>${r.matchPct}%</b></div>
-      <div class="bar-row"><span class="label">cosine</span><span class="track"><i style="width:${Math.round(r.storyScore * 100)}%"></i></span><span class="value">${r.storyScore.toFixed(2)}</span></div>
-      <div class="bar-row"><span class="label">latent</span><span class="track blue"><i style="width:${Math.round(r.latentScore * 100)}%"></i></span><span class="value">${r.latentScore.toFixed(2)}</span></div>
-      <div class="bar-row"><span class="label">blend</span><span class="track mix"><i style="width:${Math.round(r.blend * 100)}%"></i></span><span class="value">${r.blend.toFixed(2)}</span></div>
-    </div>`).join("");
-    const buckets = state.histScope === "global" ? state.model.globalDistribution : m.ratingDistribution;
-    const total = renderHistogram($("#histogram"), buckets, state.histScope);
-    const mean = buckets.reduce((a, n, i) => a + n * (i + 1), 0) / total;
-    $("#histCaption").textContent = state.histScope === "global"
-      ? `${num(total)} ratings · catalog mean ${mean.toFixed(2)}/10`
-      : `${num(total)} ratings for ${m.title} · mean ${m.rating.toFixed(2)}/10`;
-    const vec = m.latent || [];
-    const maxV = Math.max(...vec.map(Math.abs), 0.01);
-    $("#latentBars").innerHTML = vec.map((v, i) => `<div class="latent-col ${v >= 0 ? "pos" : "neg"}" title="dim ${i + 1}: ${v >= 0 ? "+" : ""}${v.toFixed(3)}"><i style="height:${Math.max(2, Math.abs(v) / maxV * 100)}%"></i></div>`).join("");
-  }
-
-  /* ------------------------------------------------------------- curator */
-  function mentioned(text) {
-    const q = ` ${norm(text)} `;
-    let best = null;
-    for (const m of state.movies) {
-      const t = ` ${norm(m.title)} `;
-      if (q.includes(t) && (!best || m.title.length > best.title.length)) best = m;
-    }
-    if (best) return best;
-    const words = q.split(" ").filter(Boolean);
-    for (const m of state.movies) {
-      const parts = norm(m.title).split(" ").filter((w) => w.length > 3);
-      if (parts.length > 1 && parts.every((w) => words.includes(w))) return m;
-    }
-    return null;
-  }
-  function curator(text) {
-    const q = norm(text), words = new Set(q.split(" "));
-    const title = mentioned(text);
-    const mood = state.model.moodList.find((x) => words.has(norm(x)));
-    const similar = ["similar", "like", "alike", "next", "more", "after"].some((w) => words.has(w));
-    if (title && similar) return `If you loved ${title.title}, queue these next:\n\n` + (state.sim[title.id] || []).slice(0, 4).map((r, i) => `${i + 1}. ${state.byId[r.id].title} (${state.byId[r.id].year}) — ${r.matchPct}% match, ${r.reasons[0] || "strong story overlap"}`).join("\n");
-    if (title) {
-      if (words.has("director") || words.has("directed")) return `${title.title} (${title.year}) was directed by ${title.director}, starring ${title.cast.join(", ")}.`;
-      if (words.has("cast") || words.has("stars") || words.has("starring")) return `${title.title} stars ${title.cast.join(", ")}.`;
-      if (words.has("runtime") || words.has("long") || words.has("minutes")) return `${title.title} runs about ${title.runtime} ${title.type === "series" ? "minutes per episode" : "minutes"}.`;
-      if (words.has("rating") || words.has("rated") || words.has("score")) return `${title.title} is rated ${title.rating.toFixed(1)}/10 from ${num(title.votes || title.ratingCount || 0)} votes. ${title.plot}`;
-      if (words.has("genre") || words.has("mood") || words.has("vibe")) return `${title.title} is ${title.genres.join(", ")} with ${title.mood.join(", ").toLowerCase()} energy.`;
-      return `${title.title} (${title.year}) — ${title.genres.join(", ")}, ${title.type}, ${title.rating.toFixed(1)}/10.\n\n${title.plot}`;
-    }
-    if (mood && ["something", "anything", "movie", "movies", "series", "show", "watch", "tonight", "night", "mood", "vibe"].some((w) => words.has(w)))
-      return `For a ${mood.toLowerCase()} night:\n\n` + moodRank(mood).slice(0, 4).map((p, i) => `${i + 1}. ${p.m.title} (${p.m.year}) — ${p.m.genres[0]}, ${p.m.rating.toFixed(1)}/10, ${p.pct}% fit`).join("\n");
-    const genre = Object.keys(state.model.genres).find((g) => words.has(norm(g)));
-    if (genre && ["best", "top", "great", "good", "recommend"].some((w) => words.has(w)))
-      return `The strongest ${genre} titles:\n\n` + state.movies.filter((m) => m.genres.includes(genre)).sort((a, b) => b.rating - a.rating).slice(0, 4).map((m, i) => `${i + 1}. ${m.title} (${m.year}) — ${m.rating.toFixed(1)}/10`).join("\n");
-    if (words.has("together") || words.has("friend") || words.has("couple")) return "Open Watch Together in the sidebar, pick two films you each love, and I'll score the whole library against both tastes.";
-    if (["hi", "hello", "hey"].some((w) => words.has(w))) return `Hey! I know all ${state.movies.length} titles in the index — ask about a plot, a director, what to watch next, or a mood.`;
-    if (words.has("help") || q.includes("who are you")) return "Try:\n• What is RRR about?\n• Movies like Inception\n• Something for a dark night\n• Best Sci-Fi titles\n• Who directed Parasite?";
-    if (!title) logNoMatch(text);
-    return `I answer from the ${state.movies.length} indexed titles with no API key and no network call. Ask “What is Severance about?”, “Movies like Inception”, or “Best mind-bending series”.`;
-  }
-  function pushMsg(role, text) {
-    const el = document.createElement("div");
-    el.className = `msg ${role}`; el.textContent = text;
-    $("#chatLog").appendChild(el); $("#chatLog").scrollTop = $("#chatLog").scrollHeight;
-  }
-  function sendChat(q) { q = String(q || "").trim(); if (!q) return; pushMsg("user", q); pushMsg("bot", curator(q)); }
-
   /* ------------------------------------------------------------- typeahead */
   function renderTypeahead(query) {
     const box = $("#typeahead"), q = norm(query);
@@ -504,7 +414,7 @@
 
   function revealWithin(root = document) {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const nodes = $$(".panel, .feature, .stat, .query-card, .result-hero, .genre-tile, .formula, .chat, .about-panel", root)
+    const nodes = $$(".panel, .feature, .stat, .query-card, .result-hero, .genre-tile, .about-panel", root)
       .filter((n) => !n.dataset.revealed && !n.closest(".view[hidden]"));
     if (!nodes.length) return;
     nodes.forEach((n) => { n.dataset.revealed = "1"; });
@@ -572,14 +482,6 @@
 
     $("#pairGo").onclick = renderPair;
     [$("#pairA"), $("#pairB")].forEach((el) => el.addEventListener("change", renderPair));
-    $("#labSeed").onchange = (e) => { state.labId = e.target.value; renderAnalytics(); };
-    $$(".seg").forEach((b) => b.onclick = () => {
-      state.histScope = b.dataset.dist;
-      $$(".seg").forEach((x) => { const on = x === b; x.classList.toggle("active", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
-      renderAnalytics();
-    });
-    $("#chatForm").addEventListener("submit", (e) => { e.preventDefault(); sendChat($("#chatInput").value); $("#chatInput").value = ""; });
-    $$("#chatSuggestions button").forEach((b) => b.onclick = () => sendChat(b.textContent));
     window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEW_NAMES.includes(v)) { go(v, false); revealWithin(); } });
   }
 
@@ -600,7 +502,6 @@
     $("#libMood").innerHTML += state.model.moodList.map((m) => `<option>${esc(m)}</option>`).join("");
     const decades = [...new Set(state.movies.map((m) => Math.floor(m.year / 10) * 10))].sort((a, b) => b - a);
     $("#libDecade").innerHTML += decades.map((d) => `<option value="${d}">${d}s</option>`).join("");
-    $("#labSeed").innerHTML = state.movies.map((m) => `<option value="${esc(m.id)}">${esc(m.title)} (${m.year})</option>`).join("");
 
     bind();
     populatePairs();
@@ -610,7 +511,6 @@
     renderMood();
     renderMyList();
     state.seedId = "toy-story";
-    state.labId = "toy-story";
     setSeed("toy-story", false);
     renderOverview();
     const hash = location.hash.slice(1);

@@ -63,11 +63,6 @@
         <button type="button" class="nav-item" data-view="together"><span class="ic" aria-hidden="true">⇄</span> Watch Together</button>
       </div>
       <div class="nav-group">
-        <div class="nav-label">Intelligence</div>
-        <button type="button" class="nav-item" data-view="analytics"><span class="ic" aria-hidden="true">∿</span> Analytics</button>
-        <button type="button" class="nav-item" data-view="curator"><span class="ic" aria-hidden="true">◇</span> Curator</button>
-      </div>
-      <div class="nav-group">
         <div class="nav-label">System</div>
         <button type="button" class="nav-item" data-view="about"><span class="ic" aria-hidden="true">ⓘ</span> About &amp; Deploy</button>
       </div>
@@ -126,8 +121,7 @@
             <div class="row-grid" id="topRated"></div>
           </div>
           <div class="panel">
-            <div class="panel-head"><div><div class="eyebrow">SIGNAL</div><h3>Rating distribution</h3></div>
-              <button class="link-btn" data-goto="analytics">Open analytics →</button></div>
+            <div class="panel-head"><div><div class="eyebrow">SIGNAL</div><h3>Rating distribution</h3></div></div>
             <div class="histogram" id="overviewHist"></div>
             <p class="hint" id="overviewHistCaption"></p>
             <div class="mini-metrics" id="overviewMetrics"></div>
@@ -266,64 +260,6 @@
         </div>
         <div class="section-head"><div><div class="eyebrow">COMPROMISE PICKS</div><h2>Good for both</h2></div></div>
         <div class="grid" id="pairGrid"></div>
-      </section>
-
-      <!-- ---------------------------------------------------- ANALYTICS -->
-      <section class="view" data-view="analytics" hidden>
-        <div class="page-head">
-          <div>
-            <div class="eyebrow">UNDER THE HOOD / 08</div>
-            <h1>The maths, in the open.</h1>
-            <p>Training happens offline. The dashboard only reads precomputed numbers — every one traceable to a formula.</p>
-          </div>
-        </div>
-        <div class="formula-grid" id="formulaGrid"></div>
-        <div class="stat-grid compact" id="modelStats"></div>
-        <div class="two-col">
-          <div class="panel">
-            <div class="panel-head"><div><div class="eyebrow">MODEL COMPARISON</div><h3>Baseline vs latent</h3></div>
-              <select id="labSeed" aria-label="Title to inspect"></select></div>
-            <p class="hint">Story cosine reads language; the latent model reads learned taste dimensions. The blend is what Discover shows.</p>
-            <div class="compare" id="compareTable"></div>
-          </div>
-          <div class="panel">
-            <div class="panel-head"><div><div class="eyebrow">DISTRIBUTION</div><h3>Rating histogram</h3></div>
-              <div class="segmented" role="group" aria-label="Distribution scope"><button type="button" class="seg active" data-dist="movie" aria-pressed="true">Title</button><button type="button" class="seg" data-dist="global" aria-pressed="false">Catalog</button></div></div>
-            <div class="histogram tall" id="histogram"></div>
-            <p class="hint" id="histCaption"></p>
-            <div class="eyebrow spaced">LATENT VECTOR · qᵢ</div>
-            <div class="latent" id="latentBars"></div>
-          </div>
-        </div>
-        <div class="panel code-panel">
-          <div class="panel-head"><div><div class="eyebrow">REPRODUCIBLE</div><h3>Rebuild the artifacts</h3></div></div>
-          <pre><code>python tools/build_catalog.py
-python tools/enrich_catalog.py     # IMDb + Wikipedia enrichment
-python pipeline/build_artifacts.py # TF-IDF -> cosine -> SGD -> RMSE -> JSON/SVG
-npx wrangler pages deploy public --project-name cine-ai</code></pre>
-        </div>
-      </section>
-
-      <!-- ---------------------------------------------------- CURATOR -->
-      <section class="view" data-view="curator" hidden>
-        <div class="page-head">
-          <div>
-            <div class="eyebrow">CURATOR / 09</div>
-            <h1>Ask the catalog.</h1>
-            <p>A deterministic, grounded assistant — no LLM, no API key, no network call.</p>
-          </div>
-        </div>
-        <div class="chat glass">
-          <div class="chat-log" id="chatLog" aria-live="polite">
-            <div class="msg bot">Hey — I'm the Cine AI curator. Ask about a plot, what to watch next, or what fits your mood.</div>
-          </div>
-          <div class="suggestions" id="chatSuggestions" aria-label="Suggested questions">
-            <button type="button">What is RRR about?</button><button type="button">Movies like Inception</button>
-            <button type="button">Something for a dark night</button><button type="button">Best Sci-Fi titles</button>
-            <button type="button">Who directed Parasite?</button>
-          </div>
-          <form class="chat-form" id="chatForm"><label class="sr-only" for="chatInput">Message the curator</label><input id="chatInput" placeholder="Ask your curator…" autocomplete="off" spellcheck="false"><button class="btn btn-primary" type="submit">Send</button></form>
-        </div>
       </section>
 
       <!-- ---------------------------------------------------- ABOUT -->
