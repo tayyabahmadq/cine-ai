@@ -29,6 +29,10 @@ try:
     from data.hollywood_2020_plus import HOLLYWOOD_TITLES  # noqa: E402
 except Exception:
     HOLLYWOOD_TITLES = []
+try:
+    from data.more_series_movies import MORE_SERIES_MOVIES  # noqa: E402
+except Exception:
+    MORE_SERIES_MOVIES = []
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 ENRICHED_PATH = DATA_DIR / "enriched_extra.json"
@@ -78,7 +82,7 @@ def main() -> None:
     enriched = json.loads(ENRICHED_PATH.read_text(encoding="utf-8")) if ENRICHED_PATH.exists() else []
     poster_overrides = json.loads(POSTER_OVERRIDES.read_text(encoding="utf-8")) if POSTER_OVERRIDES.exists() else {}
     seen: dict[str, dict] = {}
-    for movie in [*ORIGINAL_TITLES, *NEW_TITLES, *enriched, *MORE_TITLES, *HOLLYWOOD_TITLES]:
+    for movie in [*ORIGINAL_TITLES, *NEW_TITLES, *enriched, *MORE_TITLES, *HOLLYWOOD_TITLES, *MORE_SERIES_MOVIES]:
         missing = REQUIRED - set(movie)
         if missing:
             raise ValueError(f"{movie.get('id')}: missing fields {sorted(missing)}")

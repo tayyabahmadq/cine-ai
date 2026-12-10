@@ -3879,7 +3879,8 @@
       "Matt Damon",
       "Jack Nicholson"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-departed.jpg"
   },
   {
     "id": "django-unchained",
@@ -3917,7 +3918,8 @@
       "Christoph Waltz",
       "Leonardo DiCaprio"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/django-unchained.jpg"
   },
   {
     "id": "toy-story-2",
@@ -3956,7 +3958,8 @@
       "Joan Cusack"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/toy-story-2.jpg"
   },
   {
     "id": "toy-story-3",
@@ -3995,7 +3998,8 @@
       "Jorge Garcia"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/toy-story-3.jpg"
   },
   {
     "id": "monsters-inc",
@@ -4034,7 +4038,8 @@
       "Mary Gibbs"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/monsters-inc.jpg"
   },
   {
     "id": "a-bugs-life",
@@ -4073,7 +4078,8 @@
       "David Hyde Pierce"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/a-bugs-life.jpg"
   },
   {
     "id": "finding-nemo",
@@ -4112,7 +4118,8 @@
       "Alexander Gould"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/finding-nemo.jpg"
   },
   {
     "id": "the-incredibles",
@@ -4151,7 +4158,8 @@
       "Holly Hunter"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/the-incredibles.jpg"
   },
   {
     "id": "finding-dory",
@@ -4190,7 +4198,8 @@
       "Ed O'Neill"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/finding-dory.jpg"
   },
   {
     "id": "toy-story-4",
@@ -4229,7 +4238,8 @@
       "Tony Hale"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/toy-story-4.jpg"
   },
   {
     "id": "soul",
@@ -4268,7 +4278,8 @@
       "Graham Norton"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/soul.jpg"
   },
   {
     "id": "inside-out-2",
@@ -4307,7 +4318,8 @@
       "Kensington Tallman"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/inside-out-2.jpg"
   },
   {
     "id": "the-good-dinosaur",
@@ -4346,7 +4358,8 @@
       "Jeff Garlin"
     ],
     "language": "English",
-    "studio": "pixar"
+    "studio": "pixar",
+    "poster": "assets/posters/the-good-dinosaur.jpg"
   },
   {
     "id": "shrek",
@@ -4385,7 +4398,8 @@
       "Cameron Diaz"
     ],
     "language": "English",
-    "studio": "dreamworks"
+    "studio": "dreamworks",
+    "poster": "assets/posters/shrek.jpg"
   },
   {
     "id": "frozen",
@@ -4424,7 +4438,8 @@
       "Jonathan Groff"
     ],
     "language": "English",
-    "studio": "disney"
+    "studio": "disney",
+    "poster": "assets/posters/frozen.jpg"
   },
   {
     "id": "zootopia",
@@ -4463,7 +4478,8 @@
       "Idris Elba"
     ],
     "language": "English",
-    "studio": "disney"
+    "studio": "disney",
+    "poster": "assets/posters/zootopia.jpg"
   },
   {
     "id": "the-lion-king",
@@ -4502,7 +4518,8 @@
       "James Earl Jones"
     ],
     "language": "English",
-    "studio": "disney"
+    "studio": "disney",
+    "poster": "assets/posters/the-lion-king.jpg"
   },
   {
     "id": "aladdin",
@@ -4541,7 +4558,8 @@
       "Linda Larkin"
     ],
     "language": "English",
-    "studio": "disney"
+    "studio": "disney",
+    "poster": "assets/posters/aladdin.jpg"
   },
   {
     "id": "beauty-and-the-beast",
@@ -4580,7 +4598,8 @@
       "Paige O'Hara"
     ],
     "language": "English",
-    "studio": "disney"
+    "studio": "disney",
+    "poster": "assets/posters/beauty-and-the-beast.jpg"
   },
   {
     "id": "star-wars-a-new-hope",
@@ -4618,7 +4637,8 @@
       "Harrison Ford",
       "Carrie Fisher"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/star-wars-a-new-hope.jpg"
   },
   {
     "id": "the-empire-strikes-back",
@@ -4656,7 +4676,8 @@
       "Harrison Ford",
       "Carrie Fisher"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-empire-strikes-back.jpg"
   },
   {
     "id": "return-of-the-jedi",
@@ -4694,7 +4715,8 @@
       "Harrison Ford",
       "Carrie Fisher"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/return-of-the-jedi.jpg"
   },
   {
     "id": "the-force-awakens",
@@ -4732,7 +4754,8 @@
       "John Boyega",
       "Oscar Isaac"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-force-awakens.jpg"
   },
   {
     "id": "rogue-one",
@@ -4770,7 +4793,8 @@
       "Diego Luna",
       "Alan Tudyk"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/rogue-one.jpg"
   },
   {
     "id": "avatar-the-way-of-water",
@@ -4808,7 +4832,8 @@
       "Zoe Saldaña",
       "Sigourney Weaver"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/avatar-the-way-of-water.jpg"
   },
   {
     "id": "iron-man",
@@ -4846,7 +4871,8 @@
       "Gwyneth Paltrow",
       "Jeff Bridges"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/iron-man.jpg"
   },
   {
     "id": "the-avengers",
@@ -4884,7 +4910,8 @@
       "Chris Evans",
       "Scarlett Johansson"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-avengers.jpg"
   },
   {
     "id": "captain-america-the-winter-soldier",
@@ -4922,7 +4949,8 @@
       "Scarlett Johansson",
       "Sebastian Stan"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/captain-america-the-winter-soldier.jpg"
   },
   {
     "id": "doctor-strange",
@@ -4960,7 +4988,8 @@
       "Chiwetel Ejiofor",
       "Elizabeth Olson"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/doctor-strange.jpg"
   },
   {
     "id": "black-panther",
@@ -4998,7 +5027,8 @@
       "Michael B. Jordan",
       "Lupita Nyong'o"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/black-panther.jpg"
   },
   {
     "id": "guardians-of-the-galaxy",
@@ -5036,7 +5066,8 @@
       "Zoe Saldaña",
       "Dave Bautista"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/guardians-of-the-galaxy.jpg"
   },
   {
     "id": "thor-ragnarok",
@@ -5074,7 +5105,8 @@
       "Tom Hiddleston",
       "Cate Blanchett"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/thor-ragnarok.jpg"
   },
   {
     "id": "wonder-woman",
@@ -5112,7 +5144,8 @@
       "Chris Pine",
       "Robin Wright"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/wonder-woman.jpg"
   },
   {
     "id": "dune-part-two",
@@ -5150,7 +5183,8 @@
       "Zendaya",
       "Rebecca Ferguson"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dune-part-two.jpg"
   },
   {
     "id": "alien",
@@ -5188,7 +5222,8 @@
       "Tom Skerritt",
       "Ian Holm"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/alien.jpg"
   },
   {
     "id": "terminator-2",
@@ -5226,7 +5261,8 @@
       "Linda Hamilton",
       "Edward Furlong"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/terminator-2.jpg"
   },
   {
     "id": "back-to-the-future",
@@ -5264,7 +5300,8 @@
       "Christopher Lloyd",
       "Lea Thompson"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/back-to-the-future.jpg"
   },
   {
     "id": "jurassic-park",
@@ -5302,7 +5339,8 @@
       "Laura Dern",
       "Jeff Goldblum"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/jurassic-park.jpg"
   },
   {
     "id": "the-lord-of-the-rings-the-fellowship-of-the-ring",
@@ -5340,7 +5378,8 @@
       "Ian McKellen",
       "Orlando Bloom"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lord-of-the-rings-the-fellowship-of-the-ring.jpg"
   },
   {
     "id": "the-lord-of-the-rings-the-two-towers",
@@ -5378,7 +5417,8 @@
       "Viggo Mortensen",
       "Andy Serkis"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lord-of-the-rings-the-two-towers.jpg"
   },
   {
     "id": "the-lord-of-the-rings-the-return-of-the-king",
@@ -5416,7 +5456,8 @@
       "Viggo Mortensen",
       "Ian McKellen"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lord-of-the-rings-the-return-of-the-king.jpg"
   },
   {
     "id": "harry-potter-and-the-sorcerers-stone",
@@ -5454,7 +5495,8 @@
       "Emma Watson",
       "Rupert Grint"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/harry-potter-and-the-sorcerers-stone.jpg"
   },
   {
     "id": "oppenheimer",
@@ -5492,7 +5534,8 @@
       "Emily Blunt",
       "Robert Downey Jr."
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/oppenheimer.jpg"
   },
   {
     "id": "spider-man-across-the-spider-verse",
@@ -5530,7 +5573,8 @@
       "Hailee Steinfeld",
       "Oscar Isaac"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/spider-man-across-the-spider-verse.jpg"
   },
   {
     "id": "the-devil-wears-prada",
@@ -5567,7 +5611,8 @@
       "Anne Hathaway",
       "Emily Blunt"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-devil-wears-prada.jpg"
   },
   {
     "id": "groundhog-day",
@@ -5605,7 +5650,8 @@
       "Andie MacDowell",
       "Chris Elliott"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/groundhog-day.jpg"
   },
   {
     "id": "the-truman-show",
@@ -5643,7 +5689,8 @@
       "Laura Linney",
       "Ed Harris"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-truman-show.jpg"
   },
   {
     "id": "good-will-hunting",
@@ -5680,7 +5727,8 @@
       "Robin Williams",
       "Minnie Driver"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/good-will-hunting.jpg"
   },
   {
     "id": "the-pursuit-of-happyness",
@@ -5717,7 +5765,8 @@
       "Jaden Smith",
       "Thandiwe Newton"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-pursuit-of-happyness.jpg"
   },
   {
     "id": "a-beautiful-mind",
@@ -5755,7 +5804,8 @@
       "Jennifer Connelly",
       "Ed Harris"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/a-beautiful-mind.jpg"
   },
   {
     "id": "dead-poets-society",
@@ -5791,7 +5841,8 @@
       "Robert Sean Leonard",
       "Ethan Hawke"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dead-poets-society.jpg"
   },
   {
     "id": "the-green-mile",
@@ -5829,7 +5880,8 @@
       "Michael Clarke Duncan",
       "David Morse"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-green-mile.jpg"
   },
   {
     "id": "schindlers-list",
@@ -5867,7 +5919,8 @@
       "Ralph Fiennes",
       "Ben Kingsley"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/schindlers-list.jpg"
   },
   {
     "id": "saving-private-ryan",
@@ -5905,7 +5958,8 @@
       "Matt Damon",
       "Tom Sizemore"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/saving-private-ryan.jpg"
   },
   {
     "id": "barbie",
@@ -5943,7 +5997,8 @@
       "Ryan Gosling",
       "America Ferrera"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/barbie.jpg"
   },
   {
     "id": "everything-everywhere-all-at-once",
@@ -5981,7 +6036,8 @@
       "Stephanie Hsu",
       "Ke Huy Quan"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/everything-everywhere-all-at-once.jpg"
   },
   {
     "id": "the-sixth-sense",
@@ -6019,7 +6075,8 @@
       "Haley Joel Osment",
       "Toni Collette"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-sixth-sense.jpg"
   },
   {
     "id": "midsommar",
@@ -6057,7 +6114,8 @@
       "Jack Reynor",
       "Vilhelm Blomgren"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/midsommar.jpg"
   },
   {
     "id": "the-wire",
@@ -6095,7 +6153,8 @@
       "Idris Elba",
       "Michael K. Williams"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-wire.jpg"
   },
   {
     "id": "the-sopranos",
@@ -6132,7 +6191,8 @@
       "Edie Falco",
       "Michael Imperioli"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-sopranos.jpg"
   },
   {
     "id": "mad-men",
@@ -6168,7 +6228,8 @@
       "January Jones",
       "Betty Draper"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/mad-men.jpg"
   },
   {
     "id": "succession",
@@ -6205,7 +6266,8 @@
       "Jeremy Strong",
       "Sarah Snook"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/succession.jpg"
   },
   {
     "id": "ted-lasso",
@@ -6243,7 +6305,8 @@
       "Hannah Waddingham",
       "Brett Goldstein"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/ted-lasso.jpg"
   },
   {
     "id": "fleabag",
@@ -6280,7 +6343,8 @@
       "Sian Clifford",
       "Andrew Scott"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fleabag.jpg"
   },
   {
     "id": "house-of-the-dragon",
@@ -6318,7 +6382,8 @@
       "Olivia Cooke",
       "Matt Smith"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/house-of-the-dragon.jpg"
   },
   {
     "id": "the-crown",
@@ -6356,7 +6421,8 @@
       "Matt Smith",
       "Vanessa Kirby"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-crown.jpg"
   },
   {
     "id": "invincible",
@@ -6394,7 +6460,8 @@
       "J.K. Simmons",
       "Sandra Oh"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/invincible.jpg"
   },
   {
     "id": "the-leftovers",
@@ -6432,7 +6499,8 @@
       "Amy Brenneman",
       "Carrie Coon"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-leftovers.jpg"
   },
   {
     "id": "12-angry-men",
@@ -7526,7 +7594,8 @@
     ],
     "language": "English",
     "imdbId": "",
-    "votes": 30300
+    "votes": 30300,
+    "poster": "assets/posters/amelie.jpg"
   },
   {
     "id": "american-beauty",
@@ -13421,7 +13490,8 @@
     ],
     "language": "English",
     "imdbId": "tt2109140",
-    "votes": 33
+    "votes": 33,
+    "poster": "assets/posters/home-alone-2.jpg"
   },
   {
     "id": "hook",
@@ -13532,7 +13602,8 @@
     ],
     "language": "English",
     "imdbId": "",
-    "votes": 8699
+    "votes": 8699,
+    "poster": "assets/posters/house-m-d.jpg"
   },
   {
     "id": "house-of-flying-daggers",
@@ -14551,7 +14622,8 @@
     ],
     "language": "Hindi",
     "imdbId": "",
-    "votes": 37500
+    "votes": 37500,
+    "poster": "assets/posters/lagaan.jpg"
   },
   {
     "id": "late-spring",
@@ -16137,7 +16209,8 @@
     ],
     "language": "English",
     "imdbId": "",
-    "votes": 32699
+    "votes": 32699,
+    "poster": "assets/posters/nausicaa-of-the-valley-of-the-wind.jpg"
   },
   {
     "id": "network",
@@ -19705,7 +19778,8 @@
     ],
     "language": "English",
     "imdbId": "",
-    "votes": 6300
+    "votes": 6300,
+    "poster": "assets/posters/star-wars-the-rise-of-skywalker.jpg"
   },
   {
     "id": "stargate-atlantis",
@@ -22589,7 +22663,8 @@
     ],
     "language": "English",
     "imdbId": "",
-    "votes": 18300
+    "votes": 18300,
+    "poster": "assets/posters/the-lego-movie-2.jpg"
   },
   {
     "id": "the-lighthouse",
@@ -25576,7 +25651,8 @@
     ],
     "language": "English",
     "imdbId": "nm13356965",
-    "votes": 23100
+    "votes": 23100,
+    "poster": "assets/posters/x2.jpg"
   },
   {
     "id": "you-ve-got-mail",
@@ -25683,7 +25759,8 @@
       "Jeremy Irons",
       "James Earl Jones"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lion-king-1994.jpg"
   },
   {
     "id": "her-2013",
@@ -25717,7 +25794,8 @@
       "Scarlett Johansson",
       "Amy Adams"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/her-2013.jpg"
   },
   {
     "id": "spider-man-no-way-home",
@@ -25751,7 +25829,8 @@
       "Zendaya",
       "Benedict Cumberbatch"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/spider-man-no-way-home.jpg"
   },
   {
     "id": "the-batman-2022",
@@ -25785,7 +25864,8 @@
       "Zoë Kravitz",
       "Paul Dano"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-batman-2022.jpg"
   },
   {
     "id": "dune-part-one",
@@ -25819,7 +25899,8 @@
       "Rebecca Ferguson",
       "Oscar Isaac"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dune-part-one.jpg"
   },
   {
     "id": "barbie-2023",
@@ -25853,7 +25934,8 @@
       "Ryan Gosling",
       "America Ferrera"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/barbie-2023.jpg"
   },
   {
     "id": "the-hunger-games",
@@ -25887,7 +25969,8 @@
       "Josh Hutcherson",
       "Liam Hemsworth"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-hunger-games.jpg"
   },
   {
     "id": "a-quiet-place-2018",
@@ -25921,7 +26004,8 @@
       "John Krasinski",
       "Millicent Simmonds"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/a-quiet-place-2018.jpg"
   },
   {
     "id": "shogun-2024",
@@ -25955,7 +26039,8 @@
       "Cosmo Jarvis",
       "Anna Sawai"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/shogun-2024.jpg"
   },
   {
     "id": "dark-2017",
@@ -25989,7 +26074,8 @@
       "Lisa Vicari",
       "Andreas Pietschmann"
     ],
-    "language": "German"
+    "language": "German",
+    "poster": "assets/posters/dark-2017.jpg"
   },
   {
     "id": "black-bird",
@@ -26023,7 +26109,8 @@
       "Paul Walter Hauser",
       "Ray Liotta"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/black-bird.jpg"
   },
   {
     "id": "slow-horses",
@@ -26056,7 +26143,8 @@
       "Jack Lowden",
       "Kristin Scott Thomas"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/slow-horses.jpg"
   },
   {
     "id": "beef",
@@ -26089,7 +26177,8 @@
       "Ali Wong",
       "Joseph Lee"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/beef.jpg"
   },
   {
     "id": "one-piece-live-action",
@@ -26123,7 +26212,8 @@
       "Emily Rudd",
       "Mackenyu"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/one-piece-live-action.jpg"
   },
   {
     "id": "inside-out-2-2024",
@@ -26157,7 +26247,8 @@
       "Maya Hawke",
       "Kensington Tallman"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/inside-out-2-2024.jpg"
   },
   {
     "id": "the-penguin",
@@ -26190,7 +26281,8 @@
       "Cristin Milioti",
       "Rhenzy Feliz"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-penguin.jpg"
   },
   {
     "id": "blue-eye-samurai",
@@ -26224,7 +26316,8 @@
       "Kenneth Branagh",
       "Masi Oka"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/blue-eye-samurai.jpg"
   },
   {
     "id": "x-men-97",
@@ -26258,7 +26351,8 @@
       "Jennifer Hale",
       "Cal Dodd"
     ],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/x-men-97.jpg"
   },
   {
     "id": "nomadland",
@@ -26287,7 +26381,8 @@
     "runtime": 120,
     "director": "Chloe Zhao",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/nomadland.jpg"
   },
   {
     "id": "minari",
@@ -26316,7 +26411,8 @@
     "runtime": 120,
     "director": "Lee Isaac Chung",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/minari.jpg"
   },
   {
     "id": "the-father",
@@ -26343,7 +26439,8 @@
     "runtime": 120,
     "director": "Florian Zeller",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-father.jpg"
   },
   {
     "id": "mank",
@@ -26372,7 +26469,8 @@
     "runtime": 120,
     "director": "David Fincher",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/mank.jpg"
   },
   {
     "id": "the-trial-of-the-chicago-7",
@@ -26401,7 +26499,8 @@
     "runtime": 120,
     "director": "Aaron Sorkin",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-trial-of-the-chicago-7.jpg"
   },
   {
     "id": "news-of-the-world",
@@ -26430,7 +26529,8 @@
     "runtime": 120,
     "director": "Paul Greengrass",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/news-of-the-world.jpg"
   },
   {
     "id": "birds-of-prey",
@@ -26460,7 +26560,8 @@
     "runtime": 120,
     "director": "Cathy Yan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/birds-of-prey.jpg"
   },
   {
     "id": "the-old-guard",
@@ -26489,7 +26590,8 @@
     "runtime": 120,
     "director": "Gina Prince-Bythewood",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-old-guard.jpg"
   },
   {
     "id": "wonder-woman-1984",
@@ -26519,7 +26621,8 @@
     "runtime": 120,
     "director": "Patty Jenkins",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/wonder-woman-1984.jpg"
   },
   {
     "id": "mulan",
@@ -26549,7 +26652,8 @@
     "runtime": 120,
     "director": "Niki Caro",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/mulan.jpg"
   },
   {
     "id": "trolls-world-tour",
@@ -26579,7 +26683,8 @@
     "runtime": 120,
     "director": "Walt Dohrn",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/trolls-world-tour.jpg"
   },
   {
     "id": "the-croods-a-new-age",
@@ -26609,7 +26714,8 @@
     "runtime": 120,
     "director": "Joel Crawford",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-croods-a-new-age.jpg"
   },
   {
     "id": "over-the-moon",
@@ -26639,7 +26745,8 @@
     "runtime": 120,
     "director": "Glen Keane",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/over-the-moon.jpg"
   },
   {
     "id": "dolittle",
@@ -26669,7 +26776,8 @@
     "runtime": 120,
     "director": "Stephen Gaghan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dolittle.jpg"
   },
   {
     "id": "the-call-of-the-wild",
@@ -26698,7 +26806,8 @@
     "runtime": 120,
     "director": "Chris Sanders",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-call-of-the-wild.jpg"
   },
   {
     "id": "greyhound",
@@ -26728,7 +26837,8 @@
     "runtime": 120,
     "director": "Aaron Schneider",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/greyhound.jpg"
   },
   {
     "id": "da-5-bloods",
@@ -26757,7 +26867,8 @@
     "runtime": 120,
     "director": "Spike Lee",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/da-5-bloods.jpg"
   },
   {
     "id": "capone",
@@ -26787,7 +26898,8 @@
     "runtime": 120,
     "director": "Josh Trank",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/capone.jpg"
   },
   {
     "id": "the-king-of-staten-island",
@@ -26816,7 +26928,8 @@
     "runtime": 120,
     "director": "Judd Apatow",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-king-of-staten-island.jpg"
   },
   {
     "id": "palm-springs",
@@ -26846,7 +26959,8 @@
     "runtime": 120,
     "director": "Max Barbakow",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/palm-springs.jpg"
   },
   {
     "id": "the-half-of-it",
@@ -26876,7 +26990,8 @@
     "runtime": 120,
     "director": "Alice Wu",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-half-of-it.jpg"
   },
   {
     "id": "the-lovebirds",
@@ -26905,7 +27020,8 @@
     "runtime": 120,
     "director": "Michael Showalter",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lovebirds.jpg"
   },
   {
     "id": "hamilton",
@@ -26934,7 +27050,8 @@
     "runtime": 120,
     "director": "Thomas Kail",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/hamilton.jpg"
   },
   {
     "id": "the-new-mutants",
@@ -26963,7 +27080,8 @@
     "runtime": 120,
     "director": "Josh Boone",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-new-mutants.jpg"
   },
   {
     "id": "the-babysitter-killer-queen",
@@ -26992,7 +27110,8 @@
     "runtime": 120,
     "director": "McG",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-babysitter-killer-queen.jpg"
   },
   {
     "id": "the-owners",
@@ -27021,7 +27140,8 @@
     "runtime": 120,
     "director": "Julius Berg",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-owners.jpg"
   },
   {
     "id": "the-devil-all-the-time",
@@ -27051,7 +27171,8 @@
     "runtime": 120,
     "director": "Antonio Campos",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-devil-all-the-time.jpg"
   },
   {
     "id": "sonic-the-hedgehog",
@@ -27081,7 +27202,8 @@
     "runtime": 120,
     "director": "Jeff Fowler",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/sonic-the-hedgehog.jpg"
   },
   {
     "id": "bad-boys-for-life",
@@ -27111,7 +27233,8 @@
     "runtime": 120,
     "director": "Adil El Arbi",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/bad-boys-for-life.jpg"
   },
   {
     "id": "the-kissing-booth-2",
@@ -27140,7 +27263,8 @@
     "runtime": 120,
     "director": "Vince Marcello",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-kissing-booth-2.jpg"
   },
   {
     "id": "work-it",
@@ -27169,7 +27293,8 @@
     "runtime": 120,
     "director": "Laura Terruso",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/work-it.jpg"
   },
   {
     "id": "the-broken-hearts-gallery",
@@ -27198,7 +27323,8 @@
     "runtime": 120,
     "director": "Natalie Krinsky",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-broken-hearts-gallery.jpg"
   },
   {
     "id": "downhill",
@@ -27227,7 +27353,8 @@
     "runtime": 120,
     "director": "Nat Faxon",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/downhill.jpg"
   },
   {
     "id": "the-way-back",
@@ -27256,7 +27383,8 @@
     "runtime": 120,
     "director": "Peter Weir",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-way-back.jpg"
   },
   {
     "id": "the-empty-man",
@@ -27285,7 +27413,8 @@
     "runtime": 120,
     "director": "David Prior",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-empty-man.jpg"
   },
   {
     "id": "the-dark-and-the-wicked",
@@ -27312,7 +27441,8 @@
     "runtime": 120,
     "director": "Bryan Bertino",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-dark-and-the-wicked.jpg"
   },
   {
     "id": "the-midnight-sky",
@@ -27341,7 +27471,8 @@
     "runtime": 120,
     "director": "George Clooney",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-midnight-sky.jpg"
   },
   {
     "id": "the-boys-in-the-band",
@@ -27397,7 +27528,8 @@
     "runtime": 120,
     "director": "Peter Segal",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/my-spy.jpg"
   },
   {
     "id": "monster-hunter",
@@ -27427,7 +27559,8 @@
     "runtime": 120,
     "director": "Paul W.S. Anderson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/monster-hunter.jpg"
   },
   {
     "id": "the-matrix-resurrections",
@@ -27456,7 +27589,8 @@
     "runtime": 120,
     "director": "Lana Wachowski",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-matrix-resurrections.jpg"
   },
   {
     "id": "a-quiet-place-part-ii",
@@ -27486,7 +27620,8 @@
     "runtime": 120,
     "director": "John Krasinski",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/a-quiet-place-part-ii.jpg"
   },
   {
     "id": "black-widow",
@@ -27516,7 +27651,8 @@
     "runtime": 120,
     "director": "Cate Shortland",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/black-widow.jpg"
   },
   {
     "id": "eternals",
@@ -27546,7 +27682,8 @@
     "runtime": 120,
     "director": "Chloe Zhao",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/eternals.jpg"
   },
   {
     "id": "the-suicide-squad",
@@ -27576,7 +27713,8 @@
     "runtime": 120,
     "director": "James Gunn",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-suicide-squad.jpg"
   },
   {
     "id": "shang-chi-and-the-legend-of-the-ten-rings",
@@ -27606,7 +27744,8 @@
     "runtime": 120,
     "director": "Destin Daniel Cretton",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/shang-chi-and-the-legend-of-the-ten-rings.jpg"
   },
   {
     "id": "zack-snyder-s-justice-league",
@@ -27636,7 +27775,8 @@
     "runtime": 120,
     "director": "Zack Snyder",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/zack-snyder-s-justice-league.jpg"
   },
   {
     "id": "army-of-the-dead",
@@ -27666,7 +27806,8 @@
     "runtime": 120,
     "director": "Zack Snyder",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/army-of-the-dead.jpg"
   },
   {
     "id": "godzilla-vs-kong",
@@ -27696,7 +27837,8 @@
     "runtime": 120,
     "director": "Adam Wingard",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/godzilla-vs-kong.jpg"
   },
   {
     "id": "cruella",
@@ -27726,7 +27868,8 @@
     "runtime": 120,
     "director": "Craig Gillespie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/cruella.jpg"
   },
   {
     "id": "the-conjuring-the-devil-made-me-do-it",
@@ -27753,7 +27896,8 @@
     "runtime": 120,
     "director": "Michael Chaves",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-conjuring-the-devil-made-me-do-it.jpg"
   },
   {
     "id": "malignant",
@@ -27782,7 +27926,8 @@
     "runtime": 120,
     "director": "James Wan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/malignant.jpg"
   },
   {
     "id": "halloween-kills",
@@ -27811,7 +27956,8 @@
     "runtime": 120,
     "director": "David Gordon Green",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/halloween-kills.jpg"
   },
   {
     "id": "the-forever-purge",
@@ -27841,7 +27987,8 @@
     "runtime": 120,
     "director": "Everardo Gout",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-forever-purge.jpg"
   },
   {
     "id": "the-hitman-s-wife-s-bodyguard",
@@ -27871,7 +28018,8 @@
     "runtime": 120,
     "director": "Patrick Hughes",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-hitman-s-wife-s-bodyguard.jpg"
   },
   {
     "id": "the-night-house",
@@ -27900,7 +28048,8 @@
     "runtime": 120,
     "director": "David Bruckner",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-night-house.jpg"
   },
   {
     "id": "the-last-duel",
@@ -27929,7 +28078,8 @@
     "runtime": 120,
     "director": "Ridley Scott",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-last-duel.jpg"
   },
   {
     "id": "stillwater",
@@ -27958,7 +28108,8 @@
     "runtime": 120,
     "director": "Tom McCarthy",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/stillwater.jpg"
   },
   {
     "id": "the-many-saints-of-newark",
@@ -27987,7 +28138,8 @@
     "runtime": 120,
     "director": "Alan Taylor",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-many-saints-of-newark.jpg"
   },
   {
     "id": "the-card-counter",
@@ -28016,7 +28168,8 @@
     "runtime": 120,
     "director": "Paul Schrader",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-card-counter.jpg"
   },
   {
     "id": "the-guilty",
@@ -28045,7 +28198,8 @@
     "runtime": 120,
     "director": "Antoine Fuqua",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-guilty.jpg"
   },
   {
     "id": "the-harder-they-fall",
@@ -28075,7 +28229,8 @@
     "runtime": 120,
     "director": "Jeymes Samuel",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-harder-they-fall.jpg"
   },
   {
     "id": "the-power-of-the-dog",
@@ -28104,7 +28259,8 @@
     "runtime": 120,
     "director": "Jane Campion",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-power-of-the-dog.jpg"
   },
   {
     "id": "belfast",
@@ -28131,7 +28287,8 @@
     "runtime": 120,
     "director": "Kenneth Branagh",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/belfast.jpg"
   },
   {
     "id": "in-the-heights",
@@ -28161,7 +28318,8 @@
     "runtime": 120,
     "director": "Jon M. Chu",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/in-the-heights.jpg"
   },
   {
     "id": "west-side-story",
@@ -28191,7 +28349,8 @@
     "runtime": 120,
     "director": "Steven Spielberg",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/west-side-story.jpg"
   },
   {
     "id": "tick-tick-boom",
@@ -28221,7 +28380,8 @@
     "runtime": 120,
     "director": "Lin-Manuel Miranda",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/tick-tick-boom.jpg"
   },
   {
     "id": "the-unforgivable",
@@ -28250,7 +28410,8 @@
     "runtime": 120,
     "director": "Nora Fingscheidt",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-unforgivable.jpg"
   },
   {
     "id": "the-tender-bar",
@@ -28277,7 +28438,8 @@
     "runtime": 120,
     "director": "George Clooney",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-tender-bar.jpg"
   },
   {
     "id": "the-lost-daughter",
@@ -28304,7 +28466,8 @@
     "runtime": 120,
     "director": "Maggie Gyllenhaal",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lost-daughter.jpg"
   },
   {
     "id": "parallel-mothers",
@@ -28331,7 +28494,8 @@
     "runtime": 120,
     "director": "Pedro Almodovar",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/parallel-mothers.jpg"
   },
   {
     "id": "book-of-boba-fett",
@@ -28361,7 +28525,8 @@
     "runtime": 50,
     "director": "Robert Rodriguez",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/book-of-boba-fett.jpg"
   },
   {
     "id": "hawkeye",
@@ -28390,7 +28555,8 @@
     "runtime": 50,
     "director": "Rhys Thomas",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/hawkeye.jpg"
   },
   {
     "id": "loki",
@@ -28420,7 +28586,8 @@
     "runtime": 50,
     "director": "Michael Waldron",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/loki.jpg"
   },
   {
     "id": "wandavision",
@@ -28450,7 +28617,8 @@
     "runtime": 50,
     "director": "Jac Schaeffer",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/wandavision.jpg"
   },
   {
     "id": "falcon-and-the-winter-soldier",
@@ -28479,7 +28647,8 @@
     "runtime": 50,
     "director": "Malcolm Spellman",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/falcon-and-the-winter-soldier.jpg"
   },
   {
     "id": "what-if",
@@ -28509,7 +28678,8 @@
     "runtime": 50,
     "director": "Aresh Amini",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/what-if.jpg"
   },
   {
     "id": "sonic-the-hedgehog-2",
@@ -28539,7 +28709,8 @@
     "runtime": 120,
     "director": "Jeff Fowler",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/sonic-the-hedgehog-2.jpg"
   },
   {
     "id": "uncharted",
@@ -28568,7 +28739,8 @@
     "runtime": 120,
     "director": "Ruben Fleischer",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/uncharted.jpg"
   },
   {
     "id": "the-lost-city",
@@ -28598,7 +28770,8 @@
     "runtime": 120,
     "director": "Aaron Nee",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lost-city.jpg"
   },
   {
     "id": "the-northman",
@@ -28628,7 +28801,8 @@
     "runtime": 120,
     "director": "Robert Eggers",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-northman.jpg"
   },
   {
     "id": "the-woman-king",
@@ -28658,7 +28832,8 @@
     "runtime": 120,
     "director": "Gina Prince-Bythewood",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-woman-king.jpg"
   },
   {
     "id": "texas-chainsaw-massacre",
@@ -28685,7 +28860,8 @@
     "runtime": 120,
     "director": "David Blue Garcia",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/texas-chainsaw-massacre.jpg"
   },
   {
     "id": "x",
@@ -28712,7 +28888,8 @@
     "runtime": 120,
     "director": "Ti West",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/x.jpg"
   },
   {
     "id": "pearl",
@@ -28739,7 +28916,8 @@
     "runtime": 120,
     "director": "Ti West",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/pearl.jpg"
   },
   {
     "id": "bodies-bodies-bodies",
@@ -28769,7 +28947,8 @@
     "runtime": 120,
     "director": "Halina Reijn",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/bodies-bodies-bodies.jpg"
   },
   {
     "id": "bullet-train",
@@ -28799,7 +28978,8 @@
     "runtime": 120,
     "director": "David Leitch",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/bullet-train.jpg"
   },
   {
     "id": "the-gray-man",
@@ -28828,7 +29008,8 @@
     "runtime": 120,
     "director": "Anthony Russo",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-gray-man.jpg"
   },
   {
     "id": "the-adam-project",
@@ -28858,7 +29039,8 @@
     "runtime": 120,
     "director": "Shawn Levy",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-adam-project.jpg"
   },
   {
     "id": "halloween-ends",
@@ -28887,7 +29069,8 @@
     "runtime": 120,
     "director": "David Gordon Green",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/halloween-ends.jpg"
   },
   {
     "id": "don-t-worry-darling",
@@ -28917,7 +29100,8 @@
     "runtime": 120,
     "director": "Olivia Wilde",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/don-t-worry-darling.jpg"
   },
   {
     "id": "blonde",
@@ -28946,7 +29130,8 @@
     "runtime": 120,
     "director": "Andrew Dominik",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/blonde.jpg"
   },
   {
     "id": "white-noise",
@@ -28975,7 +29160,8 @@
     "runtime": 120,
     "director": "Noah Baumbach",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/white-noise.jpg"
   },
   {
     "id": "puss-in-boots-the-last-wish",
@@ -29005,7 +29191,8 @@
     "runtime": 120,
     "director": "Joel Crawford",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/puss-in-boots-the-last-wish.jpg"
   },
   {
     "id": "lightyear",
@@ -29035,7 +29222,8 @@
     "runtime": 120,
     "director": "Angus MacLane",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/lightyear.jpg"
   },
   {
     "id": "the-bad-guys",
@@ -29065,7 +29253,8 @@
     "runtime": 120,
     "director": "Pierre Perifel",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-bad-guys.jpg"
   },
   {
     "id": "the-sea-beast",
@@ -29094,7 +29283,8 @@
     "runtime": 120,
     "director": "Chris Williams",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-sea-beast.jpg"
   },
   {
     "id": "guillermo-del-toro-s-pinocchio",
@@ -29124,7 +29314,8 @@
     "runtime": 120,
     "director": "Guillermo del Toro",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/guillermo-del-toro-s-pinocchio.jpg"
   },
   {
     "id": "strange-world",
@@ -29154,7 +29345,8 @@
     "runtime": 120,
     "director": "Don Hall",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/strange-world.jpg"
   },
   {
     "id": "the-bob-s-burgers-movie",
@@ -29183,7 +29375,8 @@
     "runtime": 120,
     "director": "Loren Bouchard",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-bob-s-burgers-movie.jpg"
   },
   {
     "id": "minions-the-rise-of-gru",
@@ -29212,7 +29405,8 @@
     "runtime": 120,
     "director": "Kyle Marda",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/minions-the-rise-of-gru.jpg"
   },
   {
     "id": "dc-league-of-super-pets",
@@ -29242,7 +29436,8 @@
     "runtime": 120,
     "director": "Jared Stern",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dc-league-of-super-pets.jpg"
   },
   {
     "id": "thor-love-and-thunder",
@@ -29272,7 +29467,8 @@
     "runtime": 120,
     "director": "Taika Waititi",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/thor-love-and-thunder.jpg"
   },
   {
     "id": "the-355",
@@ -29301,7 +29497,8 @@
     "runtime": 120,
     "director": "Jessica Chastain",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-355.jpg"
   },
   {
     "id": "the-invitation",
@@ -29330,7 +29527,8 @@
     "runtime": 120,
     "director": "Jessica M. Thompson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-invitation.jpg"
   },
   {
     "id": "the-good-nurse",
@@ -29360,7 +29558,8 @@
     "runtime": 120,
     "director": "Tobias Lindholm",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-good-nurse.jpg"
   },
   {
     "id": "the-banshees-of-inisherin",
@@ -29389,7 +29588,8 @@
     "runtime": 120,
     "director": "Martin McDonagh",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-banshees-of-inisherin.jpg"
   },
   {
     "id": "the-wonder",
@@ -29418,7 +29618,8 @@
     "runtime": 120,
     "director": "Sebastian Lelio",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-wonder.jpg"
   },
   {
     "id": "living",
@@ -29445,7 +29646,8 @@
     "runtime": 120,
     "director": "Oliver Hermanus",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/living.jpg"
   },
   {
     "id": "the-sandman",
@@ -29474,7 +29676,8 @@
     "runtime": 50,
     "director": "Neil Gaiman",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-sandman.jpg"
   },
   {
     "id": "the-lord-of-the-rings-the-rings-of-power",
@@ -29504,7 +29707,8 @@
     "runtime": 50,
     "director": "J.A. Bayona",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-lord-of-the-rings-the-rings-of-power.jpg"
   },
   {
     "id": "the-peripheral",
@@ -29534,7 +29738,8 @@
     "runtime": 50,
     "director": "Scott Smith",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-peripheral.jpg"
   },
   {
     "id": "the-afterparty",
@@ -29563,7 +29768,8 @@
     "runtime": 50,
     "director": "Christopher Miller",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-afterparty.jpg"
   },
   {
     "id": "ant-man-and-the-wasp-quantumania",
@@ -29593,7 +29799,8 @@
     "runtime": 120,
     "director": "Peyton Reed",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/ant-man-and-the-wasp-quantumania.jpg"
   },
   {
     "id": "the-flash",
@@ -29623,7 +29830,8 @@
     "runtime": 120,
     "director": "Andy Muschietti",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-flash.jpg"
   },
   {
     "id": "aquaman-and-the-lost-kingdom",
@@ -29653,7 +29861,8 @@
     "runtime": 120,
     "director": "James Wan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/aquaman-and-the-lost-kingdom.jpg"
   },
   {
     "id": "shazam-fury-of-the-gods",
@@ -29683,7 +29892,8 @@
     "runtime": 120,
     "director": "David F. Sandberg",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/shazam-fury-of-the-gods.jpg"
   },
   {
     "id": "blue-beetle",
@@ -29713,7 +29923,8 @@
     "runtime": 120,
     "director": "Angel Manuel Soto",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/blue-beetle.jpg"
   },
   {
     "id": "the-marvels",
@@ -29743,7 +29954,8 @@
     "runtime": 120,
     "director": "Nia DaCosta",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-marvels.jpg"
   },
   {
     "id": "guardians-of-the-galaxy-vol-3",
@@ -29773,7 +29985,8 @@
     "runtime": 120,
     "director": "James Gunn",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/guardians-of-the-galaxy-vol-3.jpg"
   },
   {
     "id": "indiana-jones-and-the-dial-of-destiny",
@@ -29802,7 +30015,8 @@
     "runtime": 120,
     "director": "James Mangold",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/indiana-jones-and-the-dial-of-destiny.jpg"
   },
   {
     "id": "the-little-mermaid",
@@ -29832,7 +30046,8 @@
     "runtime": 120,
     "director": "Rob Marshall",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-little-mermaid.jpg"
   },
   {
     "id": "the-creator",
@@ -29862,7 +30077,8 @@
     "runtime": 120,
     "director": "Gareth Edwards",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-creator.jpg"
   },
   {
     "id": "may-december",
@@ -29889,7 +30105,8 @@
     "runtime": 120,
     "director": "Todd Haynes",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/may-december.jpg"
   },
   {
     "id": "saltburn",
@@ -29918,7 +30135,8 @@
     "runtime": 120,
     "director": "Emerald Fennell",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/saltburn.jpg"
   },
   {
     "id": "air",
@@ -29948,7 +30166,8 @@
     "runtime": 120,
     "director": "Ben Affleck",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/air.jpg"
   },
   {
     "id": "the-covenant",
@@ -29978,7 +30197,8 @@
     "runtime": 120,
     "director": "Guy Ritchie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-covenant.jpg"
   },
   {
     "id": "the-killer",
@@ -30007,7 +30227,8 @@
     "runtime": 120,
     "director": "David Fincher",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-killer.jpg"
   },
   {
     "id": "nyad",
@@ -30037,7 +30258,8 @@
     "runtime": 120,
     "director": "Elizabeth Chai Vasarhelyi",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/nyad.jpg"
   },
   {
     "id": "dumb-money",
@@ -30067,7 +30289,8 @@
     "runtime": 120,
     "director": "Craig Gillespie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dumb-money.jpg"
   },
   {
     "id": "the-diplomat",
@@ -30096,7 +30319,8 @@
     "runtime": 50,
     "director": "Debora Cahn",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-diplomat.jpg"
   },
   {
     "id": "the-night-agent",
@@ -30126,7 +30350,8 @@
     "runtime": 50,
     "director": "Shawn Ryan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-night-agent.jpg"
   },
   {
     "id": "poker-face",
@@ -30156,7 +30381,8 @@
     "runtime": 50,
     "director": "Rian Johnson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/poker-face.jpg"
   },
   {
     "id": "the-fall-guy",
@@ -30186,7 +30412,8 @@
     "runtime": 120,
     "director": "David Leitch",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-fall-guy.jpg"
   },
   {
     "id": "the-ministry-of-ungentlemanly-warfare",
@@ -30216,7 +30443,8 @@
     "runtime": 120,
     "director": "Guy Ritchie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-ministry-of-ungentlemanly-warfare.jpg"
   },
   {
     "id": "road-house",
@@ -30245,7 +30473,8 @@
     "runtime": 120,
     "director": "Doug Liman",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/road-house.jpg"
   },
   {
     "id": "rebel-moon-part-one-a-child-of-fire",
@@ -30275,7 +30504,8 @@
     "runtime": 120,
     "director": "Zack Snyder",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/rebel-moon-part-one-a-child-of-fire.jpg"
   },
   {
     "id": "rebel-moon-part-two-the-scargiver",
@@ -30305,7 +30535,8 @@
     "runtime": 120,
     "director": "Zack Snyder",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/rebel-moon-part-two-the-scargiver.jpg"
   },
   {
     "id": "the-beekeeper",
@@ -30334,7 +30565,8 @@
     "runtime": 120,
     "director": "David Ayer",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-beekeeper.jpg"
   },
   {
     "id": "the-watchers",
@@ -30363,7 +30595,8 @@
     "runtime": 120,
     "director": "Ishana Night Shyamalan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-watchers.jpg"
   },
   {
     "id": "the-first-omen",
@@ -30390,7 +30623,8 @@
     "runtime": 120,
     "director": "Arkasha Stevenson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-first-omen.jpg"
   },
   {
     "id": "abigail",
@@ -30419,7 +30653,8 @@
     "runtime": 120,
     "director": "Matt Bettinelli-Olpin",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/abigail.jpg"
   },
   {
     "id": "longlegs",
@@ -30449,7 +30684,8 @@
     "runtime": 120,
     "director": "Oz Perkins",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/longlegs.jpg"
   },
   {
     "id": "nosferatu",
@@ -30476,7 +30712,8 @@
     "runtime": 120,
     "director": "Robert Eggers",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/nosferatu.jpg"
   },
   {
     "id": "the-brutalist",
@@ -30503,7 +30740,8 @@
     "runtime": 120,
     "director": "Brady Corbet",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-brutalist.jpg"
   },
   {
     "id": "conclave",
@@ -30532,7 +30770,8 @@
     "runtime": 120,
     "director": "Edward Berger",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/conclave.jpg"
   },
   {
     "id": "the-order",
@@ -30561,7 +30800,8 @@
     "runtime": 120,
     "director": "Justin Kurzel",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-order.jpg"
   },
   {
     "id": "queer",
@@ -30590,7 +30830,8 @@
     "runtime": 120,
     "director": "Luca Guadagnino",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/queer.jpg"
   },
   {
     "id": "challengers",
@@ -30620,7 +30861,8 @@
     "runtime": 120,
     "director": "Luca Guadagnino",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/challengers.jpg"
   },
   {
     "id": "the-substance",
@@ -30650,7 +30892,8 @@
     "runtime": 120,
     "director": "Coralie Fargeat",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-substance.jpg"
   },
   {
     "id": "a-real-pain",
@@ -30679,7 +30922,8 @@
     "runtime": 120,
     "director": "Jesse Eisenberg",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/a-real-pain.jpg"
   },
   {
     "id": "wicked",
@@ -30709,7 +30953,8 @@
     "runtime": 120,
     "director": "Jon M. Chu",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/wicked.jpg"
   },
   {
     "id": "moana-2",
@@ -30739,7 +30984,8 @@
     "runtime": 120,
     "director": "Dana Ledoux Miller",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/moana-2.jpg"
   },
   {
     "id": "despicable-me-4",
@@ -30769,7 +31015,8 @@
     "runtime": 120,
     "director": "Chris Renaud",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/despicable-me-4.jpg"
   },
   {
     "id": "the-garfield-movie",
@@ -30799,7 +31046,8 @@
     "runtime": 120,
     "director": "Mark Dindal",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-garfield-movie.jpg"
   },
   {
     "id": "kung-fu-panda-4",
@@ -30829,7 +31077,8 @@
     "runtime": 120,
     "director": "Mike Mitchell",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/kung-fu-panda-4.jpg"
   },
   {
     "id": "godzilla-x-kong-the-new-empire",
@@ -30859,7 +31108,8 @@
     "runtime": 120,
     "director": "Adam Wingard",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/godzilla-x-kong-the-new-empire.jpg"
   },
   {
     "id": "kingdom-of-the-planet-of-the-apes",
@@ -30889,7 +31139,8 @@
     "runtime": 120,
     "director": "Wes Ball",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/kingdom-of-the-planet-of-the-apes.jpg"
   },
   {
     "id": "furiosa-a-mad-max-saga",
@@ -30919,7 +31170,8 @@
     "runtime": 120,
     "director": "George Miller",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/furiosa-a-mad-max-saga.jpg"
   },
   {
     "id": "deadpool-wolverine",
@@ -30949,7 +31201,8 @@
     "runtime": 120,
     "director": "Shawn Levy",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/deadpool-wolverine.jpg"
   },
   {
     "id": "mufasa-the-lion-king",
@@ -30979,7 +31232,8 @@
     "runtime": 120,
     "director": "Barry Jenkins",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/mufasa-the-lion-king.jpg"
   },
   {
     "id": "the-acolyte",
@@ -31009,7 +31263,8 @@
     "runtime": 50,
     "director": "Leslye Headland",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-acolyte.jpg"
   },
   {
     "id": "the-gorge",
@@ -31039,7 +31294,8 @@
     "runtime": 120,
     "director": "Scott Derrickson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-gorge.jpg"
   },
   {
     "id": "the-electric-state",
@@ -31069,7 +31325,8 @@
     "runtime": 120,
     "director": "Anthony Russo",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-electric-state.jpg"
   },
   {
     "id": "fountain-of-youth",
@@ -31098,7 +31355,8 @@
     "runtime": 120,
     "director": "Guy Ritchie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fountain-of-youth.jpg"
   },
   {
     "id": "the-amateur",
@@ -31128,7 +31386,8 @@
     "runtime": 120,
     "director": "James Hawes",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-amateur.jpg"
   },
   {
     "id": "the-accountant-2",
@@ -31158,7 +31417,8 @@
     "runtime": 120,
     "director": "Gavin O'Connor",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-accountant-2.jpg"
   },
   {
     "id": "the-naked-gun",
@@ -31187,7 +31447,8 @@
     "runtime": 120,
     "director": "Akiva Schaffer",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-naked-gun.jpg"
   },
   {
     "id": "the-roses",
@@ -31216,7 +31477,8 @@
     "runtime": 120,
     "director": "Jay Roach",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-roses.jpg"
   },
   {
     "id": "the-materialists",
@@ -31246,7 +31508,8 @@
     "runtime": 120,
     "director": "Celine Song",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-materialists.jpg"
   },
   {
     "id": "the-phoenician-scheme",
@@ -31275,7 +31538,8 @@
     "runtime": 120,
     "director": "Wes Anderson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-phoenician-scheme.jpg"
   },
   {
     "id": "the-woman-in-the-yard",
@@ -31302,7 +31566,8 @@
     "runtime": 120,
     "director": "Jaume Collet-Serra",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-woman-in-the-yard.jpg"
   },
   {
     "id": "the-monkey",
@@ -31331,7 +31596,8 @@
     "runtime": 120,
     "director": "Oz Perkins",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-monkey.jpg"
   },
   {
     "id": "companion",
@@ -31361,7 +31627,8 @@
     "runtime": 120,
     "director": "Drew Hancock",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/companion.jpg"
   },
   {
     "id": "final-destination-bloodlines",
@@ -31388,7 +31655,8 @@
     "runtime": 120,
     "director": "Zach Lipovsky",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/final-destination-bloodlines.jpg"
   },
   {
     "id": "sinners",
@@ -31418,7 +31686,8 @@
     "runtime": 120,
     "director": "Ryan Coogler",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/sinners.jpg"
   },
   {
     "id": "one-battle-after-another",
@@ -31448,7 +31717,8 @@
     "runtime": 120,
     "director": "Paul Thomas Anderson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/one-battle-after-another.jpg"
   },
   {
     "id": "the-smashing-machine",
@@ -31478,7 +31748,8 @@
     "runtime": 120,
     "director": "Benny Safdie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-smashing-machine.jpg"
   },
   {
     "id": "the-running-man",
@@ -31508,7 +31779,8 @@
     "runtime": 120,
     "director": "Edgar Wright",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-running-man.jpg"
   },
   {
     "id": "mission-impossible-the-final-reckoning",
@@ -31538,7 +31810,8 @@
     "runtime": 120,
     "director": "Christopher McQuarrie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/mission-impossible-the-final-reckoning.jpg"
   },
   {
     "id": "avatar-fire-and-ash",
@@ -31568,7 +31841,8 @@
     "runtime": 120,
     "director": "James Cameron",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/avatar-fire-and-ash.jpg"
   },
   {
     "id": "zootopia-2",
@@ -31598,7 +31872,8 @@
     "runtime": 120,
     "director": "Byron Howard",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/zootopia-2.jpg"
   },
   {
     "id": "wicked-for-good",
@@ -31627,7 +31902,8 @@
     "runtime": 120,
     "director": "Jon M. Chu",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/wicked-for-good.jpg"
   },
   {
     "id": "the-residence",
@@ -31657,7 +31933,8 @@
     "runtime": 50,
     "director": "Paul William Davies",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-residence.jpg"
   },
   {
     "id": "the-studio",
@@ -31684,7 +31961,8 @@
     "runtime": 50,
     "director": "Evan Goldberg",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-studio.jpg"
   },
   {
     "id": "the-pitt",
@@ -31711,7 +31989,8 @@
     "runtime": 50,
     "director": "R. Scott Gemmill",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-pitt.jpg"
   },
   {
     "id": "the-odyssey",
@@ -31741,7 +32020,8 @@
     "runtime": 120,
     "director": "Christopher Nolan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-odyssey.jpg"
   },
   {
     "id": "project-hail-mary",
@@ -31771,7 +32051,8 @@
     "runtime": 120,
     "director": "Phil Lord",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/project-hail-mary.jpg"
   },
   {
     "id": "dune-part-three",
@@ -31801,7 +32082,8 @@
     "runtime": 120,
     "director": "Denis Villeneuve",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dune-part-three.jpg"
   },
   {
     "id": "avengers-doomsday",
@@ -31831,7 +32113,8 @@
     "runtime": 120,
     "director": "Anthony Russo",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/avengers-doomsday.jpg"
   },
   {
     "id": "spider-man-brand-new-day",
@@ -31861,7 +32144,8 @@
     "runtime": 120,
     "director": "Destin Daniel Cretton",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/spider-man-brand-new-day.jpg"
   },
   {
     "id": "toy-story-5",
@@ -31891,7 +32175,8 @@
     "runtime": 120,
     "director": "Andrew Stanton",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/toy-story-5.jpg"
   },
   {
     "id": "the-devil-wears-prada-2",
@@ -31920,7 +32205,8 @@
     "runtime": 120,
     "director": "David Frankel",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-devil-wears-prada-2.jpg"
   },
   {
     "id": "supergirl",
@@ -31950,7 +32236,8 @@
     "runtime": 120,
     "director": "Craig Gillespie",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/supergirl.jpg"
   },
   {
     "id": "the-mandalorian-and-grogu",
@@ -31980,7 +32267,8 @@
     "runtime": 120,
     "director": "Jon Favreau",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-mandalorian-and-grogu.jpg"
   },
   {
     "id": "narnia",
@@ -32010,7 +32298,8 @@
     "runtime": 120,
     "director": "Greta Gerwig",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/narnia.jpg"
   },
   {
     "id": "the-hunger-games-sunrise-on-the-reaping",
@@ -32040,7 +32329,8 @@
     "runtime": 120,
     "director": "Francis Lawrence",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-hunger-games-sunrise-on-the-reaping.jpg"
   },
   {
     "id": "the-super-mario-galaxy-movie",
@@ -32070,7 +32360,8 @@
     "runtime": 120,
     "director": "Wesley Wells",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-super-mario-galaxy-movie.jpg"
   },
   {
     "id": "the-haunting-of-bly-manor",
@@ -32100,7 +32391,8 @@
     "runtime": 50,
     "director": "Mike Flanagan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-haunting-of-bly-manor.jpg"
   },
   {
     "id": "the-banker",
@@ -32129,7 +32421,8 @@
     "runtime": 120,
     "director": "George Nolfi",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-banker.jpg"
   },
   {
     "id": "the-biggest-little-farm",
@@ -32156,7 +32449,8 @@
     "runtime": 120,
     "director": "John Chester",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-biggest-little-farm.jpg"
   },
   {
     "id": "time",
@@ -32183,7 +32477,8 @@
     "runtime": 120,
     "director": "Garrett Bradley",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/time.jpg"
   },
   {
     "id": "crip-camp",
@@ -32210,7 +32505,8 @@
     "runtime": 120,
     "director": "Nicole Newnham",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/crip-camp.jpg"
   },
   {
     "id": "dick-johnson-is-dead",
@@ -32237,7 +32533,8 @@
     "runtime": 120,
     "director": "Kirsten Johnson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dick-johnson-is-dead.jpg"
   },
   {
     "id": "scoob",
@@ -32267,7 +32564,8 @@
     "runtime": 120,
     "director": "Tony Cervone",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/scoob.jpg"
   },
   {
     "id": "the-boss-baby-family-business",
@@ -32297,7 +32595,8 @@
     "runtime": 120,
     "director": "Tom McGrath",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-boss-baby-family-business.jpg"
   },
   {
     "id": "the-addams-family-2",
@@ -32327,7 +32626,8 @@
     "runtime": 120,
     "director": "Greg Tiernan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-addams-family-2.jpg"
   },
   {
     "id": "rumble",
@@ -32357,7 +32657,8 @@
     "runtime": 120,
     "director": "Hamish Grieve",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/rumble.jpg"
   },
   {
     "id": "paw-patrol-the-movie",
@@ -32387,7 +32688,8 @@
     "runtime": 120,
     "director": "Cal Brunker",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/paw-patrol-the-movie.jpg"
   },
   {
     "id": "sing-2",
@@ -32417,7 +32719,8 @@
     "runtime": 120,
     "director": "Garth Jennings",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/sing-2.jpg"
   },
   {
     "id": "clifford-the-big-red-dog",
@@ -32447,7 +32750,8 @@
     "runtime": 120,
     "director": "Walt Becker",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/clifford-the-big-red-dog.jpg"
   },
   {
     "id": "home-sweet-home-alone",
@@ -32476,7 +32780,8 @@
     "runtime": 120,
     "director": "Dan Mazer",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/home-sweet-home-alone.jpg"
   },
   {
     "id": "dear-evan-hansen",
@@ -32505,7 +32810,8 @@
     "runtime": 120,
     "director": "Stephen Chbosky",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/dear-evan-hansen.jpg"
   },
   {
     "id": "malcolm-marie",
@@ -32534,7 +32840,8 @@
     "runtime": 120,
     "director": "Sam Levinson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/malcolm-marie.jpg"
   },
   {
     "id": "silent-night",
@@ -32563,7 +32870,8 @@
     "runtime": 120,
     "director": "Camille Griffin",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/silent-night.jpg"
   },
   {
     "id": "paranormal-activity-next-of-kin",
@@ -32590,7 +32898,8 @@
     "runtime": 120,
     "director": "William Eubank",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/paranormal-activity-next-of-kin.jpg"
   },
   {
     "id": "fear-street-part-one-1994",
@@ -32617,7 +32926,8 @@
     "runtime": 120,
     "director": "Leigh Janiak",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fear-street-part-one-1994.jpg"
   },
   {
     "id": "fear-street-part-two-1978",
@@ -32644,7 +32954,8 @@
     "runtime": 120,
     "director": "Leigh Janiak",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fear-street-part-two-1978.jpg"
   },
   {
     "id": "fear-street-part-three-1666",
@@ -32671,7 +32982,8 @@
     "runtime": 120,
     "director": "Leigh Janiak",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fear-street-part-three-1666.jpg"
   },
   {
     "id": "antlers",
@@ -32700,7 +33012,8 @@
     "runtime": 120,
     "director": "Scott Cooper",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/antlers.jpg"
   },
   {
     "id": "the-king-s-man",
@@ -32730,7 +33043,8 @@
     "runtime": 120,
     "director": "Matthew Vaughn",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-king-s-man.jpg"
   },
   {
     "id": "hotel-transylvania-transformania",
@@ -32760,7 +33074,8 @@
     "runtime": 120,
     "director": "Derek Drymon",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/hotel-transylvania-transformania.jpg"
   },
   {
     "id": "morbius",
@@ -32789,7 +33104,8 @@
     "runtime": 120,
     "director": "Daniel Espinosa",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/morbius.jpg"
   },
   {
     "id": "fantastic-beasts-the-secrets-of-dumbledore",
@@ -32818,7 +33134,8 @@
     "runtime": 120,
     "director": "David Yates",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fantastic-beasts-the-secrets-of-dumbledore.jpg"
   },
   {
     "id": "the-unbearable-weight-of-massive-talent",
@@ -32847,7 +33164,8 @@
     "runtime": 120,
     "director": "Tom Gormican",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-unbearable-weight-of-massive-talent.jpg"
   },
   {
     "id": "senior-year",
@@ -32874,7 +33192,8 @@
     "runtime": 120,
     "director": "Alex Hardcastle",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/senior-year.jpg"
   },
   {
     "id": "me-time",
@@ -32901,7 +33220,8 @@
     "runtime": 120,
     "director": "John Whitesell",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/me-time.jpg"
   },
   {
     "id": "the-man-from-toronto",
@@ -32931,7 +33251,8 @@
     "runtime": 120,
     "director": "Patrick Hughes",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-man-from-toronto.jpg"
   },
   {
     "id": "ticket-to-paradise",
@@ -32960,7 +33281,8 @@
     "runtime": 120,
     "director": "Oliver Parker",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/ticket-to-paradise.jpg"
   },
   {
     "id": "samaritan",
@@ -32990,7 +33312,8 @@
     "runtime": 120,
     "director": "Julius Avery",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/samaritan.jpg"
   },
   {
     "id": "end-of-the-road",
@@ -33017,7 +33340,8 @@
     "runtime": 120,
     "director": "Millicent Shelton",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/end-of-the-road.jpg"
   },
   {
     "id": "lou",
@@ -33047,7 +33371,8 @@
     "runtime": 120,
     "director": "Anna Foerster",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/lou.jpg"
   },
   {
     "id": "ambulance",
@@ -33077,7 +33402,8 @@
     "runtime": 120,
     "director": "Michael Bay",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/ambulance.jpg"
   },
   {
     "id": "memory",
@@ -33106,7 +33432,8 @@
     "runtime": 120,
     "director": "Martin Campbell",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/memory.jpg"
   },
   {
     "id": "the-equalizer-3",
@@ -33136,7 +33463,8 @@
     "runtime": 120,
     "director": "Antoine Fuqua",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-equalizer-3.jpg"
   },
   {
     "id": "fast-x",
@@ -33165,7 +33493,8 @@
     "runtime": 120,
     "director": "Louis Leterrier",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fast-x.jpg"
   },
   {
     "id": "transformers-rise-of-the-beasts",
@@ -33195,7 +33524,8 @@
     "runtime": 120,
     "director": "Steven Caple Jr.",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/transformers-rise-of-the-beasts.jpg"
   },
   {
     "id": "renfield",
@@ -33224,7 +33554,8 @@
     "runtime": 120,
     "director": "Chris McKay",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/renfield.jpg"
   },
   {
     "id": "knock-at-the-cabin",
@@ -33253,7 +33584,8 @@
     "runtime": 120,
     "director": "M. Night Shyamalan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/knock-at-the-cabin.jpg"
   },
   {
     "id": "the-boogeyman",
@@ -33280,7 +33612,8 @@
     "runtime": 120,
     "director": "Rob Savage",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-boogeyman.jpg"
   },
   {
     "id": "the-exorcist-believer",
@@ -33307,7 +33640,8 @@
     "runtime": 120,
     "director": "David Gordon Green",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-exorcist-believer.jpg"
   },
   {
     "id": "saw-x",
@@ -33334,7 +33668,8 @@
     "runtime": 120,
     "director": "Denis Widmyer",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/saw-x.jpg"
   },
   {
     "id": "the-hunger-games-the-ballad-of-songbirds-and-snakes",
@@ -33364,7 +33699,8 @@
     "runtime": 120,
     "director": "Francis Lawrence",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg"
   },
   {
     "id": "wonka",
@@ -33394,7 +33730,8 @@
     "runtime": 120,
     "director": "Paul King",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/wonka.jpg"
   },
   {
     "id": "chicken-run-dawn-of-the-nugget",
@@ -33424,7 +33761,8 @@
     "runtime": 120,
     "director": "Sam Fell",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/chicken-run-dawn-of-the-nugget.jpg"
   },
   {
     "id": "the-super-mario-bros-movie",
@@ -33454,7 +33792,8 @@
     "runtime": 120,
     "director": "Aaron Horvath",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-super-mario-bros-movie.jpg"
   },
   {
     "id": "ruby-gillman-teenage-kraken",
@@ -33484,7 +33823,8 @@
     "runtime": 120,
     "director": "Kirk Wise",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/ruby-gillman-teenage-kraken.jpg"
   },
   {
     "id": "nimona",
@@ -33514,7 +33854,8 @@
     "runtime": 120,
     "director": "Nick Bruno",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/nimona.jpg"
   },
   {
     "id": "madame-web",
@@ -33544,7 +33885,8 @@
     "runtime": 120,
     "director": "S.J. Clarkson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/madame-web.jpg"
   },
   {
     "id": "kraven-the-hunter",
@@ -33574,7 +33916,8 @@
     "runtime": 120,
     "director": "J.C. Chandor",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/kraven-the-hunter.jpg"
   },
   {
     "id": "monkey-man",
@@ -33603,7 +33946,8 @@
     "runtime": 120,
     "director": "Dev Patel",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/monkey-man.jpg"
   },
   {
     "id": "twisters",
@@ -33633,7 +33977,8 @@
     "runtime": 120,
     "director": "Lee Isaac Chung",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/twisters.jpg"
   },
   {
     "id": "horizon-an-american-saga-chapter-1",
@@ -33662,7 +34007,8 @@
     "runtime": 120,
     "director": "Kevin Costner",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/horizon-an-american-saga-chapter-1.jpg"
   },
   {
     "id": "horizon-an-american-saga-chapter-2",
@@ -33691,7 +34037,8 @@
     "runtime": 120,
     "director": "Kevin Costner",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/horizon-an-american-saga-chapter-2.jpg"
   },
   {
     "id": "a-quiet-place-day-one",
@@ -33721,7 +34068,8 @@
     "runtime": 120,
     "director": "Michael Sarnoski",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/a-quiet-place-day-one.jpg"
   },
   {
     "id": "lisa-frankenstein",
@@ -33751,7 +34099,8 @@
     "runtime": 120,
     "director": "Zelda Williams",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/lisa-frankenstein.jpg"
   },
   {
     "id": "night-swim",
@@ -33778,7 +34127,8 @@
     "runtime": 120,
     "director": "Bryce McGuire",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/night-swim.jpg"
   },
   {
     "id": "captain-america-brave-new-world",
@@ -33808,7 +34158,8 @@
     "runtime": 120,
     "director": "Julius Onah",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/captain-america-brave-new-world.jpg"
   },
   {
     "id": "thunderbolts",
@@ -33838,7 +34189,8 @@
     "runtime": 120,
     "director": "Jake Schreier",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/thunderbolts.jpg"
   },
   {
     "id": "the-fantastic-four-first-steps",
@@ -33868,7 +34220,8 @@
     "runtime": 120,
     "director": "Matt Shakman",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-fantastic-four-first-steps.jpg"
   },
   {
     "id": "jurassic-world-rebirth",
@@ -33898,7 +34251,8 @@
     "runtime": 120,
     "director": "Gareth Edwards",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/jurassic-world-rebirth.jpg"
   },
   {
     "id": "superman",
@@ -33928,7 +34282,8 @@
     "runtime": 120,
     "director": "James Gunn",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/superman.jpg"
   },
   {
     "id": "the-bad-guys-2",
@@ -33958,7 +34313,8 @@
     "runtime": 120,
     "director": "Perry Moore",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-bad-guys-2.jpg"
   },
   {
     "id": "elio",
@@ -33988,7 +34344,8 @@
     "runtime": 120,
     "director": "Madeline Sharafian",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/elio.jpg"
   },
   {
     "id": "weapons",
@@ -34017,7 +34374,8 @@
     "runtime": 120,
     "director": "Zach Cregger",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/weapons.jpg"
   },
   {
     "id": "together",
@@ -34046,7 +34404,8 @@
     "runtime": 120,
     "director": "Michael Shanks",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/together.jpg"
   },
   {
     "id": "the-conjuring-last-rites",
@@ -34073,7 +34432,8 @@
     "runtime": 120,
     "director": "Michael Chaves",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-conjuring-last-rites.jpg"
   },
   {
     "id": "the-black-phone-2",
@@ -34102,7 +34462,8 @@
     "runtime": 120,
     "director": "Scott Derrickson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-black-phone-2.jpg"
   },
   {
     "id": "central-park",
@@ -34131,7 +34492,8 @@
     "runtime": 50,
     "director": "Loren Bouchard",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/central-park.jpg"
   },
   {
     "id": "ratched",
@@ -34160,7 +34522,8 @@
     "runtime": 50,
     "director": "Ryan Murphy",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/ratched.jpg"
   },
   {
     "id": "teenage-bounty-hunters",
@@ -34189,7 +34552,8 @@
     "runtime": 50,
     "director": "Kathleen Robertson",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/teenage-bounty-hunters.jpg"
   },
   {
     "id": "space-force",
@@ -34216,7 +34580,8 @@
     "runtime": 50,
     "director": "Greg Daniels",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/space-force.jpg"
   },
   {
     "id": "away",
@@ -34245,7 +34610,8 @@
     "runtime": 50,
     "director": "Andrew Hinderaker",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/away.jpg"
   },
   {
     "id": "warrior-nun",
@@ -34274,7 +34640,8 @@
     "runtime": 50,
     "director": "Simon Barry",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/warrior-nun.jpg"
   },
   {
     "id": "reservation-dogs",
@@ -34303,7 +34670,8 @@
     "runtime": 50,
     "director": "Sterlin Harjo",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/reservation-dogs.jpg"
   },
   {
     "id": "yellowjackets",
@@ -34333,7 +34701,8 @@
     "runtime": 50,
     "director": "Ashley Lyle",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/yellowjackets.jpg"
   },
   {
     "id": "girls5eva",
@@ -34362,7 +34731,8 @@
     "runtime": 50,
     "director": "Meredith Scardino",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/girls5eva.jpg"
   },
   {
     "id": "physical",
@@ -34391,7 +34761,8 @@
     "runtime": 50,
     "director": "Annie Weisman",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/physical.jpg"
   },
   {
     "id": "the-sex-lives-of-college-girls",
@@ -34418,7 +34789,8 @@
     "runtime": 50,
     "director": "Mindy Kaling",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-sex-lives-of-college-girls.jpg"
   },
   {
     "id": "the-irregulars",
@@ -34448,7 +34820,8 @@
     "runtime": 50,
     "director": "Tom Bidwell",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-irregulars.jpg"
   },
   {
     "id": "fate-the-winx-saga",
@@ -34477,7 +34850,8 @@
     "runtime": 50,
     "director": "Brian Young",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fate-the-winx-saga.jpg"
   },
   {
     "id": "shadow-and-bone",
@@ -34507,7 +34881,8 @@
     "runtime": 50,
     "director": "Lee Toland Krieger",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/shadow-and-bone.jpg"
   },
   {
     "id": "anatomy-of-a-scandal",
@@ -34536,7 +34911,8 @@
     "runtime": 50,
     "director": "David E. Kelley",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/anatomy-of-a-scandal.jpg"
   },
   {
     "id": "1923",
@@ -34565,7 +34941,8 @@
     "runtime": 50,
     "director": "Taylor Sheridan",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/1923.jpg"
   },
   {
     "id": "the-cuphead-show",
@@ -34595,7 +34972,8 @@
     "runtime": 50,
     "director": "Chad Moeller",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-cuphead-show.jpg"
   },
   {
     "id": "the-boss-baby-back-in-the-crib",
@@ -34624,7 +35002,8 @@
     "runtime": 50,
     "director": "Matt Zehnpfennig",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-boss-baby-back-in-the-crib.jpg"
   },
   {
     "id": "the-proud-family-louder-and-prouder",
@@ -34654,7 +35033,8 @@
     "runtime": 50,
     "director": "Kyle Marshall",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-proud-family-louder-and-prouder.jpg"
   },
   {
     "id": "baymax",
@@ -34684,7 +35064,8 @@
     "runtime": 50,
     "director": "Don Hall",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/baymax.jpg"
   },
   {
     "id": "jurassic-world-camp-cretaceous",
@@ -34714,7 +35095,8 @@
     "runtime": 50,
     "director": "Lane Lester",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/jurassic-world-camp-cretaceous.jpg"
   },
   {
     "id": "jurassic-world-chaos-theory",
@@ -34744,7 +35126,8 @@
     "runtime": 50,
     "director": "Lane Lester",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/jurassic-world-chaos-theory.jpg"
   },
   {
     "id": "transformers-earthspark",
@@ -34774,7 +35157,8 @@
     "runtime": 50,
     "director": "Dale McKeown",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/transformers-earthspark.jpg"
   },
   {
     "id": "star-wars-the-bad-batch",
@@ -34804,7 +35188,8 @@
     "runtime": 50,
     "director": "Dave Filoni",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/star-wars-the-bad-batch.jpg"
   },
   {
     "id": "star-wars-visions",
@@ -34834,7 +35219,8 @@
     "runtime": 50,
     "director": "Various directors",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/star-wars-visions.jpg"
   },
   {
     "id": "ghosts",
@@ -34863,7 +35249,8 @@
     "runtime": 50,
     "director": "Joe Port",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/ghosts.jpg"
   },
   {
     "id": "georgie-and-mandy-s-first-marriage",
@@ -34890,7 +35277,8 @@
     "runtime": 50,
     "director": "Chuck Lorre",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/georgie-and-mandy-s-first-marriage.jpg"
   },
   {
     "id": "night-court",
@@ -34917,7 +35305,8 @@
     "runtime": 50,
     "director": "Wendi McLendon",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/night-court.jpg"
   },
   {
     "id": "lopez-vs-lopez",
@@ -34944,7 +35333,8 @@
     "runtime": 50,
     "director": "George Lopez",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/lopez-vs-lopez.jpg"
   },
   {
     "id": "the-ms-pat-show",
@@ -34971,7 +35361,8 @@
     "runtime": 50,
     "director": "Various directors",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-ms-pat-show.jpg"
   },
   {
     "id": "shifting-gears",
@@ -34998,7 +35389,8 @@
     "runtime": 50,
     "director": "John Pasquin",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/shifting-gears.jpg"
   },
   {
     "id": "matlock",
@@ -35027,7 +35419,8 @@
     "runtime": 50,
     "director": "Jennifer Pollack",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/matlock.jpg"
   },
   {
     "id": "elsbeth",
@@ -35057,7 +35450,8 @@
     "runtime": 50,
     "director": "Michelle King",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/elsbeth.jpg"
   },
   {
     "id": "tracker",
@@ -35086,7 +35480,8 @@
     "runtime": 50,
     "director": "Ben H. Winters",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/tracker.jpg"
   },
   {
     "id": "watson",
@@ -35116,7 +35511,8 @@
     "runtime": 50,
     "director": "Norberto Barba",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/watson.jpg"
   },
   {
     "id": "fbi-international",
@@ -35145,7 +35541,8 @@
     "runtime": 50,
     "director": "Dick Wolf",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fbi-international.jpg"
   },
   {
     "id": "fbi-most-wanted",
@@ -35174,7 +35571,8 @@
     "runtime": 50,
     "director": "Rene Balcer",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/fbi-most-wanted.jpg"
   },
   {
     "id": "9-1-1-lone-star",
@@ -35203,7 +35601,8 @@
     "runtime": 50,
     "director": "Ryan Murphy",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/9-1-1-lone-star.jpg"
   },
   {
     "id": "the-cleaning-lady",
@@ -35232,7 +35631,8 @@
     "runtime": 50,
     "director": "Miranda Kwok",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-cleaning-lady.jpg"
   },
   {
     "id": "the-rookie-feds",
@@ -35261,7 +35661,8 @@
     "runtime": 50,
     "director": "Alexi Hawley",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/the-rookie-feds.jpg"
   },
   {
     "id": "will-trent",
@@ -35290,7 +35691,8 @@
     "runtime": 50,
     "director": "Paul Wernick",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/will-trent.jpg"
   },
   {
     "id": "accused",
@@ -35319,6 +35721,3754 @@
     "runtime": 50,
     "director": "Howard Gordon",
     "cast": [],
-    "language": "English"
+    "language": "English",
+    "poster": "assets/posters/accused.jpg"
+  },
+  {
+    "id": "the-walking-dead-daryl-dixon",
+    "title": "The Walking Dead: Daryl Dixon",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Walking Dead: Daryl Dixon is a 2023 series blending Action, Drama, Horror. Directed by david zabel, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 50,
+    "director": "David Zabel",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-walking-dead-daryl-dixon.jpg"
+  },
+  {
+    "id": "the-walking-dead-dead-city",
+    "title": "The Walking Dead: Dead City",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Walking Dead: Dead City is a 2023 series blending Action, Drama, Horror. Directed by eli jorné, it follows human conflict, choices that define us.",
+    "rating": 7.3,
+    "runtime": 50,
+    "director": "Eli Jorné",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-walking-dead-dead-city.jpg"
+  },
+  {
+    "id": "the-americans",
+    "title": "The Americans",
+    "year": 2013,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Americans is a 2013 series blending Crime, Drama, Thriller. Directed by joe weisberg, it follows human conflict, choices that define us.",
+    "rating": 8.6,
+    "runtime": 50,
+    "director": "Joe Weisberg",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-americans.jpg"
+  },
+  {
+    "id": "homeland",
+    "title": "Homeland",
+    "year": 2011,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Homeland is a 2011 series blending Crime, Drama, Thriller. Directed by howard gordon, it follows human conflict, choices that define us.",
+    "rating": 8.3,
+    "runtime": 50,
+    "director": "Howard Gordon",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/homeland.jpg"
+  },
+  {
+    "id": "house-of-cards",
+    "title": "House of Cards",
+    "year": 2013,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "House of Cards is a 2013 series blending Crime, Drama. Directed by david fincher, it follows human conflict, choices that define us.",
+    "rating": 8.0,
+    "runtime": 50,
+    "director": "David Fincher",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/house-of-cards.jpg"
+  },
+  {
+    "id": "orange-is-the-new-black",
+    "title": "Orange Is the New Black",
+    "year": 2013,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Orange Is the New Black is a 2013 series blending Comedy, Crime, Drama. Directed by jenji kohan, it follows human conflict, choices that define us.",
+    "rating": 8.1,
+    "runtime": 50,
+    "director": "Jenji Kohan",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/orange-is-the-new-black.jpg"
+  },
+  {
+    "id": "marvel-s-daredevil",
+    "title": "Marvel's Daredevil",
+    "year": 2015,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Marvel's Daredevil is a 2015 series blending Action, Crime, Drama. Directed by steven s. deknight, it follows human conflict, choices that define us.",
+    "rating": 8.6,
+    "runtime": 50,
+    "director": "Steven S. DeKnight",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/marvel-s-daredevil.jpg"
+  },
+  {
+    "id": "jessica-jones",
+    "title": "Jessica Jones",
+    "year": 2015,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Jessica Jones is a 2015 series blending Action, Crime, Drama. Directed by melissa rosenberg, it follows human conflict, choices that define us.",
+    "rating": 7.9,
+    "runtime": 50,
+    "director": "Melissa Rosenberg",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/jessica-jones.jpg"
+  },
+  {
+    "id": "luke-cage",
+    "title": "Luke Cage",
+    "year": 2016,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Luke Cage is a 2016 series blending Action, Crime, Drama. Directed by cheo hodari coker, it follows human conflict, choices that define us.",
+    "rating": 7.5,
+    "runtime": 50,
+    "director": "Cheo Hodari Coker",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/luke-cage.jpg"
+  },
+  {
+    "id": "iron-fist",
+    "title": "Iron Fist",
+    "year": 2017,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Iron Fist is a 2017 series blending Action, Adventure, Fantasy. Directed by scott buck, it follows human conflict, choices that define us.",
+    "rating": 6.6,
+    "runtime": 50,
+    "director": "Scott Buck",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/iron-fist.jpg"
+  },
+  {
+    "id": "the-defenders",
+    "title": "The Defenders",
+    "year": 2017,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Defenders is a 2017 series blending Action, Adventure, Crime. Directed by marco ramirez, it follows human conflict, choices that define us.",
+    "rating": 7.0,
+    "runtime": 50,
+    "director": "Marco Ramirez",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-defenders.jpg"
+  },
+  {
+    "id": "the-punisher",
+    "title": "The Punisher",
+    "year": 2017,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Punisher is a 2017 series blending Action, Crime, Drama. Directed by steve lightfoot, it follows human conflict, choices that define us.",
+    "rating": 8.1,
+    "runtime": 50,
+    "director": "Steve Lightfoot",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-punisher.jpg"
+  },
+  {
+    "id": "agent-carter",
+    "title": "Agent Carter",
+    "year": 2015,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Agent Carter is a 2015 series blending Action, Adventure, Drama. Directed by tara butters, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 50,
+    "director": "Tara Butters",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/agent-carter.jpg"
+  },
+  {
+    "id": "agents-of-s-h-i-e-l-d",
+    "title": "Agents of S.H.I.E.L.D.",
+    "year": 2013,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Agents of S.H.I.E.L.D. is a 2013 series blending Action, Adventure, Sci-Fi. Directed by joss whedon, it follows human conflict, choices that define us.",
+    "rating": 7.5,
+    "runtime": 50,
+    "director": "Joss Whedon",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/agents-of-s-h-i-e-l-d.jpg"
+  },
+  {
+    "id": "gotham",
+    "title": "Gotham",
+    "year": 2014,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Gotham is a 2014 series blending Crime, Drama, Mystery. Directed by bruno heller, it follows human conflict, choices that define us.",
+    "rating": 7.9,
+    "runtime": 50,
+    "director": "Bruno Heller",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/gotham.jpg"
+  },
+  {
+    "id": "titans",
+    "title": "Titans",
+    "year": 2018,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Titans is a 2018 series blending Action, Adventure, Drama. Directed by greg walker, it follows human conflict, choices that define us.",
+    "rating": 7.5,
+    "runtime": 50,
+    "director": "Greg Walker",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/titans.jpg"
+  },
+  {
+    "id": "doom-patrol",
+    "title": "Doom Patrol",
+    "year": 2019,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Doom Patrol is a 2019 series blending Action, Adventure, Comedy. Directed by jeremy carver, it follows human conflict, choices that define us.",
+    "rating": 8.0,
+    "runtime": 50,
+    "director": "Jeremy Carver",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/doom-patrol.jpg"
+  },
+  {
+    "id": "arrow",
+    "title": "Arrow",
+    "year": 2012,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Arrow is a 2012 series blending Action, Adventure, Crime. Directed by marc guggenheim, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 50,
+    "director": "Marc Guggenheim",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/arrow.jpg"
+  },
+  {
+    "id": "legends-of-tomorrow",
+    "title": "Legends of Tomorrow",
+    "year": 2016,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Legends of Tomorrow is a 2016 series blending Action, Adventure, Fantasy. Directed by greg berlanti, it follows human conflict, choices that define us.",
+    "rating": 7.3,
+    "runtime": 50,
+    "director": "Greg Berlanti",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/legends-of-tomorrow.jpg"
+  },
+  {
+    "id": "black-lightning",
+    "title": "Black Lightning",
+    "year": 2018,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Black Lightning is a 2018 series blending Action, Adventure, Drama. Directed by marvin dupree, it follows human conflict, choices that define us.",
+    "rating": 7.3,
+    "runtime": 50,
+    "director": "Marvin Dupree",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/black-lightning.jpg"
+  },
+  {
+    "id": "riverdale",
+    "title": "Riverdale",
+    "year": 2017,
+    "type": "series",
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Mysterious"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Riverdale is a 2017 series blending Drama, Mystery. Directed by roberto aguirre-sacasa, it follows human conflict, choices that define us.",
+    "rating": 6.7,
+    "runtime": 50,
+    "director": "Roberto Aguirre-Sacasa",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/riverdale.jpg"
+  },
+  {
+    "id": "chilling-adventures-of-sabrina",
+    "title": "Chilling Adventures of Sabrina",
+    "year": 2018,
+    "type": "series",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Epic"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Chilling Adventures of Sabrina is a 2018 series blending Drama, Fantasy, Horror. Directed by roberto aguirre-sacasa, it follows human conflict, choices that define us.",
+    "rating": 7.9,
+    "runtime": 50,
+    "director": "Roberto Aguirre-Sacasa",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/chilling-adventures-of-sabrina.jpg"
+  },
+  {
+    "id": "the-witcher-blood-origin",
+    "title": "The Witcher: Blood Origin",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Witcher: Blood Origin is a 2022 series blending Action, Adventure, Fantasy. Directed by declan de barra, it follows human conflict, choices that define us.",
+    "rating": 5.8,
+    "runtime": 50,
+    "director": "Declan de Barra",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-witcher-blood-origin.jpg"
+  },
+  {
+    "id": "vikings",
+    "title": "Vikings",
+    "year": 2013,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Vikings is a 2013 series blending Action, Adventure, Drama. Directed by michael hirst, it follows human conflict, choices that define us.",
+    "rating": 8.5,
+    "runtime": 50,
+    "director": "Michael Hirst",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/vikings.jpg"
+  },
+  {
+    "id": "vikings-valhalla",
+    "title": "Vikings: Valhalla",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Vikings: Valhalla is a 2022 series blending Action, Adventure, Drama. Directed by jeb stuart, it follows human conflict, choices that define us.",
+    "rating": 7.7,
+    "runtime": 50,
+    "director": "Jeb Stuart",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/vikings-valhalla.jpg"
+  },
+  {
+    "id": "the-last-kingdom",
+    "title": "The Last Kingdom",
+    "year": 2015,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Last Kingdom is a 2015 series blending Action, Adventure, Drama. Directed by bernard cornwell, it follows human conflict, choices that define us.",
+    "rating": 8.4,
+    "runtime": 50,
+    "director": "Bernard Cornwell",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-last-kingdom.jpg"
+  },
+  {
+    "id": "sons-of-anarchy",
+    "title": "Sons of Anarchy",
+    "year": 2008,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Sons of Anarchy is a 2008 series blending Crime, Drama. Directed by kurt sutter, it follows human conflict, choices that define us.",
+    "rating": 8.6,
+    "runtime": 50,
+    "director": "Kurt Sutter",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/sons-of-anarchy.jpg"
+  },
+  {
+    "id": "mayans-m-c",
+    "title": "Mayans M.C.",
+    "year": 2018,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Mayans M.C. is a 2018 series blending Crime, Drama. Directed by kurt sutter, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 50,
+    "director": "Kurt Sutter",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/mayans-m-c.jpg"
+  },
+  {
+    "id": "animal-kingdom",
+    "title": "Animal Kingdom",
+    "year": 2016,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Animal Kingdom is a 2016 series blending Crime, Drama. Directed by jonathan lisco, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 50,
+    "director": "Jonathan Lisco",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/animal-kingdom.jpg"
+  },
+  {
+    "id": "ozark",
+    "title": "Ozark",
+    "year": 2017,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Ozark is a 2017 series blending Crime, Drama, Thriller. Directed by bill dubuque, it follows human conflict, choices that define us.",
+    "rating": 8.5,
+    "runtime": 50,
+    "director": "Bill Dubuque",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/ozark.jpg"
+  },
+  {
+    "id": "the-umbrella-academy",
+    "title": "The Umbrella Academy",
+    "year": 2019,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Umbrella Academy is a 2019 series blending Action, Adventure, Fantasy. Directed by steve blackman, it follows human conflict, choices that define us.",
+    "rating": 8.0,
+    "runtime": 50,
+    "director": "Steve Blackman",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-umbrella-academy.jpg"
+  },
+  {
+    "id": "dead-boy-detectives",
+    "title": "Dead Boy Detectives",
+    "year": 2024,
+    "type": "series",
+    "genres": [
+      "Fantasy",
+      "Mystery"
+    ],
+    "mood": [
+      "Epic",
+      "Mind-Bending",
+      "Mysterious"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Dead Boy Detectives is a 2024 series blending Fantasy, Mystery. Directed by steve yockey, it follows human conflict, choices that define us.",
+    "rating": 7.7,
+    "runtime": 50,
+    "director": "Steve Yockey",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/dead-boy-detectives.jpg"
+  },
+  {
+    "id": "obi-wan-kenobi",
+    "title": "Obi-Wan Kenobi",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Obi-Wan Kenobi is a 2022 series blending Action, Adventure, Fantasy. Directed by deborah chow, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 50,
+    "director": "Deborah Chow",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/obi-wan-kenobi.jpg"
+  },
+  {
+    "id": "star-trek-picard",
+    "title": "Star Trek: Picard",
+    "year": 2020,
+    "type": "series",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Star Trek: Picard is a 2020 series blending Adventure, Drama, Sci-Fi. Directed by alex kurtzman, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 50,
+    "director": "Alex Kurtzman",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/star-trek-picard.jpg"
+  },
+  {
+    "id": "star-trek-lower-decks",
+    "title": "Star Trek: Lower Decks",
+    "year": 2020,
+    "type": "series",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Star Trek: Lower Decks is a 2020 series blending Animation, Adventure, Comedy. Directed by mike mcmahan, it follows human conflict, choices that define us.",
+    "rating": 8.3,
+    "runtime": 50,
+    "director": "Mike McMahan",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/star-trek-lower-decks.jpg"
+  },
+  {
+    "id": "star-trek-prodigy",
+    "title": "Star Trek: Prodigy",
+    "year": 2021,
+    "type": "series",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Star Trek: Prodigy is a 2021 series blending Animation, Adventure, Sci-Fi. Directed by kevin murakami, it follows human conflict, choices that define us.",
+    "rating": 7.7,
+    "runtime": 50,
+    "director": "Kevin Murakami",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/star-trek-prodigy.jpg"
+  },
+  {
+    "id": "resident-alien",
+    "title": "Resident Alien",
+    "year": 2021,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Resident Alien is a 2021 series blending Comedy, Drama, Sci-Fi. Directed by chris sheridan, it follows human conflict, choices that define us.",
+    "rating": 8.0,
+    "runtime": 50,
+    "director": "Chris Sheridan",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/resident-alien.jpg"
+  },
+  {
+    "id": "defending-jacob",
+    "title": "Defending Jacob",
+    "year": 2020,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Defending Jacob is a 2020 series blending Crime, Drama, Mystery. Directed by mark bomback, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 50,
+    "director": "Mark Bomback",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/defending-jacob.jpg"
+  },
+  {
+    "id": "devs",
+    "title": "Devs",
+    "year": 2020,
+    "type": "series",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Mysterious"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Devs is a 2020 series blending Drama, Mystery, Sci-Fi. Directed by alex garland, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 50,
+    "director": "Alex Garland",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/devs.jpg"
+  },
+  {
+    "id": "the-night-of",
+    "title": "The Night Of",
+    "year": 2016,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Night Of is a 2016 series blending Crime, Drama, Mystery. Directed by steven zaillian, it follows human conflict, choices that define us.",
+    "rating": 8.5,
+    "runtime": 50,
+    "director": "Steven Zaillian",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-night-of.jpg"
+  },
+  {
+    "id": "sharp-objects",
+    "title": "Sharp Objects",
+    "year": 2018,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Sharp Objects is a 2018 series blending Crime, Drama, Mystery. Directed by marti noxon, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 50,
+    "director": "Marti Noxon",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/sharp-objects.jpg"
+  },
+  {
+    "id": "nine-perfect-strangers",
+    "title": "Nine Perfect Strangers",
+    "year": 2021,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Nine Perfect Strangers is a 2021 series blending Comedy, Drama, Mystery. Directed by david e. kelley, it follows human conflict, choices that define us.",
+    "rating": 7.2,
+    "runtime": 50,
+    "director": "David E. Kelley",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/nine-perfect-strangers.jpg"
+  },
+  {
+    "id": "roar",
+    "title": "Roar",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Roar is a 2022 series blending Comedy, Drama, Fantasy. Directed by liz feldman, it follows human conflict, choices that define us.",
+    "rating": 7.1,
+    "runtime": 50,
+    "director": "Liz Feldman",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/roar.jpg"
+  },
+  {
+    "id": "life-beth",
+    "title": "Life & Beth",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Life & Beth is a 2022 series blending Comedy, Drama. Directed by amy schumer, it follows human conflict, choices that define us.",
+    "rating": 7.2,
+    "runtime": 50,
+    "director": "Amy Schumer",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/life-beth.jpg"
+  },
+  {
+    "id": "shining-vale",
+    "title": "Shining Vale",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Shining Vale is a 2022 series blending Comedy, Horror. Directed by sharon horgan, it follows human conflict, choices that define us.",
+    "rating": 6.8,
+    "runtime": 50,
+    "director": "Sharon Horgan",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/shining-vale.jpg"
+  },
+  {
+    "id": "the-outsiders",
+    "title": "The Outsiders",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Outsiders is a 2022 series blending Comedy, Drama. Directed by david caspe, it follows human conflict, choices that define us.",
+    "rating": 6.4,
+    "runtime": 50,
+    "director": "David Caspe",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-outsiders.jpg"
+  },
+  {
+    "id": "killing-it",
+    "title": "Killing It",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Killing It is a 2022 series blending Comedy. Directed by dan goor, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 50,
+    "director": "Dan Goor",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/killing-it.jpg"
+  },
+  {
+    "id": "the-last-days-of-ptolemy-grey",
+    "title": "The Last Days of Ptolemy Grey",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Last Days of Ptolemy Grey is a 2022 series blending Drama. Directed by walter mosley, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 50,
+    "director": "Walter Mosley",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-last-days-of-ptolemy-grey.jpg"
+  },
+  {
+    "id": "the-dropout",
+    "title": "The Dropout",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Dropout is a 2022 series blending Biography, Drama. Directed by elizabeth meriwether, it follows human conflict, choices that define us.",
+    "rating": 7.7,
+    "runtime": 50,
+    "director": "Elizabeth Meriwether",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-dropout.jpg"
+  },
+  {
+    "id": "the-big-door-prize",
+    "title": "The Big Door Prize",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Big Door Prize is a 2023 series blending Comedy, Drama, Fantasy. Directed by david west read, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 50,
+    "director": "David West Read",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-big-door-prize.jpg"
+  },
+  {
+    "id": "the-changeling",
+    "title": "The Changeling",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Epic"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Changeling is a 2023 series blending Drama, Fantasy, Mystery. Directed by melissa labarr, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 50,
+    "director": "Melissa LaBarr",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-changeling.jpg"
+  },
+  {
+    "id": "lessons-in-chemistry",
+    "title": "Lessons in Chemistry",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Lessons in Chemistry is a 2023 series blending Biography, Comedy, Drama. Directed by lee eisenberg, it follows human conflict, choices that define us.",
+    "rating": 7.9,
+    "runtime": 50,
+    "director": "Lee Eisenberg",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/lessons-in-chemistry.jpg"
+  },
+  {
+    "id": "the-crowded-room",
+    "title": "The Crowded Room",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Crowded Room is a 2023 series blending Crime, Drama, Thriller. Directed by akiva goldsman, it follows human conflict, choices that define us.",
+    "rating": 6.5,
+    "runtime": 50,
+    "director": "Akiva Goldsman",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-crowded-room.jpg"
+  },
+  {
+    "id": "full-circle",
+    "title": "Full Circle",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Dark",
+      "Gritty",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Full Circle is a 2023 series blending Crime, Drama, Mystery. Directed by steven soderbergh, it follows human conflict, choices that define us.",
+    "rating": 6.6,
+    "runtime": 50,
+    "director": "Steven Soderbergh",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/full-circle.jpg"
+  },
+  {
+    "id": "high-desert",
+    "title": "High Desert",
+    "year": 2023,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "High Desert is a 2023 series blending Comedy, Drama. Directed by nancy fichman, it follows human conflict, choices that define us.",
+    "rating": 6.8,
+    "runtime": 50,
+    "director": "Nancy Fichman",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/high-desert.jpg"
+  },
+  {
+    "id": "bad-sisters",
+    "title": "Bad Sisters",
+    "year": 2022,
+    "type": "series",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Bad Sisters is a 2022 series blending Comedy, Drama, Thriller. Directed by sharon horgan, it follows human conflict, choices that define us.",
+    "rating": 7.9,
+    "runtime": 50,
+    "director": "Sharon Horgan",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/bad-sisters.jpg"
+  },
+  {
+    "id": "cobra-kai",
+    "title": "Cobra Kai",
+    "year": 2018,
+    "type": "series",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Cobra Kai is a 2018 series blending Action, Comedy, Drama. Directed by jon hurwitz, it follows human conflict, choices that define us.",
+    "rating": 8.5,
+    "runtime": 50,
+    "director": "Jon Hurwitz",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/cobra-kai.jpg"
+  },
+  {
+    "id": "yellowstone",
+    "title": "Yellowstone",
+    "year": 2018,
+    "type": "series",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Epic"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Yellowstone is a 2018 series blending Drama, Western. Directed by taylor sheridan, it follows human conflict, choices that define us.",
+    "rating": 8.7,
+    "runtime": 50,
+    "director": "Taylor Sheridan",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/yellowstone.jpg"
+  },
+  {
+    "id": "the-last-kingdom-seven-kings-must-die",
+    "title": "The Last Kingdom: Seven Kings Must Die",
+    "year": 2023,
+    "type": "movie",
+    "genres": [
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Last Kingdom: Seven Kings Must Die is a 2023 film blending Action, Drama, War. Directed by edward bazalgette, it follows human conflict, choices that define us.",
+    "rating": 6.7,
+    "runtime": 120,
+    "director": "Edward Bazalgette",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-last-kingdom-seven-kings-must-die.jpg"
+  },
+  {
+    "id": "cyrano",
+    "title": "Cyrano",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Drama",
+      "Musical",
+      "Romance"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Cyrano is a 2021 film blending Drama, Musical, Romance. Directed by joe wright, it follows human conflict, choices that define us.",
+    "rating": 6.7,
+    "runtime": 120,
+    "director": "Joe Wright",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/cyrano.jpg"
+  },
+  {
+    "id": "the-electrical-life-of-louis-wain",
+    "title": "The Electrical Life of Louis Wain",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Electrical Life of Louis Wain is a 2021 film blending Biography, Drama. Directed by will sharpe, it follows human conflict, choices that define us.",
+    "rating": 6.5,
+    "runtime": 120,
+    "director": "Will Sharpe",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-electrical-life-of-louis-wain.jpg"
+  },
+  {
+    "id": "the-novice",
+    "title": "The Novice",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Drama",
+      "Sports"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Inspiring"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Novice is a 2021 film blending Drama, Sports. Directed by lauren hadaway, it follows human conflict, choices that define us.",
+    "rating": 6.8,
+    "runtime": 120,
+    "director": "Lauren Hadaway",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-novice.jpg"
+  },
+  {
+    "id": "swan-song",
+    "title": "Swan Song",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Mind-Bending"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Swan Song is a 2021 film blending Drama, Sci-Fi. Directed by benjamin clemens, it follows human conflict, choices that define us.",
+    "rating": 5.8,
+    "runtime": 120,
+    "director": "Benjamin Clemens",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/swan-song.jpg"
+  },
+  {
+    "id": "the-starling",
+    "title": "The Starling",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Starling is a 2021 film blending Comedy, Drama. Directed by theodore melfi, it follows human conflict, choices that define us.",
+    "rating": 6.2,
+    "runtime": 120,
+    "director": "Theodore Melfi",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-starling.jpg"
+  },
+  {
+    "id": "the-map-of-tiny-perfect-things",
+    "title": "The Map of Tiny Perfect Things",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Romantic"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Map of Tiny Perfect Things is a 2021 film blending Comedy, Romance, Sci-Fi. Directed by ian samuels, it follows human conflict, choices that define us.",
+    "rating": 6.6,
+    "runtime": 120,
+    "director": "Ian Samuels",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-map-of-tiny-perfect-things.jpg"
+  },
+  {
+    "id": "the-ultimate-playlist-of-noise",
+    "title": "The Ultimate Playlist of Noise",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Musical"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Ultimate Playlist of Noise is a 2021 film blending Comedy, Drama, Musical. Directed by bennett lassner, it follows human conflict, choices that define us.",
+    "rating": 6.1,
+    "runtime": 120,
+    "director": "Bennett Lassner",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-ultimate-playlist-of-noise.jpg"
+  },
+  {
+    "id": "the-christmas-chronicles-2",
+    "title": "The Christmas Chronicles 2",
+    "year": 2020,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Christmas Chronicles 2 is a 2020 film blending Adventure, Comedy, Family. Directed by chris columbus, it follows human conflict, choices that define us.",
+    "rating": 6.2,
+    "runtime": 120,
+    "director": "Chris Columbus",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-christmas-chronicles-2.jpg"
+  },
+  {
+    "id": "encanto",
+    "title": "Encanto",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Encanto is a 2021 film blending Animation, Adventure, Family. Directed by jared bush, it follows human conflict, choices that define us.",
+    "rating": 7.2,
+    "runtime": 120,
+    "director": "Jared Bush",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/encanto.jpg"
+  },
+  {
+    "id": "the-incredibles-2",
+    "title": "The Incredibles 2",
+    "year": 2018,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Thrilling"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Incredibles 2 is a 2018 film blending Animation, Action, Adventure. Directed by brad bird, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 120,
+    "director": "Brad Bird",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-incredibles-2.jpg"
+  },
+  {
+    "id": "the-lion-king-2019",
+    "title": "The Lion King 2019",
+    "year": 2019,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Family"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Lion King 2019 is a 2019 film blending Adventure, Drama, Family. Directed by jon favreau, it follows human conflict, choices that define us.",
+    "rating": 7.0,
+    "runtime": 120,
+    "director": "Jon Favreau",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-lion-king-2019.jpg"
+  },
+  {
+    "id": "aladdin-2019",
+    "title": "Aladdin 2019",
+    "year": 2019,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Aladdin 2019 is a 2019 film blending Adventure, Comedy, Family. Directed by guy ritchie, it follows human conflict, choices that define us.",
+    "rating": 6.8,
+    "runtime": 120,
+    "director": "Guy Ritchie",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/aladdin-2019.jpg"
+  },
+  {
+    "id": "coco-2017",
+    "title": "Coco 2017",
+    "year": 2017,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Coco 2017 is a 2017 film blending Animation, Adventure, Family. Directed by lee unkrich, it follows human conflict, choices that define us.",
+    "rating": 8.4,
+    "runtime": 120,
+    "director": "Lee Unkrich",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/coco-2017.jpg"
+  },
+  {
+    "id": "inside-out-2015",
+    "title": "Inside Out 2015",
+    "year": 2015,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Inside Out 2015 is a 2015 film blending Animation, Adventure, Comedy. Directed by pete docter, it follows human conflict, choices that define us.",
+    "rating": 8.1,
+    "runtime": 120,
+    "director": "Pete Docter",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/inside-out-2015.jpg"
+  },
+  {
+    "id": "the-old-guard-2",
+    "title": "The Old Guard 2",
+    "year": 2025,
+    "type": "movie",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "mood": [
+      "Thrilling",
+      "Epic",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Old Guard 2 is a 2025 film blending Action, Adventure, Fantasy. Directed by victoria mahoney, it follows human conflict, choices that define us.",
+    "rating": 5.5,
+    "runtime": 120,
+    "director": "Victoria Mahoney",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-old-guard-2.jpg"
+  },
+  {
+    "id": "the-lego-batman-movie",
+    "title": "The Lego Batman Movie",
+    "year": 2017,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Action",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Thrilling"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Lego Batman Movie is a 2017 film blending Animation, Action, Comedy. Directed by chris mckay, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 120,
+    "director": "Chris McKay",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-lego-batman-movie.jpg"
+  },
+  {
+    "id": "the-lego-ninjago-movie",
+    "title": "The Lego Ninjago Movie",
+    "year": 2017,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Action",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Thrilling"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Lego Ninjago Movie is a 2017 film blending Animation, Action, Comedy. Directed by charlie bean, it follows human conflict, choices that define us.",
+    "rating": 6.1,
+    "runtime": 120,
+    "director": "Charlie Bean",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-lego-ninjago-movie.jpg"
+  },
+  {
+    "id": "the-grinch",
+    "title": "The Grinch",
+    "year": 2018,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Grinch is a 2018 film blending Animation, Adventure, Comedy. Directed by yarrow cheney, it follows human conflict, choices that define us.",
+    "rating": 6.3,
+    "runtime": 120,
+    "director": "Yarrow Cheney",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-grinch.jpg"
+  },
+  {
+    "id": "the-secret-life-of-pets-2",
+    "title": "The Secret Life of Pets 2",
+    "year": 2019,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Secret Life of Pets 2 is a 2019 film blending Animation, Adventure, Comedy. Directed by chris renaud, it follows human conflict, choices that define us.",
+    "rating": 6.0,
+    "runtime": 120,
+    "director": "Chris Renaud",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-secret-life-of-pets-2.jpg"
+  },
+  {
+    "id": "the-jungle-book",
+    "title": "The Jungle Book",
+    "year": 2016,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Wholesome"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Jungle Book is a 2016 film blending Adventure, Family, Fantasy. Directed by jon favreau, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 120,
+    "director": "Jon Favreau",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-jungle-book.jpg"
+  },
+  {
+    "id": "monsters-university",
+    "title": "Monsters University",
+    "year": 2013,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Monsters University is a 2013 film blending Animation, Adventure, Comedy. Directed by dan scanlon, it follows human conflict, choices that define us.",
+    "rating": 7.2,
+    "runtime": 120,
+    "director": "Dan Scanlon",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/monsters-university.jpg"
+  },
+  {
+    "id": "a-bugs-life-1998",
+    "title": "A Bugs Life 1998",
+    "year": 1998,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "A Bugs Life 1998 is a 1998 film blending Animation, Adventure, Comedy. Directed by john lasseter, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "John Lasseter",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/a-bugs-life-1998.jpg"
+  },
+  {
+    "id": "the-good-dinosaur-2015",
+    "title": "The Good Dinosaur 2015",
+    "year": 2015,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Good Dinosaur 2015 is a 2015 film blending Animation, Adventure, Family. Directed by peter sohn, it follows human conflict, choices that define us.",
+    "rating": 6.9,
+    "runtime": 120,
+    "director": "Peter Sohn",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-good-dinosaur-2015.jpg"
+  },
+  {
+    "id": "cars-2-2011",
+    "title": "Cars 2 2011",
+    "year": 2011,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Cars 2 2011 is a 2011 film blending Animation, Adventure, Comedy. Directed by john lasseter, it follows human conflict, choices that define us.",
+    "rating": 6.2,
+    "runtime": 120,
+    "director": "John Lasseter",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/cars-2-2011.jpg"
+  },
+  {
+    "id": "ratatouille-2007",
+    "title": "Ratatouille 2007",
+    "year": 2007,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Ratatouille 2007 is a 2007 film blending Animation, Adventure, Comedy. Directed by brad bird, it follows human conflict, choices that define us.",
+    "rating": 8.1,
+    "runtime": 120,
+    "director": "Brad Bird",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/ratatouille-2007.jpg"
+  },
+  {
+    "id": "up-2009",
+    "title": "Up 2009",
+    "year": 2009,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Up 2009 is a 2009 film blending Animation, Adventure, Comedy. Directed by pete docter, it follows human conflict, choices that define us.",
+    "rating": 8.3,
+    "runtime": 120,
+    "director": "Pete Docter",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/up-2009.jpg"
+  },
+  {
+    "id": "toy-story-3-2010",
+    "title": "Toy Story 3 2010",
+    "year": 2010,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Toy Story 3 2010 is a 2010 film blending Animation, Adventure, Comedy. Directed by lee unkrich, it follows human conflict, choices that define us.",
+    "rating": 8.3,
+    "runtime": 120,
+    "director": "Lee Unkrich",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/toy-story-3-2010.jpg"
+  },
+  {
+    "id": "toy-story-2-1999",
+    "title": "Toy Story 2 1999",
+    "year": 1999,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Toy Story 2 1999 is a 1999 film blending Animation, Adventure, Comedy. Directed by john lasseter, it follows human conflict, choices that define us.",
+    "rating": 8.6,
+    "runtime": 120,
+    "director": "John Lasseter",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/toy-story-2-1999.jpg"
+  },
+  {
+    "id": "the-christmas-chronicles",
+    "title": "The Christmas Chronicles",
+    "year": 2018,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Christmas Chronicles is a 2018 film blending Adventure, Comedy, Family. Directed by clay kaytis, it follows human conflict, choices that define us.",
+    "rating": 6.5,
+    "runtime": 120,
+    "director": "Clay Kaytis",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-christmas-chronicles.jpg"
+  },
+  {
+    "id": "arthur-christmas",
+    "title": "Arthur Christmas",
+    "year": 2011,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Arthur Christmas is a 2011 film blending Animation, Adventure, Comedy. Directed by sarah smith, it follows human conflict, choices that define us.",
+    "rating": 6.8,
+    "runtime": 120,
+    "director": "Sarah Smith",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/arthur-christmas.jpg"
+  },
+  {
+    "id": "the-nutcracker-and-the-four-realms",
+    "title": "The Nutcracker and the Four Realms",
+    "year": 2018,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Wholesome"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Nutcracker and the Four Realms is a 2018 film blending Adventure, Family, Fantasy. Directed by lasse hallstrom, it follows human conflict, choices that define us.",
+    "rating": 5.8,
+    "runtime": 120,
+    "director": "Lasse Hallstrom",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-nutcracker-and-the-four-realms.jpg"
+  },
+  {
+    "id": "peter-pan-and-wendy",
+    "title": "Peter Pan and Wendy",
+    "year": 2023,
+    "type": "movie",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Wholesome"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Peter Pan and Wendy is a 2023 film blending Adventure, Family, Fantasy. Directed by david lowery, it follows human conflict, choices that define us.",
+    "rating": 6.1,
+    "runtime": 120,
+    "director": "David Lowery",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/peter-pan-and-wendy.jpg"
+  },
+  {
+    "id": "the-little-prince",
+    "title": "The Little Prince",
+    "year": 2016,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Little Prince is a 2016 film blending Animation, Adventure, Family. Directed by mark osborne, it follows human conflict, choices that define us.",
+    "rating": 7.1,
+    "runtime": 120,
+    "director": "Mark Osborne",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-little-prince.jpg"
+  },
+  {
+    "id": "kubo-and-the-two-strings",
+    "title": "Kubo and the Two Strings",
+    "year": 2016,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Kubo and the Two Strings is a 2016 film blending Animation, Adventure, Family. Directed by travis knight, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "Travis Knight",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/kubo-and-the-two-strings.jpg"
+  },
+  {
+    "id": "missing-link",
+    "title": "Missing Link",
+    "year": 2019,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Missing Link is a 2019 film blending Animation, Adventure, Comedy. Directed by chris butler, it follows human conflict, choices that define us.",
+    "rating": 6.6,
+    "runtime": 120,
+    "director": "Chris Butler",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/missing-link.jpg"
+  },
+  {
+    "id": "the-willoughbys",
+    "title": "The Willoughbys",
+    "year": 2020,
+    "type": "movie",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Happy",
+      "Adventurous"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Willoughbys is a 2020 film blending Animation, Adventure, Comedy. Directed by kris pearn, it follows human conflict, choices that define us.",
+    "rating": 6.4,
+    "runtime": 120,
+    "director": "Kris Pearn",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-willoughbys.jpg"
+  },
+  {
+    "id": "asteroid-city",
+    "title": "Asteroid City",
+    "year": 2023,
+    "type": "movie",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Asteroid City is a 2023 film blending Comedy, Drama, Sci-Fi. Directed by wes anderson, it follows human conflict, choices that define us.",
+    "rating": 6.5,
+    "runtime": 120,
+    "director": "Wes Anderson",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/asteroid-city.jpg"
+  },
+  {
+    "id": "the-french-dispatch",
+    "title": "The French Dispatch",
+    "year": 2021,
+    "type": "movie",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Feel-Good",
+      "Funny",
+      "Emotional"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The French Dispatch is a 2021 film blending Comedy, Drama. Directed by wes anderson, it follows human conflict, choices that define us.",
+    "rating": 7.1,
+    "runtime": 120,
+    "director": "Wes Anderson",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-french-dispatch.jpg"
+  },
+  {
+    "id": "hitchcock",
+    "title": "Hitchcock",
+    "year": 2012,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Hitchcock is a 2012 film blending Biography, Drama. Directed by sacha gervasi, it follows human conflict, choices that define us.",
+    "rating": 5.7,
+    "runtime": 120,
+    "director": "Sacha Gervasi",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/hitchcock.jpg"
+  },
+  {
+    "id": "the-king-s-speech",
+    "title": "The King's Speech",
+    "year": 2010,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The King's Speech is a 2010 film blending Biography, Drama. Directed by tom hooper, it follows human conflict, choices that define us.",
+    "rating": 8.0,
+    "runtime": 120,
+    "director": "Tom Hooper",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-king-s-speech.jpg"
+  },
+  {
+    "id": "the-social-network-2010",
+    "title": "The Social Network 2010",
+    "year": 2010,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Social Network 2010 is a 2010 film blending Biography, Drama. Directed by david fincher, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "David Fincher",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-social-network-2010.jpg"
+  },
+  {
+    "id": "moneyball",
+    "title": "Moneyball",
+    "year": 2011,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "Sports"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Moneyball is a 2011 film blending Biography, Drama, Sports. Directed by bennett miller, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 120,
+    "director": "Bennett Miller",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/moneyball.jpg"
+  },
+  {
+    "id": "the-blind-side",
+    "title": "The Blind Side",
+    "year": 2009,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "Sports"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Blind Side is a 2009 film blending Biography, Drama, Sports. Directed by john lee hancock, it follows human conflict, choices that define us.",
+    "rating": 7.6,
+    "runtime": 120,
+    "director": "John Lee Hancock",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-blind-side.jpg"
+  },
+  {
+    "id": "the-fighter",
+    "title": "The Fighter",
+    "year": 2010,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "Sports"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Fighter is a 2010 film blending Biography, Drama, Sports. Directed by david o. russell, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "David O. Russell",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-fighter.jpg"
+  },
+  {
+    "id": "argo",
+    "title": "Argo",
+    "year": 2012,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Argo is a 2012 film blending Biography, Drama, Thriller. Directed by ben affleck, it follows human conflict, choices that define us.",
+    "rating": 7.7,
+    "runtime": 120,
+    "director": "Ben Affleck",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/argo.jpg"
+  },
+  {
+    "id": "dallas-buyers-club",
+    "title": "Dallas Buyers Club",
+    "year": 2013,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Dallas Buyers Club is a 2013 film blending Biography, Drama. Directed by jean-marc vallee, it follows human conflict, choices that define us.",
+    "rating": 7.9,
+    "runtime": 120,
+    "director": "Jean-Marc Vallee",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/dallas-buyers-club.jpg"
+  },
+  {
+    "id": "the-imitation-game",
+    "title": "The Imitation Game",
+    "year": 2014,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Imitation Game is a 2014 film blending Biography, Drama, Thriller. Directed by morten tyldum, it follows human conflict, choices that define us.",
+    "rating": 8.0,
+    "runtime": 120,
+    "director": "Morten Tyldum",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-imitation-game.jpg"
+  },
+  {
+    "id": "the-theory-of-everything",
+    "title": "The Theory of Everything",
+    "year": 2014,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "Romance"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Theory of Everything is a 2014 film blending Biography, Drama, Romance. Directed by james marsh, it follows human conflict, choices that define us.",
+    "rating": 7.7,
+    "runtime": 120,
+    "director": "James Marsh",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-theory-of-everything.jpg"
+  },
+  {
+    "id": "steve-jobs",
+    "title": "Steve Jobs",
+    "year": 2015,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Steve Jobs is a 2015 film blending Biography, Drama. Directed by danny boyle, it follows human conflict, choices that define us.",
+    "rating": 7.2,
+    "runtime": 120,
+    "director": "Danny Boyle",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/steve-jobs.jpg"
+  },
+  {
+    "id": "the-big-short",
+    "title": "The Big Short",
+    "year": 2015,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Big Short is a 2015 film blending Biography, Comedy, Drama. Directed by adam mckay, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "Adam McKay",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-big-short.jpg"
+  },
+  {
+    "id": "hidden-figures",
+    "title": "Hidden Figures",
+    "year": 2016,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Hidden Figures is a 2016 film blending Biography, Drama, History. Directed by theodore melfi, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "Theodore Melfi",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/hidden-figures.jpg"
+  },
+  {
+    "id": "the-founder",
+    "title": "The Founder",
+    "year": 2016,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Founder is a 2016 film blending Biography, Drama. Directed by john lee hancock, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 120,
+    "director": "John Lee Hancock",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-founder.jpg"
+  },
+  {
+    "id": "darkest-hour",
+    "title": "Darkest Hour",
+    "year": 2017,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "War"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Darkest Hour is a 2017 film blending Biography, Drama, War. Directed by joe wright, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 120,
+    "director": "Joe Wright",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/darkest-hour.jpg"
+  },
+  {
+    "id": "the-favourite",
+    "title": "The Favourite",
+    "year": 2018,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Favourite is a 2018 film blending Biography, Comedy, Drama. Directed by yorgos lanthimos, it follows human conflict, choices that define us.",
+    "rating": 7.8,
+    "runtime": 120,
+    "director": "Yorgos Lanthimos",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-favourite.jpg"
+  },
+  {
+    "id": "vice",
+    "title": "Vice",
+    "year": 2018,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Feel-Good"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Vice is a 2018 film blending Biography, Comedy, Drama. Directed by adam mckay, it follows human conflict, choices that define us.",
+    "rating": 6.9,
+    "runtime": 120,
+    "director": "Adam McKay",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/vice.jpg"
+  },
+  {
+    "id": "the-loudest-voice",
+    "title": "The Loudest Voice",
+    "year": 2019,
+    "type": "series",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Loudest Voice is a 2019 series blending Biography, Drama. Directed by stephen frears, it follows human conflict, choices that define us.",
+    "rating": 7.1,
+    "runtime": 50,
+    "director": "Stephen Frears",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-loudest-voice.jpg"
+  },
+  {
+    "id": "the-comey-rule",
+    "title": "The Comey Rule",
+    "year": 2020,
+    "type": "series",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Comey Rule is a 2020 series blending Biography, Drama. Directed by billy ray, it follows human conflict, choices that define us.",
+    "rating": 6.7,
+    "runtime": 50,
+    "director": "Billy Ray",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-comey-rule.jpg"
+  },
+  {
+    "id": "the-conversation",
+    "title": "The Conversation",
+    "year": 1974,
+    "type": "movie",
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Mysterious"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Conversation is a 1974 film blending Drama, Mystery. Directed by francis ford coppola, it follows human conflict, choices that define us.",
+    "rating": 8.5,
+    "runtime": 120,
+    "director": "Francis Ford Coppola",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-conversation.jpg"
+  },
+  {
+    "id": "the-parallax-view",
+    "title": "The Parallax View",
+    "year": 1974,
+    "type": "movie",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "mood": [
+      "Mysterious",
+      "Mind-Bending",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Parallax View is a 1974 film blending Mystery, Thriller. Directed by alan j. pakula, it follows human conflict, choices that define us.",
+    "rating": 7.5,
+    "runtime": 120,
+    "director": "Alan J. Pakula",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-parallax-view.jpg"
+  },
+  {
+    "id": "all-the-president-s-men",
+    "title": "All the President's Men",
+    "year": 1976,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "All the President's Men is a 1976 film blending Biography, Crime, Drama. Directed by alan j. pakula, it follows human conflict, choices that define us.",
+    "rating": 8.1,
+    "runtime": 120,
+    "director": "Alan J. Pakula",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/all-the-president-s-men.jpg"
+  },
+  {
+    "id": "the-china-syndrome",
+    "title": "The China Syndrome",
+    "year": 1979,
+    "type": "movie",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "mood": [
+      "Emotional",
+      "Gritty",
+      "Dark"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The China Syndrome is a 1979 film blending Drama, Thriller. Directed by james bridges, it follows human conflict, choices that define us.",
+    "rating": 7.4,
+    "runtime": 120,
+    "director": "James Bridges",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-china-syndrome.jpg"
+  },
+  {
+    "id": "silkwood",
+    "title": "Silkwood",
+    "year": 1983,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "Silkwood is a 1983 film blending Biography, Drama. Directed by mike nichols, it follows human conflict, choices that define us.",
+    "rating": 7.3,
+    "runtime": 120,
+    "director": "Mike Nichols",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/silkwood.jpg"
+  },
+  {
+    "id": "the-killing-fields",
+    "title": "The Killing Fields",
+    "year": 1984,
+    "type": "movie",
+    "genres": [
+      "Biography",
+      "Drama",
+      "War"
+    ],
+    "mood": [
+      "Emotional",
+      "Inspiring",
+      "Gritty"
+    ],
+    "tone": [
+      "cinematic",
+      "engaging"
+    ],
+    "themes": [
+      "human conflict",
+      "choices that define us"
+    ],
+    "plot": "The Killing Fields is a 1984 film blending Biography, Drama, War. Directed by roland joffe, it follows human conflict, choices that define us.",
+    "rating": 8.1,
+    "runtime": 120,
+    "director": "Roland Joffe",
+    "cast": [],
+    "language": "English",
+    "poster": "assets/posters/the-killing-fields.jpg"
   }
 ]
