@@ -78,13 +78,18 @@
     const mini = rec && bars ? `<div class="card-bars" aria-hidden="true">
         <span class="mini-bar"><i style="width:${Math.round((rec.storyScore ?? 0) * 100)}%"></i></span>
         <span class="mini-bar"><i class="b" style="width:${Math.round((rec.latentScore ?? 0) * 100)}%"></i></span></div>` : "";
+    const dist = m.ratingDistribution || [];
+    const peak = Math.max(1, ...dist);
+    const graph = dist.length ? `<div class="rating-graph" role="img" aria-label="Rating distribution for ${esc(m.title)}">
+        ${dist.map((n, i) => `<i style="height:${Math.max(8, Math.round(n / peak * 100))}%" title="${i + 1} star: ${num(n)} ratings"></i>`).join("")}
+      </div><div class="rating-graph-label" aria-hidden="true"><span>1★</span><span>RATINGS</span><span>10★</span></div>` : "";
     return `<article class="card" data-id="${esc(m.id)}" tabindex="0" role="button" aria-label="Find titles similar to ${esc(m.title)}">
       <div class="card-art">${poster(m)}
         ${rec ? `<span class="pct" aria-label="${rec.matchPct} percent match">${rec.matchPct}%</span>` : ""}
         <div class="card-actions"><button type="button" class="icon-btn ${liked ? "on" : ""}" data-like="${esc(m.id)}" aria-label="${liked ? "Remove from" : "Add to"} My List" aria-pressed="${liked ? "true" : "false"}">${liked ? "✓" : "+"}</button></div>
         <div class="card-overlay">${esc(m.title)}<small>${m.year} · ${esc(m.genres[0])}${m.imdbId ? " · IMDb" : ""}</small></div>
       </div>
-      <div class="card-title">${esc(m.title)}</div><div class="card-sub">${esc(sub)}</div>${mini}
+      <div class="card-title">${esc(m.title)}</div><div class="card-sub">${esc(sub)}</div>${mini}${graph}
     </article>`;
   }
 
