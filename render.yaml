@@ -1,10 +1,17 @@
-# Render Blueprint — deploy Cine AI as a pure static site.
-# No Python/Node build is needed: public/ is committed and ready to serve.
+# Render Blueprint for the `backend` branch (FastAPI + SQLite).
+# The `main` branch keeps its own static-site render.yaml.
 services:
   - type: web
-    name: cine-ai
-    env: static
+    name: cine-ai-backend
+    env: python
     plan: free
-    branch: main
-    buildCommand: ""
-    staticPublishPath: ./public
+    branch: backend
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn backend.app:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: AUTO_SEED
+        value: "1"
+      - key: CORS_ORIGINS
+        value: "*"

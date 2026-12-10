@@ -1,3 +1,6 @@
-# Cine AI — no runtime dependencies for deployment.
-# The site is a pure static bundle in public/. Nothing to install here.
-# Offline pipeline notes live in docs/pipeline-requirements.txt.
+# Cine AI backend (branch: backend)
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+sqlalchemy>=2.0,<3.0
+email-validator>=2.1,<3.0
+httpx>=0.27,<1.0

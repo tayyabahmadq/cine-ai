@@ -411,6 +411,8 @@ Create a **Static Site** (not a Web Service) and connect `https://github.com/tay
 
 `render.yaml` in the repo root encodes the same settings for Render Blueprint deploys. Hash-based navigation (`#overview`, `#discover`, …) works without rewrite rules.
 
+> **Backend branch:** a full FastAPI + SQLite API (auth, My List, ratings, pairing, curator, analytics) lives on the separate `backend` branch — `main` remains the static site. See `backend/README.md` on that branch.
+
 ---
 
 ## 🛡 Quality, risks & metrics
