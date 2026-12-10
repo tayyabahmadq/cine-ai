@@ -24,7 +24,7 @@
 
   const state = {
     movies: [], byId: {}, sim: {}, model: null,
-    view: "overview", liked: [], seedId: null,
+    view: "overview", liked: [], seedId: null, detailId: null,
     mood: "Dark", libLimit: 48, taIndex: -1,
   };
 
@@ -78,19 +78,76 @@
     const mini = rec && bars ? `<div class="card-bars" aria-hidden="true">
         <span class="mini-bar"><i style="width:${Math.round((rec.storyScore ?? 0) * 100)}%"></i></span>
         <span class="mini-bar"><i class="b" style="width:${Math.round((rec.latentScore ?? 0) * 100)}%"></i></span></div>` : "";
-    const dist = m.ratingDistribution || [];
-    const peak = Math.max(1, ...dist);
-    const graph = dist.length ? `<div class="rating-graph" role="img" aria-label="Rating distribution for ${esc(m.title)}">
-        ${dist.map((n, i) => `<i style="height:${Math.max(8, Math.round(n / peak * 100))}%" title="${i + 1} star: ${num(n)} ratings"></i>`).join("")}
-      </div><div class="rating-graph-label" aria-hidden="true"><span>1★</span><span>RATINGS</span><span>10★</span></div>` : "";
-    return `<article class="card" data-id="${esc(m.id)}" tabindex="0" role="button" aria-label="Find titles similar to ${esc(m.title)}">
+    return `<article class="card" data-id="${esc(m.id)}" tabindex="0" role="button" aria-label="Open details for ${esc(m.title)}">
       <div class="card-art">${poster(m)}
         ${rec ? `<span class="pct" aria-label="${rec.matchPct} percent match">${rec.matchPct}%</span>` : ""}
         <div class="card-actions"><button type="button" class="icon-btn ${liked ? "on" : ""}" data-like="${esc(m.id)}" aria-label="${liked ? "Remove from" : "Add to"} My List" aria-pressed="${liked ? "true" : "false"}">${liked ? "✓" : "+"}</button></div>
         <div class="card-overlay">${esc(m.title)}<small>${m.year} · ${esc(m.genres[0])}${m.imdbId ? " · IMDb" : ""}</small></div>
       </div>
-      <div class="card-title">${esc(m.title)}</div><div class="card-sub">${esc(sub)}</div>${mini}${graph}
+      <div class="card-title">${esc(m.title)}</div><div class="card-sub">${esc(sub)}</div>${mini}
     </article>`;
+  }
+
+  /* ------------------------------------------------------------- detail modal */
+  function detailGraph(m) {
+    const dist = m.ratingDistribution || [];
+    const peak = Math.max(1, ...dist);
+    const total = dist.reduce((a, b) => a + b, 0);
+    return `<div class="detail-graph" role="img" aria-label="Rating distribution for ${esc(m.title)}">
+      ${dist.map((n, i) => `<div class="detail-graph-col" title="${i + 1} star: ${num(n)} ratings">
+        <span class="detail-graph-count">${n ? num(n) : "·"}</span>
+        <i style="height:${Math.max(4, Math.round(n / peak * 100))}%"></i>
+        <span class="detail-graph-star">${i + 1}★</span>
+      </div>`).join("")}
+    </div>
+    <div class="detail-graph-foot"><span>Based on <b>${num(total)}</b> IMDb ratings</span><span>Average <b>${m.rating.toFixed(1)}/10</b></span></div>`;
+  }
+
+  function openDetail(id) {
+    const m = state.byId[id];
+    if (!m) return;
+    state.detailId = id;
+    const liked = state.liked.includes(m.id);
+    $("#detailBody").innerHTML = `
+      <div class="detail-hero">
+        ${poster(m, "detail-poster", true)}
+        <div class="detail-info">
+          <div class="eyebrow">${esc(m.type.toUpperCase())} · ${m.year} · ${esc(m.genres.slice(0, 3).join(" / "))}</div>
+          <h2 id="detailTitle">${esc(m.title)}</h2>
+          <div class="detail-tags">${m.mood.slice(0, 3).map((x) => `<span class="chip-btn">${esc(x)}</span>`).join("")}<span class="chip-btn">★ ${m.rating.toFixed(1)}/10</span>${m.imdbId ? `<span class="chip-btn">IMDb</span>` : ""}</div>
+          <p class="detail-plot">${esc(m.plot)}</p>
+          <div class="detail-facts">
+            <span><b>${esc(m.director || "Various directors")}</b><small>Director</small></span>
+            <span><b>${m.runtime} min</b><small>Runtime</small></span>
+            <span><b>${esc(m.language)}</b><small>Language</small></span>
+            <span><b>${m.cast.length ? esc(m.cast.slice(0, 3).join(", ")) : "—"}</b><small>Cast</small></span>
+          </div>
+        </div>
+      </div>
+      <div class="detail-section">
+        <div class="eyebrow">AUDIENCE RATINGS</div>
+        <h3>How viewers rated ${esc(m.title)}</h3>
+        ${detailGraph(m)}
+      </div>
+      <div class="detail-actions">
+        <button type="button" class="btn btn-primary" id="detailSimilar">Find similar <span aria-hidden="true">→</span></button>
+        <button type="button" class="btn btn-ghost" id="detailLike" aria-pressed="${liked ? "true" : "false"}">${liked ? "✓ Saved" : "+ Save to My List"}</button>
+        <button type="button" class="btn btn-ghost" id="detailLibrary">Back to library</button>
+      </div>`;
+    $("#detailSimilar").onclick = () => { closeDetail(); $("#discoverInput").value = m.title; setSeed(m.id); go("discover"); };
+    $("#detailLike").onclick = () => toggleLike(m.id);
+    $("#detailLibrary").onclick = () => { closeDetail(); go("library"); };
+    $("#detailModal").hidden = false;
+    document.body.classList.add("modal-open");
+    $("#detailClose").focus();
+  }
+
+  function closeDetail() {
+    const modal = $("#detailModal");
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove("modal-open");
+    state.detailId = null;
   }
 
   /* ------------------------------------------------------------- nav */
@@ -285,6 +342,14 @@
     save(LS_LIKED, state.liked);
     $$( `[data-like="${id}"]`).forEach((b) => { const on = state.liked.includes(id); b.classList.toggle("on", on); b.textContent = on ? "✓" : "+"; });
     $("#navLiked").textContent = state.liked.length;
+    const modalLike = $("#detailLike");
+    if (modalLike && state.detailId === id) {
+      const on = state.liked.includes(id);
+      modalLike.textContent = on ? "✓ Saved" : "+ Save to My List";
+      modalLike.setAttribute("aria-pressed", on ? "true" : "false");
+      modalLike.classList.toggle("btn-primary", on);
+      modalLike.classList.toggle("btn-ghost", !on);
+    }
     renderMyList();
     if (state.view === "overview") renderOverview();
   }
@@ -388,25 +453,33 @@
       t += 0.008;
       ctx.clearRect(0, 0, w, h);
       const g = ctx.createRadialGradient(w * (0.72 + Math.sin(t) * 0.03), h * 0.18, 0, w * 0.72, h * 0.18, Math.max(w, h) * 0.55);
-      g.addColorStop(0, "rgba(124,140,255,0.13)");
-      g.addColorStop(0.4, "rgba(167,139,250,0.06)");
+      g.addColorStop(0, "rgba(159,232,255,0.14)");
+      g.addColorStop(0.4, "rgba(205,186,255,0.07)");
       g.addColorStop(1, "rgba(0,0,0,0)");
       ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
       const g2 = ctx.createRadialGradient(w * 0.18, h * 0.75, 0, w * 0.18, h * 0.75, Math.max(w, h) * 0.35);
-      g2.addColorStop(0, "rgba(45,212,191,0.07)");
+      g2.addColorStop(0, "rgba(220,246,255,0.07)");
       g2.addColorStop(1, "rgba(0,0,0,0)");
       ctx.fillStyle = g2; ctx.fillRect(0, 0, w, h);
       for (const p of dots) {
         p.x += p.vx; p.y += p.vy;
         if (p.x < -0.05) p.x = 1.05; if (p.x > 1.05) p.x = -0.05;
         if (p.y < -0.05) p.y = 1.05; if (p.y > 1.05) p.y = -0.05;
-        ctx.beginPath(); ctx.fillStyle = `rgba(167,139,250,${p.a})`;
+        ctx.beginPath(); ctx.fillStyle = `rgba(220,246,255,${p.a})`;
         ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2); ctx.fill();
       }
-      ctx.strokeStyle = "rgba(124,140,255,0.035)"; ctx.lineWidth = 1;
-      const gap = 96;
-      for (let x = (t * 10) % gap; x < w; x += gap) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
-      for (let y = (t * 10) % gap; y < h; y += gap) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+      ctx.strokeStyle = "rgba(220,246,255,0.045)"; ctx.lineWidth = 1;
+      const size = 130, drift = (t * 9) % size;
+      for (let y = -size; y < h + size; y += size) {
+        for (let x = -size; x < w + size; x += size) {
+          const cx = x + drift + ((y / size) % 2) * size / 2;
+          const cy = y + drift * 0.6;
+          ctx.beginPath();
+          ctx.moveTo(cx, cy - size / 2); ctx.lineTo(cx + size / 2, cy);
+          ctx.lineTo(cx, cy + size / 2); ctx.lineTo(cx - size / 2, cy);
+          ctx.closePath(); ctx.stroke();
+        }
+      }
       raf = window.requestAnimationFrame(draw);
     }
     resize(); draw();
@@ -471,10 +544,10 @@
       const like = e.target.closest("[data-like]");
       if (like) { e.stopPropagation(); toggleLike(like.dataset.like); return; }
       const cardEl = e.target.closest(".card[data-id]");
-      if (cardEl) { setSeed(cardEl.dataset.id); go("discover"); }
+      if (cardEl) { openDetail(cardEl.dataset.id); }
     });
     document.addEventListener("keydown", (e) => {
-      if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("card")) { e.preventDefault(); setSeed(e.target.dataset.id); go("discover"); }
+      if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("card")) { e.preventDefault(); openDetail(e.target.dataset.id); }
     });
 
     ["libSearch", "libGenre", "libMood", "libType", "libDecade", "libSort"].forEach((id) => {
@@ -487,7 +560,23 @@
 
     $("#pairGo").onclick = renderPair;
     [$("#pairA"), $("#pairB")].forEach((el) => el.addEventListener("change", renderPair));
-    window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEW_NAMES.includes(v)) { go(v, false); revealWithin(); } });
+
+    $("#detailClose").onclick = closeDetail;
+    $$("#detailModal [data-close]").forEach((el) => el.addEventListener("click", closeDetail));
+    document.addEventListener("keydown", (e) => {
+      const modal = $("#detailModal");
+      if (modal.hidden) return;
+      if (e.key === "Escape") { e.preventDefault(); closeDetail(); return; }
+      if (e.key !== "Tab") return;
+      const items = $$("button, a[href], input, select, textarea, [tabindex]:not([tabindex='-1'])", $(".modal-card"))
+        .filter((el) => !el.disabled && el.getClientRects().length);
+      if (!items.length) return;
+      const first = items[0], last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+
+    window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEW_NAMES.includes(v)) { closeDetail(); go(v, false); revealWithin(); } });
   }
 
   /* ------------------------------------------------------------- init */
